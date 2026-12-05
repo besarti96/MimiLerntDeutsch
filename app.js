@@ -1313,7 +1313,8 @@ function finish(){
     c = chById(G.id);
     const st = rec(c, true);
     const was = (st.best || 0) >= passOf(c);
-    st.best = Math.max(st.best || 0, pct); st.plays = (st.plays || 0) + 1; st.lesson = true;
+    st.best = pct >= passOf(c) ? Math.max(st.best || 0, pct) : pct;   /* failed again → not passed any more */
+    st.plays = (st.plays || 0) + 1; st.lesson = true;
     newlyDone = !was && pct >= passOf(c);
     if (c.hw) { const ps = hwById(c.hw).parts; nextC = ps[ps.indexOf(c) + 1]; }
     else nextC = CHAPTERS[chIdx(c.id) + 1] || CHAPTERS[curIdx()];   /* after the last chapter: the first one not passed yet */

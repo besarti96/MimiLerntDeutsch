@@ -86,7 +86,7 @@ Diese Datei reicht, um die App zu verstehen. Kurzfassung, die Details stehen in 
 - Jedes Kapitel hat `lek` (Lektion) und optional `band` (Buch; ohne `band` = Buch 1).
 - Das **erste Kapitel einer Lektion** hat `unit:['Mësimi 8: …','Lektion 8: …']`, das erzeugt den Lektionsbalken.
 - Ein neues `band` erzeugt auf Reise und in „Kapitujt“ einen großen Buch-Balken (Texte in `BOOKS`).
-- **Punkte:** richtig im 1. Versuch = 1, im 2. Versuch = ½ (kommt dann auch in „Pikat e dobëta“). **Bestehen ab 80 %** (`PASS`); was früher mit 70–79 % bestanden war, wurde einmal auf 80 % gesetzt (`S.p80`).
+- **Punkte:** richtig im 1. Versuch = 1, im 2. Versuch = ½ (kommt dann auch in „Pikat e dobëta“). **Bestehen ab 80 %** (`PASS`); was früher mit 70–79 % bestanden war, wurde einmal auf 80 % gesetzt (`S.p80`). Wer ein Kapitel wiederholt und unter 80 % bleibt, verliert das Bestanden (zählt das neue Ergebnis).
 - Die Reise ist **linear**: genau ein aktiver Schritt (das erste nicht bestandene Kapitel). Gesperrte Kapitel kann man trotzdem antippen und üben.
 - Nach jeder **bestandenen** Runde zeigt das Ergebnis „Kapitulli tjetër ▶ / Weiter“ zum nächsten Kapitel (auch beim Wiederholen schon bestandener Kapitel), dazu „Nochmal“. Nach dem letzten Kapitel führt der Knopf zum ersten noch nicht bestandenen.
 - **Zusatz-Kapitel außerhalb des Buches** (Alltag, Mimis Schwächen): `lek:'🏠'` statt einer Zahl, das erste mit `unit:['Jeta e përditshme 🏠','Alltag: Deutsch für jeden Tag']`. Auf der Lektionsleiste steht dann 🏠 statt „L14“. Sie stehen am Ende der Reise; spätere Buch-Lektionen (L14 …) kommen einfach dahinter. Sonst genau wie Buchkapitel gebaut (Vorlage oben, mit `hear`, `order`, Wörtern), nur ohne „Bravo“/„Kujdes“ aus dem Buch.
