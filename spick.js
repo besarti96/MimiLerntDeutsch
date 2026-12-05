@@ -71,7 +71,9 @@ const SPICK = [
 },
 {
   id:'sz-jnd', chip:'✅ Ja · Nein · Doch', t:'✅ Ja, Nein apo Doch?', d:'Antworten',
-  ex:[['Kommst du? – Ja.','Po.'],['Kommst du? – Nein.','Jo.'],['Kommst du nicht? – Doch!','Po! (kur pyetja ka nicht ose kein)']],
+  ex:[['Kommst du? – Ja.','Po.'],['Kommst du? – Nein.','Jo.'],['Kommst du nicht? – Doch!','Po! (kur pyetja ka nicht ose kein)'],
+    ['Ich habe keine Zeit. · Ich komme nicht.','kein + emër (pa nyjë / ein) · nicht + folje, mbiemër, der/die/das'],
+    ['Schon fertig? – Noch nicht. · Noch da? – Nicht mehr.','schon ↔ noch nicht · noch ↔ nicht mehr']],
   tip:'<b>Doch</b> = „po“, por vetëm kur pyetja është mohuese.'
 },
 {

@@ -86,13 +86,16 @@ Diese Datei reicht, um die App zu verstehen. Kurzfassung, die Details stehen in 
 - Das **erste Kapitel einer Lektion** hat `unit:['Mësimi 8: …','Lektion 8: …']`, das erzeugt den Lektionsbalken.
 - Ein neues `band` erzeugt auf Reise und in „Kapitujt“ einen großen Buch-Balken (Texte in `BOOKS`).
 - Die Reise ist **linear**: genau ein aktiver Schritt (das erste nicht bestandene Kapitel). Gesperrte Kapitel kann man trotzdem antippen und üben.
+- Nach jeder **bestandenen** Runde zeigt das Ergebnis „Kapitulli tjetër ▶ / Weiter“ zum nächsten Kapitel (auch beim Wiederholen schon bestandener Kapitel), dazu „Nochmal“. Nach dem letzten Kapitel führt der Knopf zum ersten noch nicht bestandenen.
+- **Zusatz-Kapitel außerhalb des Buches** (Alltag, Mimis Schwächen): `lek:'🏠'` statt einer Zahl, das erste mit `unit:['Jeta e përditshme 🏠','Alltag: Deutsch für jeden Tag']`. Auf der Lektionsleiste steht dann 🏠 statt „L14“. Sie stehen am Ende der Reise; spätere Buch-Lektionen (L14 …) kommen einfach dahinter. Sonst genau wie Buchkapitel gebaut (Vorlage oben, mit `hear`, `order`, Wörtern), nur ohne „Bravo“/„Kujdes“ aus dem Buch.
+- **Mimis bekannte Schwächen** (in neuen Kapiteln, Höraufgaben und Ablenkern immer wieder einbauen): Wie geht es dir/Ihnen? (Dativ mir/dir/Ihnen), doch nach nicht/kein, nicht oder kein, noch/schon/noch nicht/nicht mehr, die Zahlen 6 und 7 (sechzehn/sechzig ohne s, siebzehn/siebzig ohne en, 67 ↔ 76, halb sieben = 6:30). Eigene Kapitel dazu: `wiegehts`, `nichtkein`, `janeindoch`, `nochschon`, `zahlen67`.
 - Jedes Buch hat ein `final:true`-Kapitel am Ende (testet nur sein eigenes Buch). Kapitel eines neuen Buches kommen **hinter** das Finale des alten.
 - Die Karte rendert immer die ganze Reise, sichtbar sind aber nur die letzten 2 und nächsten 3 Schritte um den aktiven Schritt (hervorgehoben mit „📍 Je këtu“). Davor und danach liegen Faltbereiche (`#fold-up`, `#fold-down`), die an Ort und Stelle aufgehen, ohne dass der aktive Schritt verrutscht (`mapFold`). Die Lektions-Leiste (L1, L2 …) gleitet zu einer Lektion (`mapJump`). Kein Karten-/Karussell-Design: Es soll eine Reise bleiben.
 
 ### Kapitel-Felder
 
 ```
-id (nie ändern!), band?, lek, unit?, emoji, color, added?, sq, de, desc, tip,
+id (nie ändern!), band?, lek (Zahl = Buch-Lektion, '🏠' = Alltag), unit?, emoji, color, added?, sq, de, desc, tip,
 lesson:[Folien], nouns:[[Artikel, Wort, Albanisch]], words:[[Deutsch, Albanisch]], items:[Aufgaben]
 hear:[[Satz, richtige Bedeutung, falsch, …]] (🎧 Pflicht, siehe „Hören“)
 optional: read (Lesetext), clocks:true, writeWords:true, mix:{vocab, write, order}, n (Fragen pro Runde), noGen, final
@@ -158,6 +161,20 @@ Mimi soll Deutsch nicht nur lesen, sondern **verstehen, was sie hört, und darau
 - **Neue Wörter** brauchen nichts extra: Wort-Höraufgaben entstehen aus ihnen von selbst.
 - Eine **feste** Höraufgabe nur, wenn etwas Bestimmtes gehört werden soll (z. B. ein Hörtext, der im Buch abgedruckt ist): `{type:'listen', lk:'ssq', psq, pde, say:'deutscher Satz', o:[…], a, e}`. `say` wird nur vorgelesen, nie angezeigt; `o`/`a` auf Deutsch (`wde`/`sde`/`ans`) oder Albanisch (`wsq`/`ssq`).
 - Prüfen: In der Testrunde muss jede neue Runde mindestens 2 Höraufgaben haben, davon eine `sinn` und mindestens 1 Satz; alle mit Antwort in den Optionen und ohne doppelte Optionen.
+
+## Sprüche: Lob, Liebe, Mut (`app.js`, ganz oben)
+
+Die Sprüche stehen als Listen ganz oben in `app.js`. **Besart schreibt sie selbst**, in seinem Albanisch (Gheg, z. B. „Te due zemrush“, „mundesh ma mir“): nie korrigieren oder umformulieren, nur übernehmen.
+
+| Liste | Wann Mimi sie sieht |
+|---|---|
+| `PRAISE` | bei jeder richtigen Antwort ein zufälliger Lobspruch `[Albanisch, Deutsch]` |
+| `LOVE` | 1–2 Liebessprüche pro Sitzung (neue Sitzung nach 30 Min. Pause): kleines Herz-Schild nach 3–8 Antworten, manchmal groß bei einer langen Glückssträhne oder am Rundenende |
+| `LOVE_RARE` | wie `LOVE`, aber selten (15 % der Liebessprüche) |
+| `CHEER` | Mut-Spruch mit 💪 nach 2 falsch beantworteten Fragen in Folge (dann alle 3 weiteren), höchstens einmal in 10 Antworten |
+| `LEVELS` | Level-Namen `[Albanisch, Deutsch]` |
+
+Alle Listen sind Arrays; die App wählt mit `rnd(…)` zufällig einen Eintrag. Neue Sprüche einfach in die passende Liste schreiben.
 
 ## Hausaufgaben (`homework.js`)
 
@@ -230,6 +247,7 @@ Immer **Datum mit Uhrzeit von jetzt** setzen (z. B. `'2026-10-30T16:20'`, Wörte
 - Nach dem Ändern von `app.js` im Browser mit Strg + F5 neu laden, sonst läuft die alte Version.
 - Headless Chrome hat eine Mindestbreite: Screenshots mit `--window-size=500,…`, sonst wirkt das Layout fälschlich abgeschnitten. Test-Seiten müssen `style.css` laden, sonst gibt es kein Layout zum Messen.
 - In Test-Skripten keine Namen verwenden, die die App global belegt (z. B. `cur`, `G`, `S`).
+- Der Test-Browser speichert den Fortschritt in seinem Profil (`--user-data-dir`). Ein Test, der `save()` auslöst, verändert den Stand für den nächsten Test. Für Screenshots eines bestimmten Stands ein frisches Profil nehmen und den Stand im Test-Skript selbst setzen.
 - Größe: Stand Ende Oktober ~525 KB (~143 KB komprimiert). Erst ab etwa 2–3 MB lohnt es sich, die Inhalte pro Buch aufzuteilen.
 
 ## Git

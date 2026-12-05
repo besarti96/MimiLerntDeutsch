@@ -6,15 +6,15 @@ const KEY = 'mimi-deutsch-v2', OLD_KEY = 'mimi-deutsch-v1';
 const ROUND = 10, FINAL_ROUND = 15, PASS = 70, XP_LVL = 100, GOAL = 50;
 const LEVELS = [
   ['Fillestare','Anfängerin'], ['Eksploruese','Entdeckerin'], ['Gjuetare fjalësh','Wortjägerin'],
-  ['Ndërtuese fjalish','Satzbauerin'], ['Heroinë e gramatikës','Grammatik-Heldin'], ['Mbretëresha e gjermanishtes','Deutsch-Königin']
+  ['Ndërtuese fjalish','Satzbauerin'], ['Heroinë e gramatikës','Grammatik-Heldin'], ['Princesha e gjermanishtes','Deutsch-Prinzessin']
 ];
 const PRAISE = [
   ['Saktë!','Richtig!'], ['Bravo, Mimoza!','Super gemacht!'], ['Shumë mirë!','Sehr gut!'],
-  ['E shkëlqyer!','Toll!'], ['Je yll!','Du bist ein Star!'], ['Perfekt!','Perfekt!'], ['Wow!','Klasse!']
+  ['E shkëlqyer!','Toll!'], ['Je yll!','Du bist ein Star!'], ['Perfekt!','Perfekt!'], ['UaU!','Klasse!']
 ];
 const LOVE = ['Ich liebe dich Mimi - besarti', 'Te dua shume shume', 'Zemra jem', 'Te due zemrush', 'Loqka jem', 'B-Madhja Jem <3', 'Ich liebe dich zemer'];
-const CHEER = 'Hajde loqk, mundesh ma mir!';   /* after a few wrong answers in a row */
-const LOVE_RARE = ['bmj - pyetem n chat', 'Love uu'];
+const CHEER = ['Hajde loqk, mundesh ma mir!', 'e ki dhi krejt', 'euuww Pordha e shtremt', 'Leje krejt', 'lesgo'];   /* after a few wrong answers in a row */
+const LOVE_RARE = ['bmj - pyetem n chat', 'Love uu', 'bota ime <3', 'puq zemer', '11:11', 'princesha ime'];
 const OFF = [0, -62, -92, -62, 0, 62, 92, 62];
 
 const esc = s => String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
@@ -601,7 +601,7 @@ function lekChips(gs, cur){
     const book = k && g.band !== gs[k - 1].band ? `<span class="lc-book" aria-hidden="true">${bandInfo(g.band)[2]}</span>` : '';
     return `${book}<button class="lekchip ${d === n ? 'done' : ''} ${g.idx.includes(cur) ? 'here' : ''}"
       style="--tc:${c0.color};--p:${Math.round(d / n * 100)}%" data-act="mapjump" data-id="${c0.id}" aria-label="${esc(g.unit[0])}">
-      <b>${c0.final ? '🏆' : c0.lek ? 'L' + c0.lek : k + 1}</b><small>${d === n ? '✓' : `${d}/${n}`}</small></button>`; }).join('')}</div>`;
+      <b>${c0.final ? '🏆' : typeof c0.lek === 'number' ? 'L' + c0.lek : c0.lek || k + 1}</b><small>${d === n ? '✓' : `${d}/${n}`}</small></button>`; }).join('')}</div>`;
 }
 function mapHTML(cur){
   const gs = mapGroups(), N = CHAPTERS.length, c = Math.min(cur, N - 1);
@@ -1238,7 +1238,7 @@ function wrong(note){
   loveTick(); MISSRUN++;
   const body = `${note ? esc(note) + '<br>' : ''}${esc(q.e || '')}<br><b>E saktë / Richtig:</b> ${esc(ansOf(q))}`;
   openSheet(false, 'Jo krejt. Nicht ganz.', body, sayOf(q));
-  if ((MISSRUN === 2 || (MISSRUN > 2 && MISSRUN % 3 === 2)) && LV.n - CHEERAT >= 10) { CHEERAT = LV.n; setTimeout(() => loveNote(CHEER, '💪'), 500); }
+  if ((MISSRUN === 2 || (MISSRUN > 2 && MISSRUN % 3 === 2)) && LV.n - CHEERAT >= 10) { CHEERAT = LV.n; setTimeout(() => loveNote(rnd(CHEER), '💪'), 500); }
 }
 function openSheet(ok, title, body, sayT, love){
   const last = G.i >= G.qs.length - 1;
@@ -1297,7 +1297,8 @@ function finish(){
     st.best = Math.max(st.best || 0, pct); st.plays = (st.plays || 0) + 1; st.lesson = true;
     newlyDone = !was && pct >= passOf(c);
     if (c.hw) { const ps = hwById(c.hw).parts; nextC = ps[ps.indexOf(c) + 1]; }
-    else nextC = CHAPTERS[chIdx(c.id) + 1];
+    else nextC = CHAPTERS[chIdx(c.id) + 1] || CHAPTERS[curIdx()];   /* after the last chapter: the first one not passed yet */
+    if (nextC === c) nextC = null;
   }
   const hwSet = c && c.hw ? hwById(c.hw) : null;
   if (G.mode === 'mistakes' && !Object.keys(S.mistakes).length) S.cleared = true;
@@ -1342,7 +1343,8 @@ function finish(){
     ${hwSet ? `<div class="res-j"><div class="j-top"><b>${hwCur(hwSet) ? '📝 Detyrat / Hausaufgaben' : (hwSet.icon || '📘') + ' ' + esc(hwSet.sq)}</b><span>${hwCount(hwSet)}/${hwSet.parts.length}</span></div><div class="jbar"><i style="width:${hwCount(hwSet) / hwSet.parts.length * 100}%"></i></div></div>`
       : c ? `<div class="res-j"><div class="j-top"><b>Udhëtimi / Reise</b><span>${done}/${CHAPTERS.length}</span></div><div class="jbar"><i style="width:${jp}%"></i></div></div>` : ''}
     <div class="actions">
-      ${newlyDone && nextC ? `<button class="cta" data-act="go" data-id="${nextC.id}">${hwSet ? (hwCur(hwSet) ? 'Detyra tjetër' : 'Ushtrimi tjetër') : 'Kapitulli tjetër'} ▶ / Weiter</button>`
+      ${passed && nextC ? `<button class="cta" data-act="go" data-id="${nextC.id}">${hwSet ? (hwCur(hwSet) ? 'Detyra tjetër' : 'Ushtrimi tjetër') : 'Kapitulli tjetër'} ▶ / Weiter</button>
+        <button class="cta light" data-act="again">Luaj përsëri / Nochmal</button>`
         : `<button class="cta" data-act="again">${passed ? 'Luaj përsëri / Nochmal' : '💪 Provo përsëri / Nochmal'}</button>`}
       ${!passed && c && !c.final ? `<button class="cta light" data-act="lesson" data-id="${c.from || c.id}">📖 Përsërit mësimin / Lektion</button>` : ''}
       ${hwSet ? (hwCur(hwSet) ? `<button class="cta light" data-act="hw" data-id="${hwSet.id}">📝 Detyrat / Hausaufgaben</button>` : '<button class="cta light" data-act="chapters">📋 Kapitujt / Kapitel</button>') : ''}
@@ -1392,7 +1394,9 @@ const TOPICS = {
   temporal: ['Kur? vor, nach, bei, ab, bis, in', 'Wann? Temporale Präpositionen', 'vor dem Kurs, nach der Arbeit, beim Training · ab Montag, bis 14 Uhr, in einer Woche (Dativ: dem, der, einem, einer).'],
   demonstr: ['Der ist toll! Den finde ich …', 'Demonstrativpronomen', 'Si nyja: der Gürtel → Der ist toll · das Hemd → Das · die Jacke → Die · den Schirm → Den finde ich schön.'],
   dativ:    ['Më pëlqen: mir, dir, ihm, ihr', 'gefallen, passen, stehen + Dativ', 'ich → mir, du → dir, er → ihm, sie → ihr, wir → uns, ihr → euch, Sie → Ihnen · Die Jacke gefällt mir, die Schuhe gefallen mir.'],
-  komparativ: ['Mirë, më mirë, më së miri', 'gut, besser, am besten', 'gut → besser → am besten · gern → lieber → am liebsten · viel → mehr → am meisten.']
+  komparativ: ['Mirë, më mirë, më së miri', 'gut, besser, am besten', 'gut → besser → am besten · gern → lieber → am liebsten · viel → mehr → am meisten.'],
+  nicht:    ['nicht apo kein?', 'nicht oder kein?', 'Emër pa nyjë ose me ein → kein (keine Zeit, kein Auto). Folje, mbiemër, der/die/das, mein, emra njerëzish → nicht.'],
+  noch:     ['noch, schon, nicht mehr', 'noch / schon', 'schon ↔ noch nicht · noch ↔ nicht mehr · noch ein … = edhe një.']
 };
 const HABEN = /^(habe|hast|hat|haben|habt)$/, MODAL = /^(kann|könn|will|woll|möcht|mag|mög|muss|müss|darf|dürf|soll)/;
 /* finds the grammar topic of a question from what it asks; q.topic in the data wins */
