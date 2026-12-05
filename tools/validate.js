@@ -53,6 +53,21 @@ ctx.W.forEach(w => {
   w.nouns.forEach(n => { if (!dated(n, 3) || !['der', 'die', 'das'].includes(n[0])) err(w.id, `Nomen falsch: ${n.join(',')}`); });
   w.words.forEach(x => { if (!dated(x, 2)) err(w.id, `Wort falsch: ${x.join(',')}`); });
 });
+/* Sprüche oben in app.js (PRAISE, LOVE, LOVE_RARE, CHEER, LEVELS): jeder Eintrag ein Text bzw. [Text] / [sq, de].
+   Ein vergessenes Komma zwischen zwei […] ist gültiges JavaScript, macht aber einen leeren Eintrag (undefined). */
+const appSrc = fs.readFileSync(path.join(root, 'app.js'), 'utf8');
+['PRAISE', 'LOVE', 'LOVE_RARE', 'CHEER', 'LEVELS'].forEach(n => {
+  const i = appSrc.indexOf('const ' + n + ' = ');
+  if (i < 0) return err('app.js', `${n} nicht gefunden`);
+  let j = appSrc.indexOf('[', i), d = 0, k = j;
+  for (; k < appSrc.length; k++) { if (appSrc[k] === '[') d++; else if (appSrc[k] === ']' && --d === 0) break; }
+  let list;
+  try { list = vm.runInNewContext('(' + appSrc.slice(j, k + 1) + ')'); } catch (e) { return err('app.js', `${n} ist kaputt: ${e.message}`); }
+  list.forEach((x, m) => {
+    const ok = Array.isArray(x) ? x.length && x.every(y => typeof y === 'string' && y.trim()) : typeof x === 'string' && x.trim();
+    if (!ok) err('app.js', `${n}: Eintrag ${m + 1} ist leer oder kaputt (fehlt ein Komma?)`);
+  });
+});
 
 /* Info: Kapitel-Wörter, die im Wörter-Training fehlen (nur Hinweis, kein Fehler) */
 const have = new Set(ctx.W.flatMap(w => [...w.nouns.map(n => n[1].toLowerCase()), ...w.words.map(x => x[0].toLowerCase())]));

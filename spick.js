@@ -65,7 +65,7 @@ const SPICK = [
   id:'sz-satz', chip:'🧩 Satzbau', t:'🧩 Rendi i fjalisë', d:'So baut man Sätze',
   ex:[['Ich lerne Deutsch.','Folja në vendin 2.'],['Heute lerne ich Deutsch.','Edhe kur fillon me kohën, folja mbetet e dyta.'],
     ['Lernst du Deutsch?','Pyetje pa W: folja del e para.'],['Ich kann gut tanzen.','können në vendin 2, folja tjetër në fund.'],
-    ['Ich habe Pizza gegessen.','haben në vendin 2, Partizip në fund.'],['Ich stehe um sieben Uhr auf.','aufstehen ndahet: stehe … auf.'],
+    ['Ich habe Pizza gegessen.','haben në vendin 2, Partizip në fund.'],['Ich bin nach Bern gefahren.','Lëvizje (gehen, fahren, kommen, fliegen) dhe bleiben → sein: bin / ist.'],['Ich stehe um sieben Uhr auf.','aufstehen ndahet: stehe … auf.'],
     ['Ich rufe meine Mutter an.','Edhe anrufen, einkaufen, aufräumen ndahen: an / ein / auf në fund.']],
   tip:'Rregulli më i rëndësishëm: <b>folja gjithmonë e dyta</b>, folja e dytë <b>në fund</b>. 🔚'
 },

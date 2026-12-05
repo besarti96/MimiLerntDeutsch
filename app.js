@@ -9,12 +9,12 @@ const LEVELS = [
   ['Ndërtuese fjalish','Satzbauerin'], ['Heroinë e gramatikës','Grammatik-Heldin'], ['Princesha e gjermanishtes','Deutsch-Prinzessin']
 ];
 const PRAISE = [
-  ['Saktë!','Richtig!'], ['Bravo, Mimoza!','Super gemacht!'], ['Shumë mirë!','Sehr gut!'],
+  ['Saktë!','Richtig!'], ['Bravo, Mimoza!','Super gemacht!'], ['Shumë mirë!','Sehr gut!'], ['bravo bre'], ['Loqka jem - klasse'],
   ['E shkëlqyer!','Toll!'], ['Je yll!','Du bist ein Star!'], ['Perfekt!','Perfekt!'], ['UaU!','Klasse!']
 ];
 const LOVE = ['Ich liebe dich Mimi - besarti', 'Te dua shume shume', 'Zemra jem', 'Te due zemrush', 'Loqka jem', 'B-Madhja Jem <3', 'Ich liebe dich zemer', 'Love u Zemer', 'te dua shume shume shume shume shumeee'];
-const CHEER = ['Hajde loqk, mundesh ma mir!', 'E ki dhi krejt', 'euuww Pordha e shtremt - era Lula', 'Leje krejt', 'lesgo Zemer se mundesh ma mire!'];   /* after a few wrong answers in a row */
-const LOVE_RARE = ['bmj - pyetem n chat', 'Love uu', 'bota ime <3', 'puq zemer', '11:11', 'princesha ime'];
+const CHEER = ['Hajde loqk, mundesh ma mir!', 'E ki dhi krejt', 'euuww Pordha e shtremt - era Lula', 'Leje krejt', 'e knaqe', 'lesgo Zemer se mundesh ma mire!'];   /* after a few wrong answers in a row */
+const LOVE_RARE = ['bmj - pyetem n chat', 'Love uu', 'bota ime <3', 'puq zemer', '11:11', 'princesha ime', '<3 ta ha zemren'];
 const OFF = [0, -62, -92, -62, 0, 62, 92, 62];
 
 const esc = s => String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
@@ -1207,7 +1207,7 @@ function correct(note, title){
   else if (milestone) { SND.combo(); buzz([30, 30, 60]); }
   else { SND.ok(); buzz(25); }
   const p = rnd(PRAISE);
-  const t = love || title || (milestone ? `${G.combo} me radhë! 🔥 ${G.combo} in Folge!` : first ? `${p[0]} ${p[1]}` : 'Saktë në provën e dytë! Richtig!');
+  const t = love || title || (milestone ? `${G.combo} me radhë! 🔥 ${G.combo} in Folge!` : first ? p.filter(Boolean).join(' ') : 'Saktë në provën e dytë! Richtig!');   /* a praise can be [sq, de] or just [text] */
   const body = [note || (first && q.type !== 'listen' ? '' : esc(q.e)), weak && `<span class="weaknote">${weak}</span>`].filter(Boolean).join('<br>');
   const sayT = sayOf(q);
   openSheet(true, t, body, sayT, !!love);

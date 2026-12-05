@@ -18,7 +18,8 @@ const WORDS = [
     ['Tut mir leid.','Më vjen keq.'],['Einen Moment, bitte.','Një moment, ju lutem.'],['Entschuldigung!','Më falni!'],['aber','por'],
     ['Gute Besserung!','Shërim të shpejtë!','2026-11-06T11:15'],['leider','fatkeqësisht','2026-11-06T11:15'],['hoffentlich','shpresoj','2026-11-06T11:15'],['toll','super','2026-11-06T11:15'],
     ['Auf Wiederhören!','Mirupafshim! (në telefon)','2026-11-06T11:34'],
-    ['Wie geht es dir?','Si je?','2026-12-05T01:16'],['Es geht.','Ashtu-kështu.','2026-12-05T01:16'],['Nicht so gut.','Jo shumë mirë.','2026-12-05T01:16'],['Und dir?','Po ti?','2026-12-05T01:16'],['Bis später!','Shihemi më vonë!','2026-12-05T01:16'],['Schönes Wochenende!','Fundjavë të këndshme!','2026-12-05T01:16'],['Gleichfalls!','Po ashtu!','2026-12-05T01:16'],['Hier spricht …','Këtu flet …','2026-12-05T01:16'],['Wie bitte?','Si? (nuk dëgjova)','2026-12-05T01:16'],['Langsamer, bitte!','Më ngadalë, ju lutem!','2026-12-05T01:16']]
+    ['Wie geht es dir?','Si je?','2026-12-05T01:16'],['Es geht.','Ashtu-kështu.','2026-12-05T01:16'],['Nicht so gut.','Jo shumë mirë.','2026-12-05T01:16'],['Und dir?','Po ti?','2026-12-05T01:16'],['Bis später!','Shihemi më vonë!','2026-12-05T01:16'],['Schönes Wochenende!','Fundjavë të këndshme!','2026-12-05T01:16'],['Gleichfalls!','Po ashtu!','2026-12-05T01:16'],['Hier spricht …','Këtu flet …','2026-12-05T01:16'],['Wie bitte?','Si? (nuk dëgjova)','2026-12-05T01:16'],['Langsamer, bitte!','Më ngadalë, ju lutem!','2026-12-05T01:16'],
+    ['Wie war dein Wochenende?','Si ishte fundjava jote?','2026-12-06T00:13'],['Kein Problem!','Asnjë problem!','2026-12-06T00:13'],['Könnten Sie …?','A do të mundeshit …?','2026-12-06T00:13']]
 },
 {
   id:'w-essen', emoji:'🍎', color:'#F2545B', sq:'Ushqimi & pijet', de:'Essen & Trinken',
@@ -30,8 +31,10 @@ const WORDS = [
     ['die','Schokolade','çokollata'],['der','Zucker','sheqeri'],['das','Salz','kripa'],
     ['die','Lebensmittel','ushqimet','2026-11-07T15:12'],
     ['die','Bratwurst','salsiçja e pjekur','2026-11-19T21:55'],
-    ['das','Würstchen','salsiçja e vogël','2026-11-22T20:56'],['die','Pommes frites','patatet e skuqura','2026-11-22T20:56'],['die','Spaghetti','shpagetat','2026-11-22T20:56']],
-  words:[['dick','i trashë','2026-11-07T15:12'],['wenig','pak','2026-11-07T15:12']]
+    ['das','Würstchen','salsiçja e vogël','2026-11-22T20:56'],['die','Pommes frites','patatet e skuqura','2026-11-22T20:56'],['die','Spaghetti','shpagetat','2026-11-22T20:56'],
+    ['die','Zwiebel','qepa','2026-12-06T00:13'],['der','Knoblauch','hudhra','2026-12-06T00:13'],['die','Karotte','karota','2026-12-06T00:13'],['der','Pfeffer','piperi','2026-12-06T00:13'],['das','Gramm','grami','2026-12-06T00:13'],['der','Liter','litri','2026-12-06T00:13'],['die','Suppe','supa','2026-12-06T00:13']],
+  words:[['dick','i trashë','2026-11-07T15:12'],['wenig','pak','2026-11-07T15:12'],
+    ['schneiden','pres','2026-12-06T00:13'],['braten','skuq','2026-12-06T00:13'],['dazugeben','shtoj','2026-12-06T00:13']]
 },
 {
   id:'w-bestellen', emoji:'🍽️', color:'#EE7A0C', sq:'Në restorant', de:'Bestellen & Restaurant',
@@ -51,10 +54,12 @@ const WORDS = [
     ['der','Teppich','qilimi'],['die','Lampe','llamba'],['der','Spiegel','pasqyra'],['das','Fenster','dritarja'],['die','Tür','dera'],
     ['die','Waschmaschine','lavatriçja'],['der','Kühlschrank','frigoriferi'],['der','Herd','shporeti'],['der','Fernseher','televizori'],['die','Wohnung','banesa'],
     ['der','Stock','kati','2026-11-06T11:15'],
-    ['die','Sachen','gjërat','2026-11-06T11:34']],
+    ['die','Sachen','gjërat','2026-11-06T11:34'],
+    ['die','Miete','qiraja','2026-12-06T00:13'],['die','Nebenkosten','shpenzimet shtesë','2026-12-06T00:13'],['der','Quadratmeter','metri katror','2026-12-06T00:13'],['der','Vermieter','qiradhënësi','2026-12-06T00:13'],['der','Nachbar','fqinji','2026-12-06T00:13'],['die','Nachbarin','fqinja','2026-12-06T00:13'],['das','Paket','pakoja','2026-12-06T00:13'],['das','Treppenhaus','shkallët e pallatit','2026-12-06T00:13'],['der','Zettel','shënimi','2026-12-06T00:13'],['die','Blume','lulja','2026-12-06T00:13'],['die','Wäsche','rrobat për larje','2026-12-06T00:13'],['der','Müll','plehrat','2026-12-06T00:13'],['die','Hausarbeit','punët e shtëpisë','2026-12-06T00:13'],['der','Staubsauger','fshesa elektrike','2026-12-06T00:13']],
   words:[['möbliert','e mobiluar'],['groß','i madh'],['klein','i vogël'],['hell','me dritë'],['dunkel','i errët'],['neu','i ri'],['alt','i vjetër'],
     ['leise','i qetë','2026-10-30T21:56'],['laut','me zë të lartë','2026-10-30T21:56'],['ziemlich','mjaft','2026-10-30T21:56'],
-    ['ruhig','i qetë','2026-11-07T15:12']]
+    ['ruhig','i qetë','2026-11-07T15:12'],
+    ['frei','i lirë','2026-12-06T00:13'],['ab sofort','që tani','2026-12-06T00:13'],['gießen','ujis','2026-12-06T00:13'],['putzen','pastroj','2026-12-06T00:13'],['waschen','laj','2026-12-06T00:13'],['abwaschen','laj enët','2026-12-06T00:13'],['aufhängen','var','2026-12-06T00:13'],['staubsaugen','fshij me fshesë elektrike','2026-12-06T00:13'],['den Müll rausbringen','nxjerr plehrat','2026-12-06T00:13']]
 },
 {
   id:'w-zeit', emoji:'🕐', color:'#7650F0', sq:'Ora & koha', de:'Uhrzeit & Zeit',
@@ -74,7 +79,8 @@ const WORDS = [
     ['zweimal','dy herë','2026-11-07T15:12'],
     ['vor dem Kurs','para kursit','2026-11-11T21:52'],['nach dem Kurs','pas kursit','2026-11-11T21:52'],['beim Training','gjatë stërvitjes','2026-11-11T21:52'],['gleich','menjëherë','2026-11-11T21:52'],
     ['ab','që nga','2026-11-11T21:52'],['bis','deri','2026-11-11T21:52'],['in einer Woche','pas një jave','2026-11-11T21:52'],['Wie lange?','Sa kohë?','2026-11-11T21:52'],['Ab wann?','Që kur?','2026-11-11T21:52'],['Bis wann?','Deri kur?','2026-11-11T21:52'],
-    ['halb sieben','6:30','2026-12-05T01:16'],['später','më vonë','2026-12-05T01:16']]
+    ['halb sieben','6:30','2026-12-05T01:16'],['später','më vonë','2026-12-05T01:16'],
+    ['dann','pastaj','2026-12-06T00:13']]
 },
 {
   id:'w-tage', emoji:'📅', color:'#0E9F8E', sq:'Ditët e javës', de:'Die Wochentage',
@@ -107,11 +113,13 @@ const WORDS = [
   nouns:[['der','Supermarkt','supermarketi'],['die','Packung','paketa'],['die','Dose','kanoçja'],['die','Flasche','shishja'],['das','Kilo','kilogrami'],
     ['das','Obst','frutat'],['das','Gemüse','perimet'],['der','Joghurt','jogurti'],['das','Öl','vaji'],['die','Wurst','salsiçja'],['der','Wein','vera'],['das','Mehl','mielli'],
     ['die','Kasse','arka','2026-11-06T11:15'],
-    ['der','Gemüseladen','dyqani i perimeve','2026-11-06T11:34']],
+    ['der','Gemüseladen','dyqani i perimeve','2026-11-06T11:34'],
+    ['der','Einkaufswagen','karroca','2026-12-06T00:13'],['die','Tüte','qesja','2026-12-06T00:13'],['der','Kassenbon','kuponi','2026-12-06T00:13']],
   words:[['brauchen','më duhet'],['kaufen','blej'],['schmecken','ka shije'],['noch','akoma'],['Wie viel kostet das?','Sa kushton kjo?'],
     ['Was brauchen wir?','Çfarë na duhet?'],
     ['verkaufen','shes','2026-11-06T11:34'],
-    ['Noch etwas?','Diçka tjetër?','2026-12-05T01:16'],['Das ist alles.','Kaq.','2026-12-05T01:16']]
+    ['Noch etwas?','Diçka tjetër?','2026-12-05T01:16'],['Das ist alles.','Kaq.','2026-12-05T01:16'],
+    ['im Angebot','në ofertë','2026-12-06T00:13'],['Wo finde ich …?','Ku e gjej …?','2026-12-06T00:13'],['Bar oder mit Karte?','Me para apo me kartë?','2026-12-06T00:13']]
 },
 {
   id:'w-hobbys', emoji:'🎨', color:'#D6409F', sq:'Hobi-t', de:'Hobbys & Freizeit',
@@ -127,7 +135,8 @@ const WORDS = [
     ['klettern','ngjitem'],['Fahrrad fahren','vozis biçikletë'],['Ski fahren','bëj ski'],['Fußball spielen','luaj futboll'],
     ['Gitarre spielen','luaj kitarë'],['Musik hören','dëgjoj muzikë'],['fernsehen','shikoj televizor'],['spazieren gehen','shëtis'],['surfen','bëj surf'],
     ['lustig','i gëzuar','2026-11-06T11:15'],
-    ['Hast du Zeit?','A ke kohë?','2026-12-05T01:16'],['Gern!','Me qejf!','2026-12-05T01:16'],['Gute Idee!','Ide e mirë!','2026-12-05T01:16'],['Bis dann!','Shihemi atëherë!','2026-12-05T01:16']]
+    ['Hast du Zeit?','A ke kohë?','2026-12-05T01:16'],['Gern!','Me qejf!','2026-12-05T01:16'],['Gute Idee!','Ide e mirë!','2026-12-05T01:16'],['Bis dann!','Shihemi atëherë!','2026-12-05T01:16'],
+    ['feiern','festoj','2026-12-06T00:13']]
 },
 {
   id:'w-verben', emoji:'🏃‍♀️', color:'#16A34A', sq:'Foljet', de:'Wichtige Verben',
@@ -144,7 +153,8 @@ const WORDS = [
     ['duschen','bëj dush','2026-11-11T21:52'],['stören','shqetësoj','2026-11-11T21:52'],['nähen','qep','2026-11-11T21:52'],['sortieren','rendit, sistemoj','2026-11-11T21:52'],
     ['frieren','kam ftohtë','2026-11-19T21:55'],
     ['gehören','i përket','2026-11-22T20:56'],['glauben','besoj','2026-11-22T20:56'],
-    ['sich treffen','takohem','2026-12-05T01:16'],['umsteigen','ndërroj (tren, autobus)','2026-12-05T01:16'],['buchstabieren','gërmëzoj','2026-12-05T01:16'],['zurückrufen','marr përsëri në telefon','2026-12-05T01:16']]
+    ['sich treffen','takohem','2026-12-05T01:16'],['umsteigen','ndërroj (tren, autobus)','2026-12-05T01:16'],['buchstabieren','gërmëzoj','2026-12-05T01:16'],['zurückrufen','marr përsëri në telefon','2026-12-05T01:16'],
+    ['gegangen','shkuar (gehen)','2026-12-06T00:13'],['gefahren','shkuar me mjet (fahren)','2026-12-06T00:13'],['gekommen','ardhur (kommen)','2026-12-06T00:13'],['geflogen','fluturuar (fliegen)','2026-12-06T00:13'],['geblieben','ndenjur (bleiben)','2026-12-06T00:13'],['aufgestanden','ngritur (aufstehen)','2026-12-06T00:13'],['geschlafen','fjetur (schlafen)','2026-12-06T00:13'],['getroffen','takuar (treffen)','2026-12-06T00:13'],['gesehen','parë (sehen)','2026-12-06T00:13']]
 },
 {
   id:'w-trennbar', emoji:'⏰', color:'#7650F0', added:'2026-10-26T08:00', sq:'Foljet e ndashme', de:'Trennbare Verben',
@@ -181,12 +191,14 @@ const WORDS = [
   nouns:[['der','Führerschein','patenta','2026-10-30T21:56'],['das','Amt','zyra shtetërore','2026-10-30T21:56'],['die','Autovermietung','agjencia e makinave me qira','2026-10-30T21:56'],['der','Bus','autobusi','2026-10-30T21:56'],['die','Fahrkarte','bileta','2026-10-30T21:56'],['der','Fahrkartenautomat','automati i biletave','2026-10-30T21:56'],['die','Fahrt','udhëtimi','2026-10-30T21:56'],['der','Antrag','kërkesa (formulari)','2026-10-30T21:56'],['der','Ausweis','letërnjoftimi','2026-10-30T21:56'],['der','Personalausweis','letërnjoftimi','2026-10-30T21:56'],['der','Reisepass','pasaporta','2026-10-30T21:56'],['die','Kreditkarte','karta e kreditit','2026-10-30T21:56'],['das','Ziel','destinacioni','2026-10-30T21:56'],['das','Wechselgeld','kusuri','2026-10-30T21:56'],['der','Laden','dyqani','2026-10-30T21:56'],['der','Flughafen','aeroporti','2026-10-30T21:56'],
     ['der','Pass','pasaporta','2026-11-06T11:15'],['das','Gepäck','bagazhi','2026-11-06T11:15'],['das','Fahrrad','biçikleta','2026-11-06T11:15'],['der','Fernbus','autobusi ndërqytetës','2026-11-06T11:15'],['der','Parkplatz','parkingu','2026-11-06T11:15'],['die','Bushaltestelle','stacioni i autobusit','2026-11-06T11:15'],
     ['das','Papier','dokumenti (letra)','2026-11-06T11:34'],['der','Radweg','rruga e biçikletave','2026-11-06T11:34'],
-    ['das','Gleis','binari','2026-12-05T01:16'],['die','Abfahrt','nisja','2026-12-05T01:16'],['die','Ankunft','mbërritja','2026-12-05T01:16'],['die','Verspätung','vonesa','2026-12-05T01:16'],['die','Durchsage','njoftimi me zë','2026-12-05T01:16'],['der','Schalter','sporteli','2026-12-05T01:16']],
+    ['das','Gleis','binari','2026-12-05T01:16'],['die','Abfahrt','nisja','2026-12-05T01:16'],['die','Ankunft','mbërritja','2026-12-05T01:16'],['die','Verspätung','vonesa','2026-12-05T01:16'],['die','Durchsage','njoftimi me zë','2026-12-05T01:16'],['der','Schalter','sporteli','2026-12-05T01:16'],
+    ['das','Geburtsdatum','data e lindjes','2026-12-06T00:13'],['der','Geburtsort','vendi i lindjes','2026-12-06T00:13'],['die','Staatsangehörigkeit','shtetësia','2026-12-06T00:13'],['der','Familienstand','gjendja civile','2026-12-06T00:13'],['die','Unterschrift','nënshkrimi','2026-12-06T00:13']],
   words:[['mieten','marr me qira','2026-10-30T21:56'],['gültig','i vlefshëm','2026-10-30T21:56'],['ausländisch','i huaj','2026-10-30T21:56'],['international','ndërkombëtar','2026-10-30T21:56'],['zu jung','shumë i ri','2026-10-30T21:56'],['Na los!','Hajde!','2026-10-30T21:56'],['Sieh mal!','Shiko pak!','2026-10-30T21:56'],['Komm mit!','Eja me mua!','2026-10-30T21:56'],
     ['erlaubt','e lejuar','2026-11-06T11:15'],['verboten','e ndaluar','2026-11-06T11:15'],['parken','parkoj','2026-11-06T11:15'],['langsam','ngadalë','2026-11-06T11:15'],
     ['unterschreiben','nënshkruaj','2026-11-06T11:34'],
     ['Seien Sie leise!','Bëni qetësi!','2026-11-10T16:32'],
-    ['hin und zurück','vajtje-ardhje','2026-12-05T01:16'],['der nächste Zug','treni i radhës','2026-12-05T01:16'],['direkt','direkt','2026-12-05T01:16']]
+    ['hin und zurück','vajtje-ardhje','2026-12-05T01:16'],['der nächste Zug','treni i radhës','2026-12-05T01:16'],['direkt','direkt','2026-12-05T01:16'],
+    ['sich anmelden','regjistrohem','2026-12-06T00:13'],['dabei haben','kam me vete','2026-12-06T00:13']]
 },
 {
   id:'w-verkehr', emoji:'🚦', color:'#16A34A', added:'2026-11-10T16:32', sq:'Trafiku & drejtimet', de:'Verkehr & Wegbeschreibung',
@@ -320,6 +332,16 @@ const WORDS = [
   nouns:[],
   words:[['nicht','nuk, jo','2026-12-05T01:16'],['kein','asnjë, nuk (me emër)','2026-12-05T01:16'],['doch','po (pas mohimit)','2026-12-05T01:16'],['ein bisschen','pak','2026-12-05T01:16'],
     ['schon','tashmë','2026-12-05T01:16'],['noch nicht','ende jo','2026-12-05T01:16'],['nicht mehr','jo më','2026-12-05T01:16'],['gegen','kundër','2026-12-05T01:16']]
+},
+{
+  id:'w-feste', emoji:'🎉', color:'#D6409F', added:'2026-12-06T00:13', sq:'Urime & feste', de:'Glückwünsche & Feste',
+  nouns:[['der','Geburtstag','ditëlindja','2026-12-06T00:13'],['die','Prüfung','provimi','2026-12-06T00:13'],['die','Reise','udhëtimi','2026-12-06T00:13'],['das','Geschenk','dhurata','2026-12-06T00:13']],
+  words:[['Herzlichen Glückwunsch!','Urime!','2026-12-06T00:13'],['Frohe Weihnachten!','Gëzuar Krishtlindjet!','2026-12-06T00:13'],['Guten Rutsch!','Gëzuar Vitin e Ri! (para Vitit të Ri)','2026-12-06T00:13'],['Viel Glück!','Shumë fat!','2026-12-06T00:13'],['Gute Reise!','Rrugë të mbarë!','2026-12-06T00:13'],['Viel Spaß!','Kalofsh mirë!','2026-12-06T00:13'],['einladen','ftoj','2026-12-06T00:13']]
+},
+{
+  id:'w-gefuehle', emoji:'😊', color:'#7650F0', added:'2026-12-06T00:13', sq:'Ndjenjat', de:'Gefühle',
+  nouns:[['die','Angst','frika','2026-12-06T00:13'],['die','Lust','qejfi, dëshira','2026-12-06T00:13'],['das','Gefühl','ndjenja','2026-12-06T00:13']],
+  words:[['froh','i gëzuar','2026-12-06T00:13'],['glücklich','i lumtur','2026-12-06T00:13'],['traurig','i trishtuar','2026-12-06T00:13'],['nervös','nervoz','2026-12-06T00:13'],['Mir ist langweilig.','Më mërzitet.','2026-12-06T00:13'],['Keine Angst!','Mos ki frikë!','2026-12-06T00:13'],['Das schaffst du!','Do t’ia dalësh!','2026-12-06T00:13']]
 }
 
 ];
