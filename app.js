@@ -12,8 +12,8 @@ const PRAISE = [
   ['Saktë!','Richtig!'], ['Bravo, Mimoza!','Super gemacht!'], ['Shumë mirë!','Sehr gut!'],
   ['E shkëlqyer!','Toll!'], ['Je yll!','Du bist ein Star!'], ['Perfekt!','Perfekt!'], ['UaU!','Klasse!']
 ];
-const LOVE = ['Ich liebe dich Mimi - besarti', 'Te dua shume shume', 'Zemra jem', 'Te due zemrush', 'Loqka jem', 'B-Madhja Jem <3', 'Ich liebe dich zemer'];
-const CHEER = ['Hajde loqk, mundesh ma mir!', 'e ki dhi krejt', 'euuww Pordha e shtremt', 'Leje krejt', 'lesgo'];   /* after a few wrong answers in a row */
+const LOVE = ['Ich liebe dich Mimi - besarti', 'Te dua shume shume', 'Zemra jem', 'Te due zemrush', 'Loqka jem', 'B-Madhja Jem <3', 'Ich liebe dich zemer', 'Love u Zemer', 'te dua shume shume shume shume shumeee'];
+const CHEER = ['Hajde loqk, mundesh ma mir!', 'E ki dhi krejt', 'euuww Pordha e shtremt - era Lula', 'Leje krejt', 'lesgo Zemer se mundesh ma mire!'];   /* after a few wrong answers in a row */
 const LOVE_RARE = ['bmj - pyetem n chat', 'Love uu', 'bota ime <3', 'puq zemer', '11:11', 'princesha ime'];
 const OFF = [0, -62, -92, -62, 0, 62, 92, 62];
 
