@@ -3,7 +3,7 @@
 const $ = s => document.querySelector(s);
 const app = $('#app'), sheet = $('#sheet'), toastEl = $('#toast'), scrim = $('#scrim');
 const KEY = 'mimi-deutsch-v2', OLD_KEY = 'mimi-deutsch-v1';
-const ROUND = 10, FINAL_ROUND = 15, PASS = 70, XP_LVL = 100, GOAL = 50;
+const ROUND = 10, FINAL_ROUND = 15, PASS = 80, XP_LVL = 100, GOAL = 50;
 const LEVELS = [
   ['Fillestare','Anfängerin'], ['Eksploruese','Entdeckerin'], ['Gjuetare fjalësh','Wortjägerin'],
   ['Ndërtuese fjalish','Satzbauerin'], ['Heroinë e gramatikës','Grammatik-Heldin'], ['Princesha e gjermanishtes','Deutsch-Prinzessin']
@@ -54,6 +54,14 @@ if (!S.ss) {
     : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [ss(k), ss(x)])) : v;
   ['mistakes', 'miss', 'okRun', 'hist'].forEach(k => { S[k] = ss(S[k]); });
   S.ss = true;
+}
+/* pass mark 70 → 80 %: what was passed with 70–79 % stays passed (best set to 80); tests keep their own pass */
+if (!S.p80) {
+  [[S.ch, CHAPTERS], [S.hw, HWP]].forEach(([box, list]) => Object.entries(box).forEach(([id, r]) => {
+    const c = list.find(x => x.id === id);
+    if (c && !c.pass && r && r.best >= 70 && r.best < 80) r.best = 80;
+  }));
+  S.p80 = true;
 }
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
 const today = () => new Date().toLocaleDateString('sv');
@@ -862,7 +870,7 @@ function start(mode, id){
   if (mode === 'chapter') { rec(chById(id), true).lesson = true; save(); }
   const qs = buildRound(mode, id);
   if (!qs.length) return home();
-  G = {mode, id, qs, i:0, ok:0, first:0, xp:0, combo:0, maxCombo:0, tries:0, locked:false, hint:false, love:false, lvBefore:level(),
+  G = {mode, id, qs, i:0, ok:0, pts:0, first:0, xp:0, combo:0, maxCombo:0, tries:0, locked:false, hint:false, love:false, lvBefore:level(),
     test: mode === 'chapter' && !!chById(id).test};
   SND.page(); renderQ();
 }
@@ -1186,7 +1194,7 @@ function tryAgain(msg){
 }
 function correct(note, title){
   const q = cur(), first = G.tries === 0;
-  G.ok++; loveTick(); MISSRUN = 0;
+  G.ok++; G.pts += first ? 1 : .5; loveTick(); MISSRUN = 0;   /* score: 1st try 1 point, 2nd try ½ */
   if (first) { G.first++; G.combo++; G.maxCombo = Math.max(G.maxCombo, G.combo); } else G.combo = 0;
   const gain = !first ? 5 : G.hint ? 6 : 10 + Math.min(G.combo - 1, 5) * 2;
   G.xp += gain; S.xp += gain; rollDay(); S.dayXp += gain;
@@ -1200,6 +1208,9 @@ function correct(note, title){
     else if (r.d === today()) weak = `💪 ${dots(r.n)} Saktë! Pika tjetër vjen nesër.${sm('Heute schon gezählt, morgen gibt es den nächsten Punkt.')}`;
     else if (r.n + 1 >= WEAK_OK) { delete S.mistakes[wk]; delete S.okRun[wk]; G.out = (G.out || 0) + 1; weak = `🎉 ${dots(WEAK_OK)} Doli nga pikat e dobëta!${sm('3 Tage richtig: keine Schwäche mehr!')}`; }
     else { S.okRun[wk] = {n:r.n + 1, d:today()}; weak = `💪 Pikë e dobët ${dots(r.n + 1)} ${r.n + 1}/${WEAK_OK}. Nesër pika tjetër!${sm(`Noch ${WEAK_OK - r.n - 1} Tag${WEAK_OK - r.n - 1 > 1 ? 'e' : ''} richtig, dann ist sie weg.`)}`; }
+  } else if (!first && !G.test) {   /* right only on the 2nd try: still a weak spot */
+    const st = clean({...q}); delete st.wk;
+    S.mistakes[q.key] = st; S.miss[q.key] = (S.miss[q.key] || 0) + 1; S.okRun[q.key] = {n:0, d:null}; histAdd(q);
   }
   save(); xpPop(gain);
   const milestone = first && [3, 5, 7, 10, 15].includes(G.combo);
@@ -1292,8 +1303,9 @@ function next(){
 }
 
 /* ================= Result ================= */
+const half = x => Number.isInteger(x) ? x : (Math.floor(x) || '') + '½';
 function finish(){
-  const total = G.qs.length, pct = Math.round(G.ok / total * 100);
+  const total = G.qs.length, pct = Math.round(G.pts / total * 100);
   S.rounds++; if (G.first === total) S.perfect++;
   const streakUp = bumpStreak();
   let c = null, newlyDone = false, nextC = null;
@@ -1331,7 +1343,7 @@ function finish(){
   app.style.setProperty('--tc', c ? c.color : wc ? wc.color : 'var(--brand)');
   app.innerHTML = `<section class="res">
     <div class="big-e">${e}</div>
-    <h1>${G.ok}/${total}</h1>
+    <h1>${half(G.pts)}/${total} <small>· ${pct}%</small></h1>
     <p class="msg">${msq}</p><p class="de">${mde}</p>
     <div class="tiles">
       <div class="tile xp"><b id="xpc">+0</b><small>XP</small></div>
