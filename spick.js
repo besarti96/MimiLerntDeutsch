@@ -13,7 +13,7 @@ const SPICK = [
   tr:[['','','Kush je ti?'],['','','Çfarë bën?'],['','','Ku banon?'],['','','Nga vjen?'],['','','Ku po shkon?'],['','','Kur vjen?'],['','','Si quhesh?'],['','','Sa kushton kjo?'],['','','Sa është ora?'],['','','Pse mëson gjermanisht?']],
      table:[['<b>wer</b>','kush','Wer bist du?'],['<b>was</b>','çfarë','Was machst du?'],['<b>wo</b>','ku','Wo wohnst du?'],
     ['<b>woher</b>','nga','Woher kommst du?'],['<b>wohin</b>','për ku','Wohin gehst du?'],['<b>wann</b>','kur','Wann kommst du?'],
-    ['<b>wie</b>','si','Wie heißt du?'],['<b>wie viel</b>','sa','Wie viel kostet das?'],['<b>wie spät</b>','sa është ora','Wie spät ist es?'],
+    ['<b>wie</b>','si','Wie heisst du?'],['<b>wie viel</b>','sa','Wie viel kostet das?'],['<b>wie spät</b>','sa është ora','Wie spät ist es?'],
     ['<b>warum</b>','pse','Warum lernst du Deutsch?']],
   tip:'Pas fjalës pyetëse vjen menjëherë <b>folja</b>: Wo <b>wohnst</b> du?'
 },
@@ -80,15 +80,15 @@ const SPICK = [
   id:'sz-zahl', chip:'🔢 Zahlen', t:'🔢 Numrat', d:'Die Zahlen',
   th:['','Gjermanisht'], say:1,
   table:[['1–5','eins, zwei, drei, vier, fünf'],['6–12','sechs, sieben, acht, neun, zehn, elf, zwölf'],['13–15','dreizehn, vierzehn, fünfzehn'],
-    ['16–19','sechzehn, siebzehn, achtzehn, neunzehn'],['20–50','zwanzig, dreißig, vierzig, fünfzig'],['60–90','sechzig, siebzig, achtzig, neunzig'],
+    ['16–19','sechzehn, siebzehn, achtzehn, neunzehn'],['20–50','zwanzig, dreissig, vierzig, fünfzig'],['60–90','sechzig, siebzig, achtzig, neunzig'],
     ['21','einundzwanzig'],['45','fünfundvierzig'],['100','hundert'],['1000','tausend']],
   tip:'21 = <b>ein</b>und<b>zwanzig</b>: së pari 1, pastaj 20. Kujdes: sechzehn, siebzehn.'
 },
 {
   id:'sz-uhr', chip:'⏰ Uhrzeit', t:'⏰ Ora', d:'Die Uhrzeit',
   th:['','Në bisedë','Zyrtare'], say:1,
-  table:[['8:00','acht Uhr','acht Uhr'],['8:15','Viertel nach acht','acht Uhr fünfzehn'],['8:30','halb neun','acht Uhr dreißig'],
-    ['8:45','Viertel vor neun','acht Uhr fünfundvierzig'],['15:30','halb vier','fünfzehn Uhr dreißig']],
+  table:[['8:00','acht Uhr','acht Uhr'],['8:15','Viertel nach acht','acht Uhr fünfzehn'],['8:30','halb neun','acht Uhr dreissig'],
+    ['8:45','Viertel vor neun','acht Uhr fünfundvierzig'],['15:30','halb vier','fünfzehn Uhr dreissig']],
   tip:'<b>halb</b> + ora <b>tjetër</b>: 8:30 = halb <b>neun</b>.'
 },
 {
@@ -118,10 +118,10 @@ const SPICK = [
 {
   id:'sz-wo', chip:'📍 Wo? · Wohin?', t:'📍 Ku? Për ku? Me çfarë?', d:'Wo? Wohin? Womit?',
   th:['Deutsch','Shqip'], say:0,
-  table:[['mit dem Bus · mit der U-Bahn · zu Fuß','Me çfarë? der, das → dem · die → der'],['zum Arzt · zur Apotheke · zu Walter','Për ku? zu + dem = zum · zu + der = zur'],
+  table:[['mit dem Bus · mit der U-Bahn · zu Fuss','Me çfarë? der, das → dem · die → der'],['zum Arzt · zur Apotheke · zu Walter','Për ku? zu + dem = zum · zu + der = zur'],
     ['nach Wien · in die Schweiz · nach Hause','Për ku? qytet, shtet, shtëpi'],['beim Arzt · in der Apotheke · zu Hause','Ku? bei + dem = beim'],
     ['auf dem Parkplatz · an der Ampel · hinter den Häusern','Ku? dem / der / den …n'],['an, auf, hinter, in, neben, über, unter, vor, zwischen','te, mbi, pas, në, pranë, sipër, nën, para, midis'],
-    ['Gehen Sie geradeaus und dann die zweite Straße rechts.','Ecni drejt, pastaj rruga e dytë djathtas.']],
+    ['Gehen Sie geradeaus und dann die zweite Strasse rechts.','Ecni drejt, pastaj rruga e dytë djathtas.']],
   tip:'<b>links</b> ⬅️ · <b>geradeaus</b> ⬆️ · <b>rechts</b> ➡️ · an + dem = <b>am</b> · in + dem = <b>im</b>'
 },
 {
@@ -130,6 +130,6 @@ const SPICK = [
     ['Können Sie das bitte wiederholen?','A mund ta përsërisni, ju lutem?'],['Wie sagt man das auf Deutsch?','Si thuhet kjo gjermanisht?'],
     ['Was bedeutet das?','Çfarë do të thotë kjo?'],['Wie schreibt man das?','Si shkruhet kjo?'],['Entschuldigung!','Më falni!'],
     ['Ich hätte gern …','Do të doja …'],['Die Rechnung, bitte.','Llogarinë, ju lutem.'],
-    ['Haben Sie morgen einen Termin frei?','A keni nesër një takim të lirë?'],['Sehr geehrte Damen und Herren, … Mit freundlichen Grüßen','letër zyrtare (Sie): fillimi … fundi']]
+    ['Haben Sie morgen einen Termin frei?','A keni nesër një takim të lirë?'],['Sehr geehrte Damen und Herren, … Mit freundlichen Grüssen','letër zyrtare (Sie): fillimi … fundi']]
 }
 ];

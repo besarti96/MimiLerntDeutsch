@@ -78,6 +78,7 @@ Diese Datei reicht, um die App zu verstehen. Kurzfassung, die Details stehen in 
 - Warm, ermutigend, Emojis. Fehler freundlich: „Shumicën e ke bërë mirë! Vetëm …“.
 - Erklärungen `e` und Hinweise `h` kurz, auf Albanisch, mit `→` und `=`.
 - **Erklärfolien bekommen Übersetzungen** (`tr` in Tabellen, `<i class="tr">(…)</i>` in Tipps). **Aufgaben bekommen keine** Übersetzung, Mimi soll selbst denken.
+- **Schweizer Schreibweise: immer „ss“, nie „ß“** (Strasse, heissen, gross; Mimi lebt in der Schweiz), auch wenn das Buch ß schreibt. `node tools/validate.js` meldet jedes ß.
 - Vorgelesen (Sprachausgabe de-DE) wird nur Deutsch. Text in Klammern, `…` und `___` werden nicht gesprochen.
 
 ## Die Reise (`data.js`)
@@ -89,8 +90,6 @@ Diese Datei reicht, um die App zu verstehen. Kurzfassung, die Details stehen in 
 - Nach jeder **bestandenen** Runde zeigt das Ergebnis „Kapitulli tjetër ▶ / Weiter“ zum nächsten Kapitel (auch beim Wiederholen schon bestandener Kapitel), dazu „Nochmal“. Nach dem letzten Kapitel führt der Knopf zum ersten noch nicht bestandenen.
 - **Zusatz-Kapitel außerhalb des Buches** (Alltag, Mimis Schwächen): `lek:'🏠'` statt einer Zahl, das erste mit `unit:['Jeta e përditshme 🏠','Alltag: Deutsch für jeden Tag']`. Auf der Lektionsleiste steht dann 🏠 statt „L14“. Sie stehen am Ende der Reise; spätere Buch-Lektionen (L14 …) kommen einfach dahinter. Sonst genau wie Buchkapitel gebaut (Vorlage oben, mit `hear`, `order`, Wörtern), nur ohne „Bravo“/„Kujdes“ aus dem Buch.
 - **Mimis bekannte Schwächen** (in neuen Kapiteln, Höraufgaben und Ablenkern immer wieder einbauen): Wie geht es dir/Ihnen? (Dativ mir/dir/Ihnen), doch nach nicht/kein, nicht oder kein, noch/schon/noch nicht/nicht mehr, die Zahlen 6 und 7 (sechzehn/sechzig ohne s, siebzehn/siebzig ohne en, 67 ↔ 76, halb sieben = 6:30). Eigene Kapitel dazu: `wiegehts`, `nichtkein`, `janeindoch`, `nochschon`, `zahlen67`.
-- **Alltag-Kapitel bisher** (🏠, 21 Stück): wiegehts, nichtkein, janeindoch, nochschon, zahlen67, imcafe, verabredung, apotheke, busbahn, anrufen, habensein (Perfekt mit **sein**, neu gegenüber dem Buch), wochenende, wuensche, formular, wohnungssuche, nachbarn, haushalt, kochen, supermarkt, gefuehle, verwechslung. Neue Alltag-Themen vorher damit abgleichen, damit nichts doppelt entsteht.
-- **`verwechslung`** ist ein großes Wiederholungs-Kapitel (`n:15`, über 50 Aufgaben) mit Wörtern, die Mimi verwechselt: Montag / morgen / der Morgen, noch / nicht / nichts / nie, doch ↔ noch, am / um / im, schon / schön, Kuchen / Küche / kochen, kennen / können / wissen, sie / Sie / ihr / Ihr, Uhr / Stunde. Neue Verwechslungen, die Besart meldet, dort als Folie + Aufgaben ergänzen (Wiederholung von Stoff aus anderen Kapiteln ist dort ausdrücklich erwünscht). Bei Lücken, wo zwei Optionen grammatisch gingen, entscheidet ein `h` mit dem Sinn (z. B. „⏳ ende“).
 - Jedes Buch hat ein `final:true`-Kapitel am Ende (testet nur sein eigenes Buch). Kapitel eines neuen Buches kommen **hinter** das Finale des alten.
 - Die Karte rendert immer die ganze Reise, sichtbar sind aber nur die letzten 2 und nächsten 3 Schritte um den aktiven Schritt (hervorgehoben mit „📍 Je këtu“). Davor und danach liegen Faltbereiche (`#fold-up`, `#fold-down`), die an Ort und Stelle aufgehen, ohne dass der aktive Schritt verrutscht (`mapFold`). Die Lektions-Leiste (L1, L2 …) gleitet zu einer Lektion (`mapJump`). Kein Karten-/Karussell-Design: Es soll eine Reise bleiben.
 
@@ -164,21 +163,9 @@ Mimi soll Deutsch nicht nur lesen, sondern **verstehen, was sie hört, und darau
 - Eine **feste** Höraufgabe nur, wenn etwas Bestimmtes gehört werden soll (z. B. ein Hörtext, der im Buch abgedruckt ist): `{type:'listen', lk:'ssq', psq, pde, say:'deutscher Satz', o:[…], a, e}`. `say` wird nur vorgelesen, nie angezeigt; `o`/`a` auf Deutsch (`wde`/`sde`/`ans`) oder Albanisch (`wsq`/`ssq`).
 - Prüfen: In der Testrunde muss jede neue Runde mindestens 2 Höraufgaben haben, davon eine `sinn` und mindestens 1 Satz; alle mit Antwort in den Optionen und ohne doppelte Optionen.
 
-## Sprüche: Lob, Liebe, Mut (`app.js`, ganz oben)
+## Sprüche (`app.js`, ganz oben)
 
-Die Sprüche stehen als Listen ganz oben in `app.js`. **Besart schreibt sie selbst**, in seinem Albanisch (Gheg, z. B. „Te due zemrush“, „mundesh ma mir“): nie korrigieren oder umformulieren, nur übernehmen.
-
-| Liste | Wann Mimi sie sieht |
-|---|---|
-| `PRAISE` | bei jeder richtigen Antwort ein zufälliger Lobspruch `[Albanisch, Deutsch]` oder nur `[Text]` |
-| `LOVE` | 1–2 Liebessprüche pro Sitzung (neue Sitzung nach 30 Min. Pause): kleines Herz-Schild nach 3–8 Antworten, manchmal groß bei einer langen Glückssträhne oder am Rundenende |
-| `LOVE_RARE` | wie `LOVE`, aber selten (15 % der Liebessprüche) |
-| `CHEER` | Mut-Spruch mit 💪 nach 2 falsch beantworteten Fragen in Folge (dann alle 3 weiteren), höchstens einmal in 10 Antworten |
-| `LEVELS` | Level-Namen `[Albanisch, Deutsch]` |
-
-Alle Listen sind Arrays; die App wählt mit `rnd(…)` zufällig einen Eintrag. Neue Sprüche einfach in die passende Liste schreiben.
-
-⚠ **Komma nicht vergessen**, auch am Zeilenende zwischen zwei Einträgen. Ohne Komma ist es trotzdem gültiges JavaScript (`node --check` merkt nichts), aber `['a']\n['b','c']` wird als Zugriff gelesen: Einträge verschwinden und ein leerer kommt dazu, über den die App stolpert. `node tools/validate.js` prüft die Listen und meldet „Eintrag … ist leer oder kaputt (fehlt ein Komma?)“. Wenn Besart Sprüche selbst ergänzt hat: immer den Validator laufen lassen und Fehler wie diesen reparieren, ohne seinen Text zu ändern.
+`PRAISE` (Lob bei richtiger Antwort), `LOVE` / `LOVE_RARE` (1–2 Liebessprüche pro Sitzung), `CHEER` (Mut-Spruch nach 2 Fehlern in Folge), `LEVELS`. **Besart schreibt sie selbst** (Gheg-Albanisch): nie korrigieren, nur übernehmen. Nach seinen Änderungen `node tools/validate.js` laufen lassen (findet z. B. ein vergessenes Komma).
 
 ## Hausaufgaben (`homework.js`)
 
@@ -251,7 +238,6 @@ Immer **Datum mit Uhrzeit von jetzt** setzen (z. B. `'2026-10-30T16:20'`, Wörte
 - Nach dem Ändern von `app.js` im Browser mit Strg + F5 neu laden, sonst läuft die alte Version.
 - Headless Chrome hat eine Mindestbreite: Screenshots mit `--window-size=500,…`, sonst wirkt das Layout fälschlich abgeschnitten. Test-Seiten müssen `style.css` laden, sonst gibt es kein Layout zum Messen.
 - In Test-Skripten keine Namen verwenden, die die App global belegt (z. B. `cur`, `G`, `S`).
-- **Besart bearbeitet `app.js` manchmal selbst im Editor.** Hat sein Editor noch eine alte Fassung offen, überschreibt Speichern deine neueren Änderungen. Darum vor jedem Commit `git diff` lesen: Sind nur seine gewollten Zeilen neu, oder sind eigene Reparaturen verschwunden? Dann die geprüfte Fassung nehmen und nur seine Zeilen übernehmen.
 - Der Test-Browser speichert den Fortschritt in seinem Profil (`--user-data-dir`). Ein Test, der `save()` auslöst, verändert den Stand für den nächsten Test. Für Screenshots eines bestimmten Stands ein frisches Profil nehmen und den Stand im Test-Skript selbst setzen.
 - Größe: Stand Ende Oktober ~525 KB (~143 KB komprimiert). Erst ab etwa 2–3 MB lohnt es sich, die Inhalte pro Buch aufzuteilen.
 

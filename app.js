@@ -48,6 +48,13 @@ try {
     if (o) ['xp','streak','lastDay','day','dayXp','rounds','perfect','bestCombo','sound'].forEach(k => { if (o[k] != null) S[k] = o[k]; });
   }
 } catch (e) {}
+/* Swiss spelling (ss, no ß): saved weak spots from before are converted once, so their points stay */
+if (!S.ss) {
+  const ss = v => typeof v === 'string' ? v.replace(/ß/g, 'ss') : Array.isArray(v) ? v.map(ss)
+    : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [ss(k), ss(x)])) : v;
+  ['mistakes', 'miss', 'okRun', 'hist'].forEach(k => { S[k] = ss(S[k]); });
+  S.ss = true;
+}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
 const today = () => new Date().toLocaleDateString('sv');
 const dayDiff = (a, b) => Math.round((new Date(b) - new Date(a)) / 864e5);
@@ -978,7 +985,7 @@ function rWrite(q){
   <div class="qcard"><div class="qtext">${esc(q.q)}</div></div>
   <div class="wrow" id="wrow"><span class="art">${esc(q.art)}</span>
     <input id="w" type="text" autocomplete="off" autocorrect="off" autocapitalize="sentences" spellcheck="false" enterkeyhint="done" placeholder="…" aria-label="Fjala gjermanisht"></div>
-  <div class="uml">${['ä','ö','ü','ß','Ä','Ö','Ü'].map(c => `<button data-act="uml" data-c="${c}">${c}</button>`).join('')}</div>
+  <div class="uml">${['ä','ö','ü','Ä','Ö','Ü'].map(c => `<button data-act="uml" data-c="${c}">${c}</button>`).join('')}</div>
   <div class="actions"><button class="cta" data-act="wcheck">Kontrollo / Prüfen</button></div>`;
 }
 function wcheck(){
@@ -995,7 +1002,7 @@ function wcheck(){
     G.locked = true; inp.disabled = true; row.classList.add('ok'); inp.blur();
     const typed = raw.replace(/^(der|die|das)\s+/i, '');
     correct(alt ? `Saktë! „${esc(alt)}“ do të thotë edhe kështu. Këtu kërkohej: <b>${esc((q.art ? q.art + ' ' : '') + q.a)}</b>.`
-      : q.art && typed[0] !== q.a[0] ? 'Kujdes: emrat në gjermanisht shkruhen gjithmonë me shkronjë të madhe! Nomen schreibt man groß.' : '');
+      : q.art && typed[0] !== q.a[0] ? 'Kujdes: emrat në gjermanisht shkruhen gjithmonë me shkronjë të madhe! Nomen schreibt man gross.' : '');
   } else {
     G.tries++; row.classList.add('bad');
     if (G.tries < maxTries()) tryAgain(flat(v) === flat(target) ? 'Pothuajse! Kujdes me ä, ö, ü 😉' : `Fillon me „${q.a[0]}“ dhe ka ${q.a.length} shkronja.`);
@@ -1057,7 +1064,7 @@ function ocheck(){
 const czParts = q => q.text.split(/\[\[(.+?)\]\]/);
 const czGaps = q => q.type === 'table' ? q.rows.filter(r => !r[2]).map(r => [r[1], '']) : czParts(q).filter((x, i) => i % 2).map(g => g.split('|'));
 const czNorm = s => String(s).trim().toLowerCase().replace(/ß/g, 'ss').replace(/\s+/g, ' ');
-const umlRow = () => `<div class="uml">${['ä','ö','ü','ß'].map(c => `<button data-act="uml" data-c="${c}">${c}</button>`).join('')}</div>`;
+const umlRow = () => `<div class="uml">${['ä','ö','ü'].map(c => `<button data-act="uml" data-c="${c}">${c}</button>`).join('')}</div>`;
 const czInput = (k, ans, hint) => `<input class="cz" data-k="${k}" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="next"
   style="width:${Math.max(3, ans.split(';')[0].length + 1.5)}ch" placeholder="${esc(hint ? hint + '…' : '')}" aria-label="Plotëso">`;
 function rCloze(q){
@@ -1386,7 +1393,7 @@ const TOPICS = {
   dialog:   ['Përgjigjet në bisedë', 'Antworten im Gespräch', 'Lexo me kujdes: çfarë pyet ose çfarë do personi?'],
   subjekt:  ['Subjekti dhe mbaresa', 'Subjekt & Verbendung', 'Sabine = sie → -t (schwimmt). Meine Freunde = sie → -en (leben). ihr → -t (wohnt).'],
   trennbar: ['Foljet e ndashme', 'Trennbare Verben', 'Folja në vendin 2, parashtesa në fund: Ich stehe um 7 Uhr auf.'],
-  zahlen:   ['Numrat', 'Zahlen', 'Së pari njëshja, pastaj dhjetëshja: 35 = fünfunddreißig. 30 = dreißig.'],
+  zahlen:   ['Numrat', 'Zahlen', 'Së pari njëshja, pastaj dhjetëshja: 35 = fünfunddreissig. 30 = dreissig.'],
   lesen:    ['Leximi', 'Leseverstehen', 'Lexo pyetjen, gjej fjalën kyçe dhe kërkoje në tekst.'],
   imperativ:['Urdhërorja', 'Imperativ', 'du kommst → Komm! (pa du, pa -st). ihr kommt → Kommt! Sie kommen → Kommen Sie! sein: Sei! / Seid! / Seien Sie!'],
   lokal:    ['Ku? Për ku? Me çfarë?', 'Wo? Wohin? Womit?', 'mit dem Bus, mit der U-Bahn · Wohin? zum Arzt, zur Apotheke · Wo? beim Arzt, auf dem Parkplatz, an der Ampel, hinter den Häusern.'],
@@ -1422,7 +1429,7 @@ function topicOf(q){
   if (lo.every(o => MODAL.test(o))) return 'modal';
   if (q.pde && /antwort|passt|sagst/i.test(q.pde)) return 'dialog';
   if (q.a === q.say && String(q.a).split(' ').length >= 3) return 'satz';
-  /* conjugation: single-word options where several are forms of the same verb (heiße, heißt …) */
+  /* conjugation: single-word options where several are forms of the same verb (heisse, heisst …) */
   const stem = o => o.replace(/ä/g, 'a').replace(/ö/g, 'o').replace(/ü/g, 'u').slice(0, 4);
   if (lo.every(o => /^[a-zäöüß]+$/.test(o) && /(e|st|t|en|n)$/.test(o)) && lo.filter(o => stem(o) === stem(String(q.a).toLowerCase())).length >= 2) return 'verben';
   return null;

@@ -34,10 +34,10 @@ const HOMEWORK = [
      tip:'<b>ich kann</b> dhe <b>er kann</b>: pa mbaresë!'},
     {t:'Bisedat e sakta', d:'Die Lösungen', ex:[
       ['Kannst du mir bitte helfen? – Ja, gern. Was kann ich machen?','A mund të më ndihmosh? – Po, me qejf. Çfarë mund të bëj?'],
-      ['Jonas und Max, könnt ihr Tennis spielen? – Nein, wir können nicht Tennis spielen. Aber wir spielen Fußball.','Jonas dhe Max, dini të luani tenis? – Jo, nuk dimë. Por luajmë futboll.'],
+      ['Jonas und Max, könnt ihr Tennis spielen? – Nein, wir können nicht Tennis spielen. Aber wir spielen Fussball.','Jonas dhe Max, dini të luani tenis? – Jo, nuk dimë. Por luajmë futboll.'],
       ['Janina kann super tanzen! – Ja, stimmt. Das sieht toll aus.','Janina kërcen shkëlqyer! – Po, e vërtetë. Duket shumë bukur.'],
       ['Frau Zeiler, wir haben keinen Kaffee. Können Sie bitte Kaffee kaufen? – Ja, gern.','Zonja Zeiler, nuk kemi kafe. A mund të blini kafe? – Po, me qejf.'],
-      ['Wir gehen am Samstag klettern. Kommst du auch? – Nein, ich kann nicht klettern! Das weißt du doch!','Të shtunën shkojmë për ngjitje. Vjen edhe ti? – Jo, nuk di të ngjitem! Këtë e di ti!']]},
+      ['Wir gehen am Samstag klettern. Kommst du auch? – Nein, ich kann nicht klettern! Das weisst du doch!','Të shtunën shkojmë për ngjitje. Vjen edhe ti? – Jo, nuk di të ngjitem! Këtë e di ti!']]},
     {t:'Kujdes! 👀', d:'Schau nochmal', p:'Shumicën e ke bërë mirë! Vetëm dy gjëra të vogla nga libri yt:',
      fix:[
       ['b: Jonas und Max, wir können nicht Tennis spielen. – Nein, könnt ihr Tennis spielen.',
@@ -48,7 +48,7 @@ const HOMEWORK = [
   ],
   nouns:[['der','Kaffee','kafeja']],
   words:[['helfen','ndihmoj'],['klettern','ngjitem'],['Tennis spielen','luaj tenis'],['kaufen','blej'],['Ja, stimmt.','Po, e vërtetë.'],
-    ['Das sieht toll aus.','Duket shumë bukur.'],['Das weißt du doch!','Këtë e di ti!']],
+    ['Das sieht toll aus.','Duket shumë bukur.'],['Das weisst du doch!','Këtë e di ti!']],
   items:[
     {type:'match', pairs:[['ich','kann'],['du','kannst'],['wir','können'],['ihr','könnt']]},
     {type:'mc', psq:'Çfarë përgjigjet?', pde:'Was passt?', q:'Kannst du mir bitte helfen?', speakQ:true,
@@ -56,20 +56,20 @@ const HOMEWORK = [
      a:'Ja, gern. Was kann ich machen?', say:'Ja, gern. Was kann ich machen?', e:'Biseda a.'},
     {type:'mc', psq:'Çfarë përgjigjet?', pde:'Was passt?', q:'Jonas und Max, könnt ihr Tennis spielen?', speakQ:true,
      o:['Nein, wir können nicht Tennis spielen.','Ja, gern. Was kann ich machen?','Ja, stimmt. Das sieht toll aus.','Können Sie bitte Kaffee kaufen?'],
-     a:'Nein, wir können nicht Tennis spielen.', say:'Nein, wir können nicht Tennis spielen. Aber wir spielen Fußball.', e:'Biseda b: pyetja me „könnt ihr“, përgjigjja me „wir können“.'},
+     a:'Nein, wir können nicht Tennis spielen.', say:'Nein, wir können nicht Tennis spielen. Aber wir spielen Fussball.', e:'Biseda b: pyetja me „könnt ihr“, përgjigjja me „wir können“.'},
     {type:'mc', psq:'Çfarë përgjigjet?', pde:'Was passt?', q:'Janina kann super tanzen!', speakQ:true,
      o:['Ja, stimmt. Das sieht toll aus.','Nein, ich kann nicht klettern!','Ja, gern. Was kann ich machen?','Nein, wir können nicht Tennis spielen.'],
      a:'Ja, stimmt. Das sieht toll aus.', say:'Ja, stimmt. Das sieht toll aus.', e:'Biseda c.'},
     {type:'mc', psq:'Çfarë përgjigjet?', pde:'Was passt?', q:'Wir gehen am Samstag klettern. Kommst du auch?', speakQ:true,
      o:['Nein, ich kann nicht klettern!','Ja, stimmt. Das sieht toll aus.','Können Sie bitte Kaffee kaufen?','Nein, wir können nicht Tennis spielen.'],
-     a:'Nein, ich kann nicht klettern!', say:'Nein, ich kann nicht klettern! Das weißt du doch!', e:'Biseda e.'},
+     a:'Nein, ich kann nicht klettern!', say:'Nein, ich kann nicht klettern! Das weisst du doch!', e:'Biseda e.'},
     {type:'mc', psq:'Çfarë i thua?', pde:'Was sagst du?', q:'Frau Zeiler, wir haben keinen Kaffee.', h:'I kërkon të blejë kafe.',
      o:['Können Sie bitte Kaffee kaufen?','Kannst du mir bitte helfen?','Könnt ihr Tennis spielen?','Was kann ich machen?'],
      a:'Können Sie bitte Kaffee kaufen?', say:'Können Sie bitte Kaffee kaufen?', e:'Me „Sie“ (ju, me respekt) → Können Sie …?'},
     {type:'gap', psq:'Folja können', pde:'Das Verb können', s:'Jonas und Max, ___ ihr Tennis spielen?', h:'ihr', o:['kann','kannst','können','könnt'], a:'könnt', e:'ihr könnt.'},
     {type:'gap', psq:'Folja können', pde:'Das Verb können', s:'Nein, wir ___ nicht Tennis spielen.', h:'wir', o:['kann','kannst','können','könnt'], a:'können', e:'wir können.'},
     {type:'gap', psq:'Folja können', pde:'Das Verb können', s:'Ja, gern. Was ___ ich machen?', h:'ich', o:['kann','kannst','können','könnt'], a:'kann', e:'ich kann, pa mbaresë.'},
-    {type:'gap', psq:'Folja können', pde:'Das Verb können', s:'Nein, ich ___ nicht klettern! Das weißt du doch!', h:'ich', o:['kann','kannst','können','könnt'], a:'kann', e:'ich kann.'},
+    {type:'gap', psq:'Folja können', pde:'Das Verb können', s:'Nein, ich ___ nicht klettern! Das weisst du doch!', h:'ich', o:['kann','kannst','können','könnt'], a:'kann', e:'ich kann.'},
     {type:'gap', psq:'Folja können', pde:'Das Verb können', s:'___ du mir bitte helfen?', h:'du', o:['Kann','Kannst','Können','Könnt'], a:'Kannst', e:'du kannst.'},
     {type:'gap', row:true, psq:'Folja në fund', pde:'Das Verb am Ende', s:'Janina kann super ___!', h:'tanzen', o:['tanzen','tanzt','tanze'], a:'tanzen', e:'Pas können, folja në fund mbetet e pandryshuar: tanzen.'},
     {type:'order', de:'Kannst du mir bitte helfen?', sq:'A mund të më ndihmosh, të lutem?'},
@@ -149,7 +149,7 @@ const HOMEWORK = [
     {type:'order', topic:'satz', psq:'7b Bisedë', pde:'7b Gespräch', cue:'leider gar nicht gut – ich – kochen', parts:['Ich','kann','leider gar nicht gut','kochen.'], de:'Ich kann leider gar nicht gut kochen.', sq:'Fatkeqësisht nuk di aspak të gatuaj.'},
     {type:'order', topic:'satz', psq:'7b Bisedë', pde:'7b Gespräch', cue:'sehr gut – aber Sie – Kuchen backen', parts:['Aber Sie','können','sehr gut','Kuchen backen.'], de:'Aber Sie können sehr gut Kuchen backen.', sq:'Por ju dini të piqni shumë mirë ëmbëlsira.'},
     {type:'cloze', psq:'8c sch apo s?', pde:'8c sch oder s?', h:'sp dhe st në fillim lexohen „shp“, „sht“, por shkruhen me s.',
-     text:'1  Gehen wir [[s]]pazieren?\n2  Wie [[s]]pät ist es?\n3  Buch[[s]]tabieren Sie, bitte.\n4  Das [[sch]]meckt gut.\n5  Er ist Fußball[[s]]pieler.\n6  [[S]]prichst du [[S]]panisch?',
+     text:'1  Gehen wir [[s]]pazieren?\n2  Wie [[s]]pät ist es?\n3  Buch[[s]]tabieren Sie, bitte.\n4  Das [[sch]]meckt gut.\n5  Er ist Fussball[[s]]pieler.\n6  [[S]]prichst du [[S]]panisch?',
      e:'spazieren, spät, buchstabieren, Spieler, sprichst, Spanisch me s. Vetëm schmeckt me sch.'}
   ]
 },
@@ -173,7 +173,7 @@ const HOMEWORK = [
       ['In den Ferien will Jakob keinen Kurs machen.','Në pushime Jakobi nuk do të bëjë asnjë kurs.'],
       ['In den Semesterferien wollen Jakob und Alina keinen Stress haben.','Në pushimet e semestrit Jakobi dhe Alina nuk duan stres.'],
       ['Alina will in der Natur zeichnen und fotografieren.','Alina do të vizatojë dhe fotografojë në natyrë.'],
-      ['Jakob will jeden Tag Fußball spielen.','Jakobi do të luajë futboll çdo ditë.'],
+      ['Jakob will jeden Tag Fussball spielen.','Jakobi do të luajë futboll çdo ditë.'],
       ['Sie wollen ein bisschen Englisch lernen.','Ju doni të mësoni pak anglisht.'],
       ['Jakob und Alina wollen im Urlaub viel Freizeit haben.','Jakobi dhe Alina duan shumë kohë të lirë në pushime.']]},
     {t:'Zgjidhjet: ushtrimi 11', d:'Lösungen Übung 11', ex:[
@@ -208,8 +208,8 @@ const HOMEWORK = [
      o:['Alina will in der Natur zeichnen und fotografieren.','Alina will zeichnen und fotografieren in der Natur.','Alina in der Natur will zeichnen und fotografieren.','Alina will in der Natur zeichnet und fotografiert.'],
      a:'Alina will in der Natur zeichnen und fotografieren.', say:'Alina will in der Natur zeichnen und fotografieren.', e:'Foljet zeichnen und fotografieren në fund.'},
     {type:'mc', psq:'Cila fjali është e saktë?', pde:'Welcher Satz ist richtig?', q:'Jakobi do të luajë futboll çdo ditë.',
-     o:['Jakob will jeden Tag Fußball spielen.','Jakob will Fußball spielen jeden Tag.','Jakob wollen jeden Tag Fußball spielen.','Jakob will jeden Tag Fußball spielt.'],
-     a:'Jakob will jeden Tag Fußball spielen.', say:'Jakob will jeden Tag Fußball spielen.', e:'will në vendin 2, spielen në fund.'},
+     o:['Jakob will jeden Tag Fussball spielen.','Jakob will Fussball spielen jeden Tag.','Jakob wollen jeden Tag Fussball spielen.','Jakob will jeden Tag Fussball spielt.'],
+     a:'Jakob will jeden Tag Fussball spielen.', say:'Jakob will jeden Tag Fussball spielen.', e:'will në vendin 2, spielen në fund.'},
     {type:'order', de:'Wir wollen im August nach Marokko fahren.', sq:'Në gusht duam të shkojmë në Marok.'},
     {type:'order', de:'Ich will aber noch nicht ins Bett.', sq:'Por unë nuk dua të fle ende.'},
     {type:'table', topic:'modal', psq:'9 Tabela: wollen', pde:'9 Ergänzen Sie: wollen', th:['','wollen'],
@@ -217,7 +217,7 @@ const HOMEWORK = [
     {type:'order', topic:'satz', psq:'10 Fjali me wollen', pde:'10 Schreiben Sie Sätze', cue:'In den Ferien – keinen Kurs – machen – Jakob', parts:['In den Ferien','will','Jakob','keinen Kurs','machen.'], de:'In den Ferien will Jakob keinen Kurs machen.', sq:'Në pushime Jakobi nuk do të bëjë asnjë kurs.'},
     {type:'order', topic:'satz', psq:'10 Fjali me wollen', pde:'10 Schreiben Sie Sätze', cue:'keinen Stress – haben – in den Semesterferien – Jakob und Alina', parts:['In den Semesterferien','wollen','Jakob und Alina','keinen Stress','haben.'], de:'In den Semesterferien wollen Jakob und Alina keinen Stress haben.', sq:'Në pushimet e semestrit Jakobi dhe Alina nuk duan stres.'},
     {type:'order', topic:'satz', psq:'10 Fjali me wollen', pde:'10 Schreiben Sie Sätze', cue:'zeichnen und fotografieren – Alina – in der Natur', parts:['Alina','will','in der Natur','zeichnen und fotografieren.'], de:'Alina will in der Natur zeichnen und fotografieren.', sq:'Alina do të vizatojë dhe fotografojë në natyrë.'},
-    {type:'order', topic:'satz', psq:'10 Fjali me wollen', pde:'10 Schreiben Sie Sätze', cue:'jeden Tag – Fußball spielen – Jakob', parts:['Jakob','will','jeden Tag','Fußball spielen.'], de:'Jakob will jeden Tag Fußball spielen.', sq:'Jakobi do të luajë futboll çdo ditë.'},
+    {type:'order', topic:'satz', psq:'10 Fjali me wollen', pde:'10 Schreiben Sie Sätze', cue:'jeden Tag – Fussball spielen – Jakob', parts:['Jakob','will','jeden Tag','Fussball spielen.'], de:'Jakob will jeden Tag Fussball spielen.', sq:'Jakobi do të luajë futboll çdo ditë.'},
     {type:'order', topic:'satz', psq:'10 Fjali me wollen', pde:'10 Schreiben Sie Sätze', cue:'Englisch – ein bisschen – Sie – lernen', parts:['Sie','wollen','ein bisschen','Englisch','lernen.'], de:'Sie wollen ein bisschen Englisch lernen.', sq:'Ju doni të mësoni pak anglisht.'},
     {type:'order', topic:'satz', psq:'10 Fjali me wollen', pde:'10 Schreiben Sie Sätze', cue:'im Urlaub – viel Freizeit – Jakob und Alina – haben', parts:['Jakob und Alina','wollen','im Urlaub','viel Freizeit','haben.'], de:'Jakob und Alina wollen im Urlaub viel Freizeit haben.', sq:'Jakobi dhe Alina duan shumë kohë të lirë në pushime.'},
     {type:'cloze', topic:'modal', psq:'11 Plotëso wollen', pde:'11 Ergänzen Sie wollen',
@@ -284,20 +284,20 @@ const HOMEWORK = [
 {
   id:'hw7-perfekt', lek:7, pg:79, emoji:'🕰️', color:'#2E86DE', book:['faqe 79 · ushtrimi 15–17','S. 79 · Üb. 15–17'],
   sq:'E kaluara: hat … gemacht', de:'Perfekt mit haben',
-  desc:'Gjë e re: si tregon çfarë ke bërë dje! Das hat Spaß gemacht. 🎉',
+  desc:'Gjë e re: si tregon çfarë ke bërë dje! Das hat Spass gemacht. 🎉',
   tip:'haben në vendin 2, Partizip në fund: Ich habe Deutsch geübt. Shumica: ge…t. Rebelët: ge…en.',
   lesson:[
     {t:'Detyra jote 📖', d:'Deine Hausaufgabe', p:'Faqe 79, <b>ushtrimi 15</b>: Plotëso me <b>haben</b> dhe foljen. <b>16</b>: Lidh foljen me formën e kaluar.<br>Kjo është gjë e re: <b>e kaluara</b>! 🕰️'},
-    {t:'Das hat Spaß gemacht!', d:'Perfekt = e kaluara', p:'Për të treguar çfarë <b>ke bërë</b>, përdor <b>haben</b> + një formë të veçantë të foljes (<b>Partizip</b>) në fund.',
-     ex:[['Ich habe Deutsch geübt.','Kam ushtruar gjermanisht.'],['Das hat Spaß gemacht.','Ishte shumë argëtuese.'],['Wir haben Pizza gegessen.','Kemi ngrënë pica.']],
+    {t:'Das hat Spass gemacht!', d:'Perfekt = e kaluara', p:'Për të treguar çfarë <b>ke bërë</b>, përdor <b>haben</b> + një formë të veçantë të foljes (<b>Partizip</b>) në fund.',
+     ex:[['Ich habe Deutsch geübt.','Kam ushtruar gjermanisht.'],['Das hat Spass gemacht.','Ishte shumë argëtuese.'],['Wir haben Pizza gegessen.','Kemi ngrënë pica.']],
      tip:'Si te können: <b>habe</b> në vendin 2, <b>geübt</b> në fund. 🔚'},
     {t:'haben', d:'Das Verb haben', say:'join', th:['','haben'],
      tr:[['unë','kam'],['ti','ke'],['ai / ajo','ka'],['ne','kemi'],['ju','keni'],['ata / Ju','kanë / keni']],
      table:[['ich','habe'],['du','hast'],['er / sie / es','hat'],['wir','haben'],['ihr','habt'],['sie / Sie','haben']]},
-    {t:'ge … t', d:'Regelmäßige Verben', p:'Shumica e foljeve: <b>ge</b> + folja pa -en + <b>t</b>.', say:1, th:['Folja','Partizip','Shqip'],
+    {t:'ge … t', d:'Regelmässige Verben', p:'Shumica e foljeve: <b>ge</b> + folja pa -en + <b>t</b>.', say:1, th:['Folja','Partizip','Shqip'],
      table:[['machen','<b>ge</b>mach<b>t</b>','bërë'],['kaufen','<b>ge</b>kauf<b>t</b>','blerë'],['üben','<b>ge</b>üb<b>t</b>','ushtruar'],['lieben','<b>ge</b>lieb<b>t</b>','dashur'],['sagen','<b>ge</b>sag<b>t</b>','thënë'],['kochen','<b>ge</b>koch<b>t</b>','gatuar']],
      tip:'kosten → <b>ge</b>kost<b>et</b> (me -et). frühstücken → <b>ge</b>frühstück<b>t</b>.'},
-    {t:'ge … en', d:'Unregelmäßige Verben', p:'Disa folje janë „rebele“: <b>ge</b> + … + <b>en</b>, shpesh me zanore tjetër. Këto mësohen përmendsh. 💪', say:1, th:['Folja','Partizip','Shqip'],
+    {t:'ge … en', d:'Unregelmässige Verben', p:'Disa folje janë „rebele“: <b>ge</b> + … + <b>en</b>, shpesh me zanore tjetër. Këto mësohen përmendsh. 💪', say:1, th:['Folja','Partizip','Shqip'],
      table:[['essen','<b>ge</b>gess<b>en</b>','ngrënë'],['schreiben','<b>ge</b>schrieb<b>en</b>','shkruar'],['sprechen','<b>ge</b>sproch<b>en</b>','folur'],['finden','<b>ge</b>fund<b>en</b>','gjetur'],
        ['lesen','<b>ge</b>les<b>en</b>','lexuar'],['trinken','<b>ge</b>trunk<b>en</b>','pirë'],['sehen','<b>ge</b>seh<b>en</b>','parë'],['treffen','<b>ge</b>troff<b>en</b>','takuar']]},
     {t:'Zgjidhjet: ushtrimi 15', d:'Lösungen Übung 15', ex:[
@@ -321,7 +321,7 @@ const HOMEWORK = [
      fix:[['gekauft → taufen','gekauft → kaufen','taufen = pagëzoj 😄'],['gefunden → funden','gefunden → finden','finden = gjej.']]}
   ],
   nouns:[['die','E-Mail','email-i'],['die','Blume','lulja'],['der','Text','teksti'],['das','Buch','libri']],
-  words:[['gestern','dje'],['schon','tashmë'],['Das hat Spaß gemacht.','Ishte argëtuese.'],['geübt','ushtruar'],['gegessen','ngrënë'],['geschrieben','shkruar'],
+  words:[['gestern','dje'],['schon','tashmë'],['Das hat Spass gemacht.','Ishte argëtuese.'],['geübt','ushtruar'],['gegessen','ngrënë'],['geschrieben','shkruar'],
     ['gemacht','bërë'],['gekauft','blerë'],['gefunden','gjetur'],['gelesen','lexuar'],['gesprochen','folur']],
   items:[
     {type:'match', pairs:[['essen','gegessen'],['schreiben','geschrieben'],['finden','gefunden'],['lieben','geliebt'],['kaufen','gekauft']]},
@@ -333,20 +333,20 @@ const HOMEWORK = [
     {type:'gap', psq:'Plotëso haben', pde:'Ergänze haben', s:'___ ihr auch in Italien Urlaub gemacht?', h:'ihr', o:['Habt','Hast','Hat','Haben'], a:'Habt', e:'ihr habt.'},
     {type:'gap', psq:'Plotëso haben', pde:'Ergänze haben', s:'___ Sie mit Frau Kindl gesprochen?', h:'Sie = Ju', o:['Haben','Habt','Hat','Hast'], a:'Haben', e:'Sie haben.'},
     {type:'gap', psq:'Plotëso haben', pde:'Ergänze haben', s:'___ du dein Buch gefunden?', h:'du', o:['Hast','Hat','Habt','Haben'], a:'Hast', e:'du hast.'},
-    {type:'gap', psq:'Si është e kaluara?', pde:'Wie heißt das Partizip?', s:'Elena hat Blumen für Oma ___.', h:'kaufen = blej', o:['gekauft','kauft','gekaufen','kaufen'], a:'gekauft', e:'kaufen → gekauft.'},
-    {type:'gap', psq:'Si është e kaluara?', pde:'Wie heißt das Partizip?', s:'Wir haben Opa sehr ___.', h:'lieben = dua', o:['geliebt','liebt','gelieben','lieben'], a:'geliebt', e:'lieben → geliebt. Mos harro ge-!'},
-    {type:'gap', psq:'Si është e kaluara?', pde:'Wie heißt das Partizip?', s:'Hast du dein Buch ___?', h:'finden = gjej', o:['gefunden','gefindet','gefinden','funden'], a:'gefunden', e:'finden → gefunden (i → u).'},
-    {type:'gap', psq:'Si është e kaluara?', pde:'Wie heißt das Partizip?', s:'Habt ihr den Text schon ___?', h:'lesen = lexoj', o:['gelesen','gelest','geliesen','lesen'], a:'gelesen', e:'lesen → gelesen.'},
-    {type:'gap', psq:'Si është e kaluara?', pde:'Wie heißt das Partizip?', s:'Die Kinder haben schon ___.', h:'essen = ha', o:['gegessen','geesst','gegesst','essen'], a:'gegessen', e:'essen → gegessen.'},
-    {type:'gap', psq:'Si është e kaluara?', pde:'Wie heißt das Partizip?', s:'Das hat richtig Spaß ___!', h:'machen = bëj', o:['gemacht','gemachen','macht','machen'], a:'gemacht', e:'machen → gemacht. Das hat Spaß gemacht = ishte argëtuese! 🎉'},
-    {type:'mc', psq:'Si është e kaluara?', pde:'Wie heißt das Partizip?', q:'sprechen', speakQ:true, o:['gesprochen','gesprecht','gesprochent','sprechen'], a:'gesprochen', say:'gesprochen', e:'sprechen → gesprochen (rebele: ge…en).'},
-    {type:'mc', psq:'Si është e kaluara?', pde:'Wie heißt das Partizip?', q:'schreiben', speakQ:true, o:['geschrieben','geschreibt','geschriebt','schreiben'], a:'geschrieben', say:'geschrieben', e:'schreiben → geschrieben (rebele: ge…en).'},
+    {type:'gap', psq:'Si është e kaluara?', pde:'Wie heisst das Partizip?', s:'Elena hat Blumen für Oma ___.', h:'kaufen = blej', o:['gekauft','kauft','gekaufen','kaufen'], a:'gekauft', e:'kaufen → gekauft.'},
+    {type:'gap', psq:'Si është e kaluara?', pde:'Wie heisst das Partizip?', s:'Wir haben Opa sehr ___.', h:'lieben = dua', o:['geliebt','liebt','gelieben','lieben'], a:'geliebt', e:'lieben → geliebt. Mos harro ge-!'},
+    {type:'gap', psq:'Si është e kaluara?', pde:'Wie heisst das Partizip?', s:'Hast du dein Buch ___?', h:'finden = gjej', o:['gefunden','gefindet','gefinden','funden'], a:'gefunden', e:'finden → gefunden (i → u).'},
+    {type:'gap', psq:'Si është e kaluara?', pde:'Wie heisst das Partizip?', s:'Habt ihr den Text schon ___?', h:'lesen = lexoj', o:['gelesen','gelest','geliesen','lesen'], a:'gelesen', e:'lesen → gelesen.'},
+    {type:'gap', psq:'Si është e kaluara?', pde:'Wie heisst das Partizip?', s:'Die Kinder haben schon ___.', h:'essen = ha', o:['gegessen','geesst','gegesst','essen'], a:'gegessen', e:'essen → gegessen.'},
+    {type:'gap', psq:'Si është e kaluara?', pde:'Wie heisst das Partizip?', s:'Das hat richtig Spass ___!', h:'machen = bëj', o:['gemacht','gemachen','macht','machen'], a:'gemacht', e:'machen → gemacht. Das hat Spass gemacht = ishte argëtuese! 🎉'},
+    {type:'mc', psq:'Si është e kaluara?', pde:'Wie heisst das Partizip?', q:'sprechen', speakQ:true, o:['gesprochen','gesprecht','gesprochent','sprechen'], a:'gesprochen', say:'gesprochen', e:'sprechen → gesprochen (rebele: ge…en).'},
+    {type:'mc', psq:'Si është e kaluara?', pde:'Wie heisst das Partizip?', q:'schreiben', speakQ:true, o:['geschrieben','geschreibt','geschriebt','schreiben'], a:'geschrieben', say:'geschrieben', e:'schreiben → geschrieben (rebele: ge…en).'},
     {type:'order', de:'Ich habe gestern viel Deutsch geübt.', sq:'Dje kam ushtruar shumë gjermanisht.'},
     {type:'order', de:'Er hat die E-Mail schon geschrieben.', sq:'Ai e ka shkruar tashmë email-in.'},
     {type:'order', de:'Habt ihr den Text schon gelesen?', sq:'A e keni lexuar tashmë tekstin?'},
     {type:'order', de:'Elena hat Blumen für Oma gekauft.', sq:'Elena ka blerë lule për gjyshen.'},
-    {type:'order', de:'Das hat richtig Spaß gemacht.', sq:'Kjo ishte vërtet argëtuese.'},
-    {type:'table', topic:'perfekt', psq:'15 Partizip → folja', pde:'15 Wie heißt das Verb?', th:['Partizip','Folja'],
+    {type:'order', de:'Das hat richtig Spass gemacht.', sq:'Kjo ishte vërtet argëtuese.'},
+    {type:'table', topic:'perfekt', psq:'15 Partizip → folja', pde:'15 Wie heisst das Verb?', th:['Partizip','Folja'],
      rows:[['geübt','üben',1],['gegessen','essen'],['geschrieben','schreiben'],['gemacht','machen'],['gesprochen','sprechen'],['gekauft','kaufen'],['geliebt','lieben'],['gefunden','finden'],['gelesen','lesen']],
      e:'gekauft → kaufen, geliebt → lieben (me ie), gefunden → finden.'},
     {type:'cloze', topic:'perfekt', psq:'15 Plotëso', pde:'15 Ergänzen Sie', bank:['geübt','gegessen','geschrieben','gemacht','gesprochen','gekauft','geliebt','gefunden','gelesen'],
@@ -379,20 +379,20 @@ const HOMEWORK = [
   writeWords:true, mix:{vocab:5, write:2},
   sq:'Ushtrimi për testin', de:'Übung für den Test',
   desc:'Ora, porosia, foljet, e kaluara dhe banesa: përsërit gjithçka para testit!',
-  tip:'der → einen, das → ein, die → eine. Folja në vendin 2, Partizip në fund. 15:30 = fünfzehn Uhr dreißig = halb vier.',
+  tip:'der → einen, das → ein, die → eine. Folja në vendin 2, Partizip në fund. 15:30 = fünfzehn Uhr dreissig = halb vier.',
   lesson:[
     {t:'Testi po vjen! 📝', d:'Bald ist der Test', p:'Sot përsërisim <b>gjithçka</b>: nga ora deri te porosia në restorant. Ushtro këtu, pastaj bëj <b>testin e provës</b>.<br>Për ta kaluar të duhen <b>80%</b>. Ti mundesh! 💪',
      tip:'Në test ke vetëm <b>një provë</b> për çdo pyetje dhe nuk ka 💡 ndihmë. Këtu në ushtrim po!'},
     {t:'Numrat 13 deri 45', d:'Die Zahlen', p:'Kujdes: <b>sechzehn</b> (jo sechszehn) dhe <b>siebzehn</b> (jo siebenzehn).', say:1, th:['','Gjermanisht'],
-     table:[['13','dreizehn'],['14','vierzehn'],['15','fünfzehn'],['16','sechzehn'],['17','siebzehn'],['18','achtzehn'],['19','neunzehn'],['20','zwanzig'],['30','dreißig'],['45','fünfundvierzig']],
+     table:[['13','dreizehn'],['14','vierzehn'],['15','fünfzehn'],['16','sechzehn'],['17','siebzehn'],['18','achtzehn'],['19','neunzehn'],['20','zwanzig'],['30','dreissig'],['45','fünfundvierzig']],
      tip:'45 = fünf<b>und</b>vierzig: gjermanishtja thotë së pari <b>5</b>, pastaj <b>40</b>!'},
     {t:'Ora zyrtare', d:'Die offizielle Uhrzeit', p:'Në tren, në radio ose në punë ora thuhet me numrat <b>0 deri 24</b>: ora + <b>Uhr</b> + minutat.', say:1, th:['','Gjermanisht'],
-     table:[['7:00','sieben Uhr'],['8:15','acht Uhr fünfzehn'],['13:30','dreizehn Uhr dreißig'],['15:30','fünfzehn Uhr dreißig'],['20:45','zwanzig Uhr fünfundvierzig']],
-     tip:'15:30 = <b>fünfzehn Uhr dreißig</b> = <b>halb vier</b>. Të dyja janë të sakta!'},
+     table:[['7:00','sieben Uhr'],['8:15','acht Uhr fünfzehn'],['13:30','dreizehn Uhr dreissig'],['15:30','fünfzehn Uhr dreissig'],['20:45','zwanzig Uhr fünfundvierzig']],
+     tip:'15:30 = <b>fünfzehn Uhr dreissig</b> = <b>halb vier</b>. Të dyja janë të sakta!'},
     {t:'Ora në bisedë', d:'Die Uhrzeit im Alltag', clocks:[[8,15,'Viertel nach acht'],[8,30,'halb neun'],[8,45,'Viertel vor neun'],[3,30,'halb vier']],
      tip:'halb + ora <b>TJETËR</b>: 8:30 = halb neun.'},
     {t:'Koha në fillim', d:'Zeit zuerst, Verb auf Platz 2', p:'Kur fjalia fillon me kohën, folja mbetet <b>e dyta</b>. Folja <b>aufstehen</b> (ngrihem) ndahet: <b>stehe</b> … <b>auf</b>.',
-     ex:[['Um fünfzehn Uhr dreißig stehe ich auf.','Në orën 15:30 ngrihem. 😄'],['Ich stehe um sieben Uhr auf.','Ngrihem në orën shtatë.'],['Am Montag geht Hans Hula-Hoop üben.','Të hënën Hansi shkon të ushtrojë hula hoop.']],
+     ex:[['Um fünfzehn Uhr dreissig stehe ich auf.','Në orën 15:30 ngrihem. 😄'],['Ich stehe um sieben Uhr auf.','Ngrihem në orën shtatë.'],['Am Montag geht Hans Hula-Hoop üben.','Të hënën Hansi shkon të ushtrojë hula hoop.']],
      tip:'<b>am</b> + ditë, <b>um</b> + orë. <b>geht</b> në vendin 2, <b>üben</b> në fund, si te können!'},
     {t:'Porosia', d:'Bestellen', p:'Me <b>nehmen</b>, <b>möchten</b> dhe <b>hätte gern</b> ndryshon vetëm <b>der</b>: ein → <b>einen</b>.', say:2, th:['','Nyja','Porosia'],
      tr:[['','molla','Do të doja një mollë.'],['','kafeja','Do të doja një kafe.'],['','portokalli','Marr një portokall.'],['','buka','Marr një bukë.'],['','uji','Për të pirë një ujë, ju lutem.']],
@@ -411,7 +411,7 @@ const HOMEWORK = [
      tip:'Rebelët: essen → <b>isst</b>, schlafen → <b>schläft</b>.'},
     {t:'E kaluara', d:'Das Perfekt', p:'<b>haben</b> në vendin 2, Partizip <b>në fund</b>.', say:1, th:['Folja','Partizip','Shqip'],
      table:[['essen','<b>ge</b>gess<b>en</b>','ngrënë'],['schlafen','<b>ge</b>schlaf<b>en</b>','fjetur'],['trinken','<b>ge</b>trunk<b>en</b>','pirë'],['spielen','<b>ge</b>spiel<b>t</b>','luajtur'],['üben','<b>ge</b>üb<b>t</b>','ushtruar'],['lieben','<b>ge</b>lieb<b>t</b>','dashur']],
-     ex:[['Ich habe gut geschlafen.','Kam fjetur mirë.'],['Wir haben Fußball gespielt.','Kemi luajtur futboll.']],
+     ex:[['Ich habe gut geschlafen.','Kam fjetur mirë.'],['Wir haben Fussball gespielt.','Kemi luajtur futboll.']],
      tip:'ge…t = foljet normale. ge…en = rebelët, këto mësohen përmendsh.'},
     {t:'Banesa ime', d:'Meine Wohnung', th:['Gjermanisht','Shqip'],
      table:[['das Zimmer','dhoma'],['das Regal','rafti'],['der Schrank','dollapi'],['der Teppich','qilimi'],['der Arbeitstisch','tavolina e punës'],['der Tisch','tavolina'],['der Stuhl','karrigia'],['das Sofa','divani'],['das Bett','shtrati'],['die Waschmaschine','lavatriçja']],
@@ -438,20 +438,20 @@ const HOMEWORK = [
     ['der','Fernseher','televizori'],['das','Brötchen','simitja'],['das','Ei','veza'],['die','Milch','qumështi'],['die','Rechnung','llogaria']],
   words:[['essen','ha'],['schlafen','fle'],['spielen','luaj'],['lieben','dua (dashuroj)'],['mögen','më pëlqen'],['trinken','pi'],['gehen','shkoj'],
     ['rennen','vrapoj'],['üben','ushtroj'],['wandern','eci në natyrë'],['aufstehen','ngrihem'],['möbliert','e mobiluar'],
-    ['gegessen','ngrënë'],['geschlafen','fjetur'],['gespielt','luajtur'],['fünfzehn','pesëmbëdhjetë'],['dreißig','tridhjetë'],['zwanzig','njëzet'],
+    ['gegessen','ngrënë'],['geschlafen','fjetur'],['gespielt','luajtur'],['fünfzehn','pesëmbëdhjetë'],['dreissig','tridhjetë'],['zwanzig','njëzet'],
     ['nehmen','marr'],['kaufen','blej'],['können','di, mund'],['wollen','dua (të bëj)'],['heute','sot'],['morgen','nesër'],['gestern','dje'],['jetzt','tani']],
   items:[
     /* Uhrzeit */
-    {type:'match', pairs:[['dreizehn','13'],['fünfzehn','15'],['zwanzig','20'],['dreißig','30'],['fünfundvierzig','45']]},
-    {type:'match', pairs:[['15:30','fünfzehn Uhr dreißig'],['20:15','zwanzig Uhr fünfzehn'],['7:45','sieben Uhr fünfundvierzig'],['13:00','dreizehn Uhr'],['18:30','achtzehn Uhr dreißig']]},
-    {type:'mc', psq:'Ora zyrtare', pde:'Die offizielle Uhrzeit', q:'15:30', o:['fünfzehn Uhr dreißig','fünf Uhr dreißig','fünfzehn Uhr dreizehn','dreißig Uhr fünfzehn'], a:'fünfzehn Uhr dreißig', say:'Es ist fünfzehn Uhr dreißig.', e:'15 = fünfzehn, 30 = dreißig: ora + Uhr + minutat.'},
+    {type:'match', pairs:[['dreizehn','13'],['fünfzehn','15'],['zwanzig','20'],['dreissig','30'],['fünfundvierzig','45']]},
+    {type:'match', pairs:[['15:30','fünfzehn Uhr dreissig'],['20:15','zwanzig Uhr fünfzehn'],['7:45','sieben Uhr fünfundvierzig'],['13:00','dreizehn Uhr'],['18:30','achtzehn Uhr dreissig']]},
+    {type:'mc', psq:'Ora zyrtare', pde:'Die offizielle Uhrzeit', q:'15:30', o:['fünfzehn Uhr dreissig','fünf Uhr dreissig','fünfzehn Uhr dreizehn','dreissig Uhr fünfzehn'], a:'fünfzehn Uhr dreissig', say:'Es ist fünfzehn Uhr dreissig.', e:'15 = fünfzehn, 30 = dreissig: ora + Uhr + minutat.'},
     {type:'mc', psq:'Ora zyrtare', pde:'Die offizielle Uhrzeit', q:'7:45', o:['sieben Uhr fünfundvierzig','sieben Uhr vierundfünfzig','siebzehn Uhr fünfundvierzig','acht Uhr fünfundvierzig'], a:'sieben Uhr fünfundvierzig', say:'Es ist sieben Uhr fünfundvierzig.', e:'45 = fünfundvierzig (5 + 40).'},
     {type:'mc', psq:'Sa është ora?', pde:'Wie spät ist es?', q:'Es ist zwanzig Uhr fünfzehn.', speakQ:true, o:['20:15','12:15','20:50','2:15'], a:'20:15', say:'Es ist zwanzig Uhr fünfzehn.', e:'zwanzig = 20, fünfzehn = 15.'},
-    {type:'mc', psq:'Sa është ora?', pde:'Wie spät ist es?', q:'Es ist dreizehn Uhr dreißig.', speakQ:true, o:['13:30','3:30','13:13','12:30'], a:'13:30', say:'Es ist dreizehn Uhr dreißig.', e:'dreizehn = 13, dreißig = 30.'},
-    {type:'mc', psq:'Dy mënyra', pde:'Zwei Möglichkeiten', q:'fünfzehn Uhr dreißig = …', o:['halb vier','halb drei','Viertel nach drei','drei Uhr'], a:'halb vier', say:'Es ist halb vier.', e:'15:30 = 3:30 pasdite → halb vier (halb + ora tjetër!).'},
+    {type:'mc', psq:'Sa është ora?', pde:'Wie spät ist es?', q:'Es ist dreizehn Uhr dreissig.', speakQ:true, o:['13:30','3:30','13:13','12:30'], a:'13:30', say:'Es ist dreizehn Uhr dreissig.', e:'dreizehn = 13, dreissig = 30.'},
+    {type:'mc', psq:'Dy mënyra', pde:'Zwei Möglichkeiten', q:'fünfzehn Uhr dreissig = …', o:['halb vier','halb drei','Viertel nach drei','drei Uhr'], a:'halb vier', say:'Es ist halb vier.', e:'15:30 = 3:30 pasdite → halb vier (halb + ora tjetër!).'},
     {type:'mc', psq:'Kujdes kurthin!', pde:'Achtung, Falle!', q:'6:30', o:['halb sieben','halb sechs','sechs halb','Viertel nach sechs'], a:'halb sieben', say:'Es ist halb sieben.', e:'halb + ora tjetër: 6:30 = halb sieben.'},
     {type:'gap', s:'Ich stehe ___ sieben Uhr auf.', h:'në orën shtatë', o:['um','am','in'], a:'um', row:true, e:'Orë → um.'},
-    {type:'gap', s:'Um fünfzehn Uhr dreißig ___ ich auf.', h:'aufstehen = ngrihem', o:['stehe','stehst','steht','aufstehe'], a:'stehe', e:'ich stehe … auf. „auf“ shkon në fund.'},
+    {type:'gap', s:'Um fünfzehn Uhr dreissig ___ ich auf.', h:'aufstehen = ngrihem', o:['stehe','stehst','steht','aufstehe'], a:'stehe', e:'ich stehe … auf. „auf“ shkon në fund.'},
     {type:'gap', s:'Ich stehe um sieben Uhr ___.', h:'aufstehen', o:['auf','an','um'], a:'auf', row:true, e:'aufstehen ndahet: ich stehe … auf.'},
     {type:'gap', s:'___ Montag geht Hans Hula-Hoop üben.', h:'ditë', o:['Am','Um','Im'], a:'Am', row:true, e:'Ditë → am.'},
     {type:'gap', s:'Am Montag ___ Hans Hula-Hoop üben.', h:'gehen; folja e dyta', o:['geht','gehe','gehen','gehst'], a:'geht', e:'Am Montag (1) geht (2) Hans (3) … üben (në fund).'},
@@ -459,7 +459,7 @@ const HOMEWORK = [
     {type:'mc', psq:'Cila fjali është e saktë?', pde:'Welcher Satz ist richtig?', q:'Të hënën Hansi shkon të ushtrojë hula hoop.',
      o:['Am Montag geht Hans Hula-Hoop üben.','Am Montag Hans geht Hula-Hoop üben.','Am Montag geht Hans üben Hula-Hoop.','Um Montag geht Hans Hula-Hoop üben.'],
      a:'Am Montag geht Hans Hula-Hoop üben.', say:'Am Montag geht Hans Hula-Hoop üben.', e:'Koha (1), folja (2), subjekti (3), üben në fund.'},
-    {type:'order', de:'Um fünfzehn Uhr dreißig stehe ich auf.', sq:'Në orën 15:30 ngrihem.'},
+    {type:'order', de:'Um fünfzehn Uhr dreissig stehe ich auf.', sq:'Në orën 15:30 ngrihem.'},
     {type:'order', de:'Am Montag geht Hans Hula-Hoop üben.', sq:'Të hënën Hansi shkon të ushtrojë hula hoop.'},
     {type:'order', de:'Der Bus kommt um acht Uhr fünfzehn.', sq:'Autobusi vjen në orën 8:15.'},
 
@@ -505,18 +505,18 @@ const HOMEWORK = [
 
     /* Perfekt */
     {type:'match', pairs:[['essen','gegessen'],['schlafen','geschlafen'],['spielen','gespielt'],['trinken','getrunken'],['üben','geübt']]},
-    {type:'gap', psq:'Si është e kaluara?', pde:'Wie heißt das Partizip?', s:'Ich habe gut ___.', h:'schlafen', o:['geschlafen','geschlaft','geschläft','schlafen'], a:'geschlafen', e:'schlafen → geschlafen (ge…en).'},
-    {type:'gap', psq:'Si është e kaluara?', pde:'Wie heißt das Partizip?', s:'Wir haben Fußball ___.', h:'spielen', o:['gespielt','gespielen','spielt','gespiel'], a:'gespielt', e:'spielen → gespielt (ge…t).'},
-    {type:'gap', psq:'Si është e kaluara?', pde:'Wie heißt das Partizip?', s:'Hast du schon ___?', h:'essen', o:['gegessen','geesst','gegesst','gessen'], a:'gegessen', e:'essen → gegessen.'},
-    {type:'gap', psq:'Si është e kaluara?', pde:'Wie heißt das Partizip?', s:'Hans hat Hula-Hoop ___.', h:'üben', o:['geübt','geüben','übt','geübst'], a:'geübt', e:'üben → geübt (ge…t).'},
+    {type:'gap', psq:'Si është e kaluara?', pde:'Wie heisst das Partizip?', s:'Ich habe gut ___.', h:'schlafen', o:['geschlafen','geschlaft','geschläft','schlafen'], a:'geschlafen', e:'schlafen → geschlafen (ge…en).'},
+    {type:'gap', psq:'Si është e kaluara?', pde:'Wie heisst das Partizip?', s:'Wir haben Fussball ___.', h:'spielen', o:['gespielt','gespielen','spielt','gespiel'], a:'gespielt', e:'spielen → gespielt (ge…t).'},
+    {type:'gap', psq:'Si është e kaluara?', pde:'Wie heisst das Partizip?', s:'Hast du schon ___?', h:'essen', o:['gegessen','geesst','gegesst','gessen'], a:'gegessen', e:'essen → gegessen.'},
+    {type:'gap', psq:'Si është e kaluara?', pde:'Wie heisst das Partizip?', s:'Hans hat Hula-Hoop ___.', h:'üben', o:['geübt','geüben','übt','geübst'], a:'geübt', e:'üben → geübt (ge…t).'},
     {type:'gap', psq:'Plotëso haben', pde:'Ergänze haben', s:'Ich ___ Pizza gegessen.', h:'ich', o:['habe','hat','hast','haben'], a:'habe', e:'ich habe … gegessen.'},
     {type:'gap', psq:'Plotëso haben', pde:'Ergänze haben', s:'Lara ___ viel Wasser getrunken.', h:'ajo', o:['hat','habe','hast','haben'], a:'hat', e:'sie hat … getrunken.'},
-    {type:'mc', psq:'Si është e kaluara?', pde:'Wie heißt das Partizip?', q:'trinken', speakQ:true, o:['getrunken','getrinkt','getrinken','getrunkt'], a:'getrunken', say:'getrunken', e:'trinken → getrunken (rebele: i → u).'},
+    {type:'mc', psq:'Si është e kaluara?', pde:'Wie heisst das Partizip?', q:'trinken', speakQ:true, o:['getrunken','getrinkt','getrinken','getrunkt'], a:'getrunken', say:'getrunken', e:'trinken → getrunken (rebele: i → u).'},
     {type:'mc', psq:'Cila fjali është e saktë?', pde:'Welcher Satz ist richtig?', q:'Kam ngrënë një mollë.',
      o:['Ich habe einen Apfel gegessen.','Ich habe gegessen einen Apfel.','Ich bin einen Apfel gegessen.','Ich habe einen Apfel essen.'],
      a:'Ich habe einen Apfel gegessen.', say:'Ich habe einen Apfel gegessen.', e:'habe në vendin 2, gegessen në fund.'},
     {type:'order', de:'Ich habe gut geschlafen.', sq:'Kam fjetur mirë.'},
-    {type:'order', de:'Wir haben Fußball gespielt.', sq:'Kemi luajtur futboll.'},
+    {type:'order', de:'Wir haben Fussball gespielt.', sq:'Kemi luajtur futboll.'},
     {type:'order', de:'Hast du schon gegessen?', sq:'A ke ngrënë tashmë?'},
 
     /* Wohnung */
@@ -575,7 +575,7 @@ const HOMEWORK = [
 {
   id:'bk-test1', lek:1, pg:13, emoji:'🙋‍♀️', color:'#F2545B', seq:true, book:['Testi i mësimit 1','Test Lektion 1'],
   sq:'Testi i mësimit 1', de:'Test Lektion 1',
-  desc:'të dhënat e Alinës, fjalët pyetëse dhe bisedat me heißen, kommen, sprechen.',
+  desc:'të dhënat e Alinës, fjalët pyetëse dhe bisedat me heissen, kommen, sprechen.',
   tip:'Wer = kush (njeri), Was = çfarë, Wie = si, Woher = nga. du sprichst, er spricht.',
   lesson:[
     {t:'Testi i mësimit 1 📖', d:'Test Lektion 1', p:'Këtu i bën ushtrimet <b>si në libër</b>: shkruan vetë fjalët në vijat bosh. 2, 3, 4a dhe 4b.',
@@ -583,17 +583,17 @@ const HOMEWORK = [
   ],
   nouns:[], words:[],
   items:[
-    {type:'match', psq:'2 Rendit', pde:'2 Ordnen Sie zu', pairs:[['Alina','Vorname'],['Egger','Familienname'],['Bändelgasse','Straße'],['1','Hausnummer'],['4057','Postleitzahl']]},
+    {type:'match', psq:'2 Rendit', pde:'2 Ordnen Sie zu', pairs:[['Alina','Vorname'],['Egger','Familienname'],['Bändelgasse','Strasse'],['1','Hausnummer'],['4057','Postleitzahl']]},
     {type:'match', psq:'2 Rendit', pde:'2 Ordnen Sie zu', pairs:[['Basel','Stadt'],['Schweiz','Land'],['+41 61 822 94 33','Telefon'],['alina@egger.ch','E-Mail']]},
     {type:'cloze', topic:'wfragen', psq:'3 Plotëso', pde:'3 Ergänzen Sie',
-     text:'[[Wie]] heißen Sie? – Alina Egger.\n[[Woher]] kommen Sie? – Aus der Schweiz.\nUnd [[was]] sprechen Sie? – Deutsch und Italienisch.\n[[Wer]] ist das? – Das ist Dario Egger.',
+     text:'[[Wie]] heissen Sie? – Alina Egger.\n[[Woher]] kommen Sie? – Aus der Schweiz.\nUnd [[was]] sprechen Sie? – Deutsch und Italienisch.\n[[Wer]] ist das? – Das ist Dario Egger.',
      e:'Gjuhët → was. Njeri → wer.'},
     {type:'cloze', topic:'verben', psq:'4a Plotëso', pde:'4a Ergänzen Sie',
-     text:'Hallo. Ich [[bin|b]] Mercy. Wie [[heißt|h]] du?\n– Ich [[heiße|h]] Kim und [[komme|k]] aus China.\n– Du [[sprichst|s]] gut Deutsch.\n– Nein, nur ein bisschen. Ich [[spreche|s]] gut Englisch.',
-     e:'du sprichst (e → i). heißen: ich heiße, du heißt.'},
+     text:'Hallo. Ich [[bin|b]] Mercy. Wie [[heisst|h]] du?\n– Ich [[heisse|h]] Kim und [[komme|k]] aus China.\n– Du [[sprichst|s]] gut Deutsch.\n– Nein, nur ein bisschen. Ich [[spreche|s]] gut Englisch.',
+     e:'du sprichst (e → i). heissen: ich heisse, du heisst.'},
     {type:'cloze', topic:'verben', psq:'4b Plotëso', pde:'4b Ergänzen Sie',
-     text:'Guten Morgen. Mein Name [[ist|i]] Hinata Numajiri.\n– Entschuldigung, wie [[heißen|h]] Sie?\n– Hinata Numajiri.\n– Ah, ja. Guten Morgen, Herr Numajiri. Ich [[bin|b]] John Winterfield und das [[ist|i]] Frau Bianchi.',
-     e:'Sie heißen. ich bin, das ist.'}
+     text:'Guten Morgen. Mein Name [[ist|i]] Hinata Numajiri.\n– Entschuldigung, wie [[heissen|h]] Sie?\n– Hinata Numajiri.\n– Ah, ja. Guten Morgen, Herr Numajiri. Ich [[bin|b]] John Winterfield und das [[ist|i]] Frau Bianchi.',
+     e:'Sie heissen. ich bin, das ist.'}
   ]
 },
 
@@ -619,18 +619,18 @@ const HOMEWORK = [
     {type:'gap', row:true, psq:'10b Kryqëzo', pde:'10b Kreuzen Sie an', s:'Das ist ___ Enkelin Sara.', o:['mein','meine'], a:'meine', e:'die Enkelin → meine.'},
     {type:'gap', row:true, psq:'10b Kryqëzo', pde:'10b Kreuzen Sie an', s:'Aha! ___ Enkelin!', o:['Ihr','Ihre'], a:'Ihre', e:'die Enkelin → Ihre.'},
     {type:'cloze', topic:'possessiv', psq:'11 Plotëso', pde:'11 Ergänzen Sie',
-     text:'a  Das sind [[mein|m]] Opa und [[meine|m]] Oma.\n– Ah. [[Deine|D]] Großeltern!\n– Ja.\n\nb  Das sind [[meine|m]] Geschwister: [[mein|m]] Bruder Emre und [[meine|m]] Schwester Ahu.\n– Und wer ist das? Auch [[Ihre|I]] Schwester?\n– Nein. Das ist [[meine|m]] Frau.',
+     text:'a  Das sind [[mein|m]] Opa und [[meine|m]] Oma.\n– Ah. [[Deine|D]] Grosseltern!\n– Ja.\n\nb  Das sind [[meine|m]] Geschwister: [[mein|m]] Bruder Emre und [[meine|m]] Schwester Ahu.\n– Und wer ist das? Auch [[Ihre|I]] Schwester?\n– Nein. Das ist [[meine|m]] Frau.',
      e:'der Opa → mein, die Oma → meine, shumës → meine.'},
     {type:'cloze', topic:'possessiv', psq:'12a Plotëso', pde:'12a Ergänzen Sie',
-     text:'Hallo, Frau Roth. Wie geht es Ihnen?\n– Danke, gut. Das ist [[mein]] Mann.\n– Ah, [[Ihr]] Mann. Freut mich. Guten Abend, Herr Roth.\n– Entschuldigung, [[mein]] Name ist nicht Roth. Ich heiße Peters.',
+     text:'Hallo, Frau Roth. Wie geht es Ihnen?\n– Danke, gut. Das ist [[mein]] Mann.\n– Ah, [[Ihr]] Mann. Freut mich. Guten Abend, Herr Roth.\n– Entschuldigung, [[mein]] Name ist nicht Roth. Ich heisse Peters.',
      e:'Me Sie (respekt) → Ihr Mann.'},
     {type:'cloze', topic:'possessiv', psq:'12b Plotëso', pde:'12b Ergänzen Sie',
-     text:'Hallo, Florian. Das ist [[meine]] Schwester Ines.\n– Ah, schön, [[deine]] Schwester. Wie geht es dir, Iris?\n– Gut, danke. Aber ich heiße nicht Iris. [[Mein]] Vorname ist Ines.',
+     text:'Hallo, Florian. Das ist [[meine]] Schwester Ines.\n– Ah, schön, [[deine]] Schwester. Wie geht es dir, Iris?\n– Gut, danke. Aber ich heisse nicht Iris. [[Mein]] Vorname ist Ines.',
      e:'der Vorname → mein (jo meine!).'},
-    {type:'cloze', topic:'seinhaben', psq:'13 Plotëso', pde:'13 Ergänzen Sie', bank:['bin','ist','sind','mein','meine','heißt'],
+    {type:'cloze', topic:'seinhaben', psq:'13 Plotëso', pde:'13 Ergänzen Sie', bank:['bin','ist','sind','mein','meine','heisst'],
      text:'a  Das [[ist]] [[meine]] Tochter und das [[ist]] [[mein]] Sohn.\nb  Das [[sind]] [[mein]] Bruder und [[meine]] Schwester.',
      e:'Dy persona (Bruder und Schwester) → sind.'},
-    {type:'cloze', topic:'seinhaben', psq:'13 Plotëso', pde:'13 Ergänzen Sie', bank:['bin','ist','sind','mein','meine','heißt'],
+    {type:'cloze', topic:'seinhaben', psq:'13 Plotëso', pde:'13 Ergänzen Sie', bank:['bin','ist','sind','mein','meine','heisst'],
      text:'c  Das [[sind]] [[meine]] Kinder: [[mein]] Sohn Lukas und [[meine]] Tochter Stefanie.\nd  Das [[bin]] ich und das [[sind]] [[meine]] Eltern.',
      e:'Kinder, Eltern = shumë → sind. Das bin ich = kjo jam unë.'},
     {type:'order', psq:'14 Shkruaj pyetjen', pde:'14 Schreiben Sie Fragen', cue:'Mein Name ist Manuela Klein.', de:'Wie ist Ihr Name?', sq:'Si e keni emrin?'},
@@ -643,12 +643,12 @@ const HOMEWORK = [
 /* ---------- AB Lektion 2, S. 23 ---------- */
 {
   id:'bk-s23', lek:2, pg:23, emoji:'🔁', color:'#7650F0', seq:true, book:['faqe 23 · ushtrimi 18','S. 23 · Üb. 18'],
-  sq:'Tabela e foljeve', de:'Seite 23: kommen, leben, heißen, sprechen, sein',
+  sq:'Tabela e foljeve', de:'Seite 23: kommen, leben, heissen, sprechen, sein',
   desc:'plotëso tabelën për çdo folje, pastaj bisedat e vizatimeve.',
   tip:'ich -e, du -st, er -t, wir -en, ihr -t, sie -en. sprechen: du sprichst, er spricht. sein: bin, bist, ist, sind, seid, sind.',
   lesson:[
     {t:'Faqe 23 📖', d:'Seite 23', p:'Plotëso tabelën si në libër. Format me ngjyrë gri janë dhënë tashmë.',
-     tip:'heißen → ich <b>heiße</b> (jo hasse = urrej!), er <b>heißt</b> (jo hat = ka).'}
+     tip:'heissen → ich <b>heisse</b> (jo hasse = urrej!), er <b>heisst</b> (jo hat = ka).'}
   ],
   nouns:[], words:[],
   items:[
@@ -656,17 +656,17 @@ const HOMEWORK = [
      rows:[['ich','komme'],['du','kommst',1],['er / sie','kommt',1],['wir','kommen',1],['ihr','kommt'],['sie / Sie','kommen']], e:'kommen është normale.'},
     {type:'table', topic:'verben', psq:'18 Tabela: leben', pde:'18 Ergänzen Sie: leben', th:['','leben'],
      rows:[['ich','lebe'],['du','lebst',1],['er / sie','lebt',1],['wir','leben'],['ihr','lebt',1],['sie / Sie','leben',1]], e:'ich lebe, wir leben.'},
-    {type:'table', topic:'verben', psq:'18 Tabela: heißen', pde:'18 Ergänzen Sie: heißen', th:['','heißen'],
-     rows:[['ich','heiße'],['du','heißt',1],['er / sie','heißt'],['wir','heißen',1],['ihr','heißt',1],['sie / Sie','heißen']], e:'ich heiße, er heißt, sie heißen.'},
+    {type:'table', topic:'verben', psq:'18 Tabela: heissen', pde:'18 Ergänzen Sie: heissen', th:['','heissen'],
+     rows:[['ich','heisse'],['du','heisst',1],['er / sie','heisst'],['wir','heissen',1],['ihr','heisst',1],['sie / Sie','heissen']], e:'ich heisse, er heisst, sie heissen.'},
     {type:'table', topic:'verben', psq:'18 Tabela: sprechen', pde:'18 Ergänzen Sie: sprechen', th:['','sprechen'],
      rows:[['ich','spreche'],['du','sprichst'],['er / sie','spricht'],['wir','sprechen'],['ihr','sprecht',1],['sie / Sie','sprechen',1]], e:'e → i vetëm te du dhe er: sprichst, spricht.'},
     {type:'table', topic:'seinhaben', psq:'18 Tabela: sein', pde:'18 Ergänzen Sie: sein', th:['','sein'],
      rows:[['ich','bin'],['du','bist'],['er / sie','ist'],['wir','sind',1],['ihr','seid'],['sie / Sie','sind',1]], e:'ihr seid (me d).'},
     {type:'cloze', topic:'verben', psq:'18 Bisedat A–C', pde:'18 Die Gespräche A–C',
-     text:'A  Wie [[heißt]] du? Woher [[kommst]] du?\n– Ich [[heiße]] Hiba. Ich [[komme]] aus dem Libanon. Und du?\n– Ich [[bin]] Elias aus Griechenland. Ich [[lebe]] in Deutschland, in Freiburg.\n\nC  Hallo, wer [[seid]] ihr? – Mario. – Laura.\n– Und woher [[kommt]] ihr? – Aus Italien. Jetzt [[leben]] wir in Deutschland.',
+     text:'A  Wie [[heisst]] du? Woher [[kommst]] du?\n– Ich [[heisse]] Hiba. Ich [[komme]] aus dem Libanon. Und du?\n– Ich [[bin]] Elias aus Griechenland. Ich [[lebe]] in Deutschland, in Freiburg.\n\nC  Hallo, wer [[seid]] ihr? – Mario. – Laura.\n– Und woher [[kommt]] ihr? – Aus Italien. Jetzt [[leben]] wir in Deutschland.',
      e:'ihr seid, ihr kommt.'},
     {type:'cloze', topic:'verben', psq:'18 Bisedat D–F', pde:'18 Die Gespräche D–F',
-     text:'D  Entschuldigung, wie [[heißen]] Sie? – Peter Vogel.\n– Und woher [[kommen]] Sie? – Aus Österreich.\n\nE  Wie bitte? Tut mir leid, ich [[spreche]] nur Deutsch. Was [[sprichst]] du?\n\nF  Wie [[heißt]] er? – Alexandre.\n– Und was [[spricht]] er? – Englisch und Französisch.',
+     text:'D  Entschuldigung, wie [[heissen]] Sie? – Peter Vogel.\n– Und woher [[kommen]] Sie? – Aus Österreich.\n\nE  Wie bitte? Tut mir leid, ich [[spreche]] nur Deutsch. Was [[sprichst]] du?\n\nF  Wie [[heisst]] er? – Alexandre.\n– Und was [[spricht]] er? – Englisch und Französisch.',
      e:'du sprichst, er spricht.'}
   ]
 },
@@ -821,24 +821,24 @@ const HOMEWORK = [
   id:'hw9-zahlen', emoji:'🔢', color:'#E3A008', seq:true, book:['ushtrimi 3','Übung 3'],
   sq:'Numrat me fjalë', de:'Übung 3: Zahlen schreiben',
   desc:'Shkruaj numrat me fjalë: 20, 35, 47, 132, 13, 67.',
-  tip:'Së pari njëshja: 35 = fünfunddreißig. 30 = dreißig (ose dreissig). 13 = dreizehn.',
+  tip:'Së pari njëshja: 35 = fünfunddreissig. 30 = dreissig (ose dreissig). 13 = dreizehn.',
   lesson:[
     {t:'Ushtrimi 3 📋', d:'Schreiben Sie die Zahlen', p:'Shkruaj numrat <b>me fjalë</b>, si një fjalë e vetme.',
-     tip:'Së pari njëshja: 35 = fünf<b>und</b>dreißig. 30 = drei<b>ß</b>ig (ss lejohet). ü: përdor butonin poshtë.'},
+     tip:'Së pari njëshja: 35 = fünf<b>und</b>dreissig. 30 = drei<b>ss</b>ig. ü: përdor butonin poshtë.'},
     {t:'Kujdes! 👀', d:'Schau nochmal', p:'<b>20 zwanzig</b> dhe <b>47 siebenundvierzig</b> ishin saktë ✓. Këto jo:',
      fix:[
-      ['funfunddreizig','fünfunddreißig','fünf me ü, dreißig me ß / ss.'],
-      ['einhundertzweiunddreizig','(ein)hundertzweiunddreißig','30 = dreißig, jo -zig.'],
+      ['funfunddreizig','fünfunddreissig','fünf me ü, dreissig me ss.'],
+      ['einhundertzweiunddreizig','(ein)hundertzweiunddreissig','30 = dreissig, jo -zig.'],
       ['dreizhen','dreizehn','drei + zehn.'],
       ['seibenundsechzig','siebenundsechzig','sieben: s-i-e-b-e-n.']]}
   ],
   nouns:[], words:[],
   items:[
     {type:'cloze', topic:'zahlen', psq:'3 Shkruaj me fjalë', pde:'3 Schreiben Sie mit Wörtern',
-     text:'20  [[zwanzig]]\n35  [[fünfunddreißig]]\n47  [[siebenundvierzig]]\n132  [[hundertzweiunddreißig;einhundertzweiunddreißig]]\n13  [[dreizehn]]\n67  [[siebenundsechzig]]',
-     e:'zwanzig, fünfunddreißig, siebenundvierzig, hundertzweiunddreißig, dreizehn, siebenundsechzig.'},
-    {type:'match', psq:'Gjej çiftet', pde:'Finde die Paare', pairs:[['13','dreizehn'],['20','zwanzig'],['35','fünfunddreißig'],['47','siebenundvierzig'],['67','siebenundsechzig']]},
-    {type:'mc', topic:'zahlen', psq:'Si shkruhet?', pde:'Wie schreibt man das?', q:'30', o:['dreißig','dreizig','dreisig','dreizehn'], a:'dreißig', say:'dreißig', e:'30 = dreißig, i vetmi pa -zig.'}
+     text:'20  [[zwanzig]]\n35  [[fünfunddreissig]]\n47  [[siebenundvierzig]]\n132  [[hundertzweiunddreissig;einhundertzweiunddreissig]]\n13  [[dreizehn]]\n67  [[siebenundsechzig]]',
+     e:'zwanzig, fünfunddreissig, siebenundvierzig, hundertzweiunddreissig, dreizehn, siebenundsechzig.'},
+    {type:'match', psq:'Gjej çiftet', pde:'Finde die Paare', pairs:[['13','dreizehn'],['20','zwanzig'],['35','fünfunddreissig'],['47','siebenundvierzig'],['67','siebenundsechzig']]},
+    {type:'mc', topic:'zahlen', psq:'Si shkruhet?', pde:'Wie schreibt man das?', q:'30', o:['dreissig','dreizig','dreisig','dreizehn'], a:'dreissig', say:'dreissig', e:'30 = dreissig, i vetmi pa -zig.'}
   ]
 },
 
@@ -903,10 +903,10 @@ const HOMEWORK = [
   id:'hw9-saetze', emoji:'✍️', color:'#D6409F', seq:true, book:['ushtrimi 6, 8 + 9','Übung 6, 8 + 9'],
   sq:'Prezantimi, können & wollen', de:'Übung 6, 8 + 9: Sätze schreiben',
   desc:'Prezantimi yt, fjali me können dhe me wollen.',
-  tip:'Emrat dhe fillimi i fjalisë me shkronjë të madhe: Tennis, Fußball, Kaffee, Wollt ihr …?',
+  tip:'Emrat dhe fillimi i fjalisë me shkronjë të madhe: Tennis, Fussball, Kaffee, Wollt ihr …?',
   lesson:[
     {t:'Ushtrimi 6, 8 + 9 📋', d:'Sätze schreiben', p:'<b>6</b> Prezantim i shkurtër për veten. <b>8</b> Fjali me können. <b>9</b> Fjali me wollen.',
-     tip:'Emrat dhe fillimi i fjalisë me shkronjë <b>të madhe</b>: <b>T</b>ennis, <b>F</b>ußball, <b>K</b>affee, <b>W</b>ollt ihr …?'},
+     tip:'Emrat dhe fillimi i fjalisë me shkronjë <b>të madhe</b>: <b>T</b>ennis, <b>F</b>ussball, <b>K</b>affee, <b>W</b>ollt ihr …?'},
     {t:'Kujdes! 👀', d:'Schau nochmal', p:'<b>Ich kann kochen</b> ✓ dhe <b>Du kannst tanzen</b> ✓ ishin perfekt! Këto pak gjëra:',
      fix:[
       ['Ich bin 27 jare alt.','Ich bin 27 Jahre alt.','das Jahr → die Jahre.'],
@@ -914,7 +914,7 @@ const HOMEWORK = [
       ['Ich vone in Tirana.','Ich wohne in Tirana.','wohnen: w-o-h-n-e-n.'],
       ['Ich spreche English und ein bissen Deutsch.','Ich spreche Englisch und ein bisschen Deutsch.','Englisch me sch, bisschen me ss.'],
       ['Konnen Sie Deutsch sprechen?','Können Sie Deutsch sprechen?','können me ö.'],
-      ['Kann er fussball spielen?','Kann er Fußball spielen?','Emrat me shkronjë të madhe. (Në Zvicër: Fussball.)'],
+      ['Kann er fussball spielen?','Kann er Fussball spielen?','Emrat me shkronjë të madhe.'],
       ['Ich will eine kafee bitte.','Ich möchte einen Kaffee, bitte.','der Kaffee → einen. Më e sjellshme: möchte.'],
       ['Wir wollen tennis spielen.','Wir wollen Tennis spielen.','das Tennis me T të madhe.'],
       ['wollt ihr einen Tee?','Wollt ihr einen Tee?','Fjalia fillon me shkronjë të madhe.']]}
@@ -929,9 +929,9 @@ const HOMEWORK = [
      e:'ich kann, du kannst, Sie können, wir wollen, ihr wollt, Sie wollen.'},
     {type:'mc', topic:'modal', psq:'8 Cila është e saktë?', pde:'8 Was ist richtig?', q:'A mund të flisni gjermanisht? (me respekt)',
      o:['Können Sie Deutsch sprechen?','Konnen Sie Deutsch sprechen?','Kann Sie Deutsch sprechen?','Können Sie sprechen Deutsch?'], a:'Können Sie Deutsch sprechen?', say:'Können Sie Deutsch sprechen?', e:'Können me ö, sprechen në fund.'},
-    {type:'gap', row:true, psq:'8 Shkronjë e madhe?', pde:'8 Groß oder klein?', s:'Kann er ___ spielen?', o:['Fußball','fußball'], a:'Fußball', e:'Emrat me shkronjë të madhe: der Fußball.'},
+    {type:'gap', row:true, psq:'8 Shkronjë e madhe?', pde:'8 Gross oder klein?', s:'Kann er ___ spielen?', o:['Fussball','fussball'], a:'Fussball', e:'Emrat me shkronjë të madhe: der Fussball.'},
     {type:'gap', row:true, topic:'ein', psq:'9 einen, eine apo ein?', pde:'9 einen, eine oder ein?', s:'Ich möchte ___ Kaffee, bitte.', o:['einen','eine','ein'], a:'einen', e:'der Kaffee → einen Kaffee.'},
-    {type:'gap', row:true, psq:'9 Shkronjë e madhe?', pde:'9 Groß oder klein?', s:'Wir wollen ___ spielen.', o:['Tennis','tennis'], a:'Tennis', e:'das Tennis me T të madhe.'},
+    {type:'gap', row:true, psq:'9 Shkronjë e madhe?', pde:'9 Gross oder klein?', s:'Wir wollen ___ spielen.', o:['Tennis','tennis'], a:'Tennis', e:'das Tennis me T të madhe.'},
     {type:'mc', topic:'modal', psq:'9 Cila është e saktë?', pde:'9 Was ist richtig?', q:'A doni një çaj? (ju, miq)',
      o:['Wollt ihr einen Tee?','wollt ihr einen Tee?','Wollen ihr einen Tee?','Wollt ihr ein Tee?'], a:'Wollt ihr einen Tee?', say:'Wollt ihr einen Tee?', e:'ihr wollt, fjalia me W të madhe, der Tee → einen.'},
     {type:'order', topic:'satz', psq:'8 Fjali me können', pde:'8 Satz mit können', cue:'können – ich – gut – kochen', parts:['Ich','kann','gut','kochen.'], de:'Ich kann gut kochen.', sq:'Di të gatuaj mirë.'},
@@ -945,7 +945,7 @@ const HOMEWORK = [
   sq:'Leximi: Anna', de:'Übung 10: Lesen',
   desc:'Teksti për Annën dhe 5 pyetjet e testit, plus 3 pyetje shtesë.',
   tip:'Lexo pyetjen, gjej fjalën kyçe dhe kërkoje në tekst.',
-  read:'Mein Name ist Anna. Ich komme aus Österreich und lebe seit drei Jahren in Deutschland. Ich bin 15 Jahre alt und habe zwei Geschwister: Meine Schwester heißt Klara und ist 13 Jahre alt, mein Bruder Michael ist 18 Jahre alt. Wir wohnen mit unseren Eltern in einem Haus in München. Meine Mutter ist Köchin, mein Vater arbeitet in einer Bank.<br><br>Ich lese gerne und mag <b>Tiere</b>: Wir haben einen Hund, zwei Katzen und Goldfische. Ich gehe auch gerne in die Schule, mein Lieblingsfach ist Mathematik. Physik und Chemie mag ich nicht so gerne.<br><br>Nach der Schule gehe ich oft mit meinen Freundinnen im Park spazieren, manchmal essen wir ein Eis. Am Samstag gehen wir oft ins Kino. Am Sonntag schlafe ich lange, dann koche ich mit meiner Mutter das Mittagessen. Nach dem Essen gehen wir mit dem Hund am See spazieren. Sonntag ist mein Lieblingstag!',
+  read:'Mein Name ist Anna. Ich komme aus Österreich und lebe seit drei Jahren in Deutschland. Ich bin 15 Jahre alt und habe zwei Geschwister: Meine Schwester heisst Klara und ist 13 Jahre alt, mein Bruder Michael ist 18 Jahre alt. Wir wohnen mit unseren Eltern in einem Haus in München. Meine Mutter ist Köchin, mein Vater arbeitet in einer Bank.<br><br>Ich lese gerne und mag <b>Tiere</b>: Wir haben einen Hund, zwei Katzen und Goldfische. Ich gehe auch gerne in die Schule, mein Lieblingsfach ist Mathematik. Physik und Chemie mag ich nicht so gerne.<br><br>Nach der Schule gehe ich oft mit meinen Freundinnen im Park spazieren, manchmal essen wir ein Eis. Am Samstag gehen wir oft ins Kino. Am Sonntag schlafe ich lange, dann koche ich mit meiner Mutter das Mittagessen. Nach dem Essen gehen wir mit dem Hund am See spazieren. Sonntag ist mein Lieblingstag!',
   lesson:[
     {t:'Bravo, Mimoza! 🌟', d:'Alles richtig!', p:'Te leximi në test i ke gjetur <b>të 5 përgjigjet saktë</b>! Provoje edhe një herë, plus 3 pyetje shtesë. 😊',
      th:['Deutsch','Shqip'], say:0,
@@ -953,13 +953,13 @@ const HOMEWORK = [
   ],
   nouns:[], words:[],
   items:[
-    {type:'mc', read:[0], row:true, topic:'lesen', psq:'10 Pyetja 1', pde:'10 Frage 1', q:'Wie alt ist Annas Schwester?', o:['12','14','15','13'], a:'13', e:'„Meine Schwester heißt Klara und ist 13 Jahre alt.“'},
+    {type:'mc', read:[0], row:true, topic:'lesen', psq:'10 Pyetja 1', pde:'10 Frage 1', q:'Wie alt ist Annas Schwester?', o:['12','14','15','13'], a:'13', e:'„Meine Schwester heisst Klara und ist 13 Jahre alt.“'},
     {type:'mc', read:[0], topic:'lesen', psq:'10 Pyetja 2', pde:'10 Frage 2', q:'Wo arbeitet Annas Vater?', o:['in Österreich','im Kino','in der Schule','in der Bank'], a:'in der Bank', e:'„… mein Vater arbeitet in einer Bank.“'},
     {type:'mc', read:[1], topic:'lesen', psq:'10 Pyetja 3', pde:'10 Frage 3', q:'Was macht Anna gern in der Schule?', o:['Kochen','Mathematik','Chemie','Physik'], a:'Mathematik', e:'„… mein Lieblingsfach ist Mathematik.“'},
     {type:'mc', read:[2], topic:'lesen', psq:'10 Pyetja 4', pde:'10 Frage 4', q:'Was macht Anna nach der Schule?', h:'nach = pas',
      o:['Sie kocht das Mittagessen.','Sie geht mit ihren Freundinnen spazieren.','Sie geht ins Kino.','Sie schläft lange.'], a:'Sie geht mit ihren Freundinnen spazieren.', e:'„Nach der Schule gehe ich oft mit meinen Freundinnen im Park spazieren.“'},
     {type:'mc', read:[2], topic:'lesen', psq:'10 Pyetja 5', pde:'10 Frage 5', q:'Wo geht die Familie am Sonntag mit dem Hund spazieren?', h:'der Hund = qeni', o:['am See','im Haus','im Park','im Garten'], a:'am See', e:'„Nach dem Essen gehen wir mit dem Hund am See spazieren.“'},
-    {type:'mc', read:[0], topic:'lesen', psq:'Pyetje shtesë', pde:'Zusatzfrage', q:'Wie heißt Annas Bruder?', o:['Michael','Klara','Anna','Max'], a:'Michael', e:'„… mein Bruder Michael ist 18 Jahre alt.“'},
+    {type:'mc', read:[0], topic:'lesen', psq:'Pyetje shtesë', pde:'Zusatzfrage', q:'Wie heisst Annas Bruder?', o:['Michael','Klara','Anna','Max'], a:'Michael', e:'„… mein Bruder Michael ist 18 Jahre alt.“'},
     {type:'mc', read:[1], topic:'lesen', psq:'Pyetje shtesë', pde:'Zusatzfrage', q:'Welche Tiere hat Annas Familie?', o:['einen Hund, zwei Katzen und Goldfische','zwei Hunde und eine Katze','nur Goldfische','keine Tiere'], a:'einen Hund, zwei Katzen und Goldfische', e:'„Wir haben einen Hund, zwei Katzen und Goldfische.“'},
     {type:'mc', read:[2], topic:'lesen', psq:'Pyetje shtesë', pde:'Zusatzfrage', q:'Was macht Anna am Samstag?', o:['Sie geht ins Kino.','Sie schläft lange.','Sie kocht mit ihrer Mutter.','Sie geht in die Schule.'], a:'Sie geht ins Kino.', e:'„Am Samstag gehen wir oft ins Kino.“'}
   ]
@@ -1061,9 +1061,9 @@ const HOMEWORK = [
     {type:'cloze', topic:'wfragen', psq:'12 Plotëso', pde:'12 Ergänzen Sie', h:'Shembull: Wann sind Sie geboren? – 1980.',
      text:'b  [[Wann]] sind Sie nach Österreich gekommen? – Vor drei Jahren.\nc  [[Was]] machen Sie beruflich? – Ich bin angestellt und arbeite als Ingenieur.\nd  [[Seit wann;Wie lange;Wie lange schon]] arbeiten Sie als Ingenieur? – Seit zwei Jahren.\ne  [[Wie lange]] haben Sie Deutsch gelernt? – Zwei Jahre, als Schüler.',
      e:'Vor drei Jahren → Wann. Seit zwei Jahren → Seit wann (ose Wie lange). Zwei Jahre → Wie lange.'},
-    {type:'cloze', psq:'13 Rendit', pde:'13 Ordnen Sie zu', bank:['Diplom','Informationen','geehrter','Praktikum','Gerade','Fragen','gern','Grüßen','Wirtschaft'],
-     text:'Betreff: Bewerbung um ein Praktikum im Marketing ✓\n\nSehr [[geehrter]] Herr Lornsen,\nich möchte gern in Ihrem Büro ein [[Praktikum]] machen. Ich bin Spanierin und habe in Madrid [[Wirtschaft]] und Marketing studiert. 2015 habe ich mein [[Diplom]] gemacht. [[Gerade]] mache ich hier in Hamburg einen Deutschkurs. Ich spreche auch sehr gut Englisch. Haben Sie noch [[Fragen]]?\nFür weitere [[Informationen]] stehe ich Ihnen [[gern]] zur Verfügung.\nMit freundlichen [[Grüßen]]\nElena Santos',
-     e:'Sehr geehrter … · ein Praktikum · Wirtschaft · Diplom · Gerade · Fragen · Informationen · gern · Grüßen.'},
+    {type:'cloze', psq:'13 Rendit', pde:'13 Ordnen Sie zu', bank:['Diplom','Informationen','geehrter','Praktikum','Gerade','Fragen','gern','Grüssen','Wirtschaft'],
+     text:'Betreff: Bewerbung um ein Praktikum im Marketing ✓\n\nSehr [[geehrter]] Herr Lornsen,\nich möchte gern in Ihrem Büro ein [[Praktikum]] machen. Ich bin Spanierin und habe in Madrid [[Wirtschaft]] und Marketing studiert. 2015 habe ich mein [[Diplom]] gemacht. [[Gerade]] mache ich hier in Hamburg einen Deutschkurs. Ich spreche auch sehr gut Englisch. Haben Sie noch [[Fragen]]?\nFür weitere [[Informationen]] stehe ich Ihnen [[gern]] zur Verfügung.\nMit freundlichen [[Grüssen]]\nElena Santos',
+     e:'Sehr geehrter … · ein Praktikum · Wirtschaft · Diplom · Gerade · Fragen · Informationen · gern · Grüssen.'},
     {type:'cloze', topic:'zeit', psq:'14 vor apo seit?', pde:'14 Ergänzen Sie: vor – seit', h:'Shembull: Wann sind Sie nach Wien gekommen? – Vor zwei Jahren.',
      text:'b  Seit wann leben Sie schon in Salzburg? – [[Seit]] sechs Monaten.\nc  Wann haben Sie geheiratet? – [[Vor]] drei Monaten.\nd  Haben Sie schon eine Arbeit gefunden? – Ja, [[vor]] vier Wochen.\ne  Wie lange studieren Sie schon Wirtschaft? – [[Seit]] drei Jahren.\nf  Wann haben Sie das Praktikum bei XLAN gemacht? – [[Vor]] zwei Jahren.',
      e:'Ka mbaruar → vor. Vazhdon ende → seit.'},
@@ -1126,7 +1126,7 @@ const HOMEWORK = [
   sq:'Bursa e punës', de:'S. 100: Praktikums- und Jobbörse',
   desc:'Mika, Radha, Brenda: çfarë bëjnë, për sa kohë kërkojnë punë dhe cili njoftim u përshtatet.',
   tip:'Für wie lange? → für einen Monat / ein Jahr / zwei Monate.',
-  read:'<b>Mika:</b> Ich heiße Mika Salonen und bin 25 Jahre alt. Ich komme aus Turku und arbeite seit drei Jahren als Koch in einem Restaurant. Mit 20 war ich mal für neun Monate in Österreich, in Bregenz. Dort habe ich ziemlich gut Deutsch gelernt. Jetzt möchte ich aber noch mehr Deutsch lernen und suche für ein Jahr einen Job in der Gastronomie in Österreich, in der Schweiz oder in Deutschland.<br><br><b>Radha:</b> Ich bin Radha Arora, 23, und komme aus Indien. Seit drei Monaten bin ich in Deutschland. Ich studiere Informatik an der Universität in Würzburg. Mein Deutsch ist leider noch nicht sehr gut. Ich suche einen Job für die Semesterferien. Für einen Monat im Sommer. Vielleicht bekomme ich ja einen Job mit vielen Kollegen, dann kann ich arbeiten und Deutsch lernen.<br><br><b>Brenda:</b> Hallo, mein Name ist Brenda Halligan. Ich bin Amerikanerin und studiere Eventmanagement in Boston. Bald gehe ich für drei Monate nach Europa und mache einen Monat lang ein Praktikum bei einer Konzertagentur in Hamburg. Danach suche ich noch für zwei Monate ein Praktikum in Österreich oder in der Schweiz. Im Herbst fängt dann mein Studium wieder an. Im letzten Jahr hatte ich für sechs Wochen einen Job bei einem Catering-Service in Berlin.<br><br><b>A · Originell Catering &amp; Events Zürich</b> – Gastronomie / Tourismus / Eventmanagement. Praktikumsstellen/Jobs von April bis Oktober für zwei Monate oder mehr.<br><b>B · Hotel Kaiserhof Wien</b> – Wir suchen einen Koch/eine Köchin und Auszubildende als Koch/Köchin und Eventmanager (m/w) für mindestens drei Monate.<br><b>C · Phill GmbH, Berlin</b> – Sie studieren Wirtschaft, Mathematik, Informatik und haben sehr gute Englischkenntnisse. Praktikumsstellen für mindestens einen Monat.',
+  read:'<b>Mika:</b> Ich heisse Mika Salonen und bin 25 Jahre alt. Ich komme aus Turku und arbeite seit drei Jahren als Koch in einem Restaurant. Mit 20 war ich mal für neun Monate in Österreich, in Bregenz. Dort habe ich ziemlich gut Deutsch gelernt. Jetzt möchte ich aber noch mehr Deutsch lernen und suche für ein Jahr einen Job in der Gastronomie in Österreich, in der Schweiz oder in Deutschland.<br><br><b>Radha:</b> Ich bin Radha Arora, 23, und komme aus Indien. Seit drei Monaten bin ich in Deutschland. Ich studiere Informatik an der Universität in Würzburg. Mein Deutsch ist leider noch nicht sehr gut. Ich suche einen Job für die Semesterferien. Für einen Monat im Sommer. Vielleicht bekomme ich ja einen Job mit vielen Kollegen, dann kann ich arbeiten und Deutsch lernen.<br><br><b>Brenda:</b> Hallo, mein Name ist Brenda Halligan. Ich bin Amerikanerin und studiere Eventmanagement in Boston. Bald gehe ich für drei Monate nach Europa und mache einen Monat lang ein Praktikum bei einer Konzertagentur in Hamburg. Danach suche ich noch für zwei Monate ein Praktikum in Österreich oder in der Schweiz. Im Herbst fängt dann mein Studium wieder an. Im letzten Jahr hatte ich für sechs Wochen einen Job bei einem Catering-Service in Berlin.<br><br><b>A · Originell Catering &amp; Events Zürich</b> – Gastronomie / Tourismus / Eventmanagement. Praktikumsstellen/Jobs von April bis Oktober für zwei Monate oder mehr.<br><b>B · Hotel Kaiserhof Wien</b> – Wir suchen einen Koch/eine Köchin und Auszubildende als Koch/Köchin und Eventmanager (m/w) für mindestens drei Monate.<br><b>C · Phill GmbH, Berlin</b> – Sie studieren Wirtschaft, Mathematik, Informatik und haben sehr gute Englischkenntnisse. Praktikumsstellen für mindestens einen Monat.',
   lesson:[
     {t:'Faqe 100 📖', d:'Seite 100', p:'<b>D1a</b> Lexo: çfarë bëjnë personat dhe për sa kohë kërkojnë punë? <b>D1b</b> Cili njoftim i përshtatet secilit?',
      tip:'Te D1b i ke lidhur <b>të tre saktë</b> në libër: Mika → B, Radha → C, Brenda → A. 🌟'}
@@ -1270,9 +1270,9 @@ const HOMEWORK = [
     {type:'cloze', topic:'imperativ', psq:'B1b Çfarë thotë Lara?', pde:'B1b Was sagt Lara?', h:'die Hausaufgaben machen · einen Kaffee mitbringen · leise sein · Lili die Matheübung erklären · eine E-Mail schreiben',
      text:'[[Mach]] die Hausaufgaben!\n[[Bring]] einen Kaffee [[mit]]!\n[[Sei]] leise!\n[[Erklär;Erkläre]] Lili die Matheübung!\n[[Schreib;Schreibe]] eine E-Mail an die Lehrerin!',
      e:'Mach! Bring … mit! Sei! Erklär! Schreib!'},
-    {type:'cloze', topic:'imperativ', psq:'B2 Në klasë (ihr)', pde:'B2 In der Klasse', bank:['Seid','Schließt','Hört','Steht','Macht','Öffnet','Lest'],
-     text:'[[Seid]] bitte nicht so laut!\n[[Schließt]] bitte die Bücher!\n[[Hört]] doch bitte zu!\n[[Steht]] bitte nicht auf!\n[[Macht]] doch die Handys aus!\n[[Öffnet]] bitte die Bücher!\n[[Lest]] bitte den Text!',
-     e:'Me ihr: forma e ihr pa ihr: Seid, Schließt, Hört, Steht, Macht, Öffnet, Lest.'}
+    {type:'cloze', topic:'imperativ', psq:'B2 Në klasë (ihr)', pde:'B2 In der Klasse', bank:['Seid','Schliesst','Hört','Steht','Macht','Öffnet','Lest'],
+     text:'[[Seid]] bitte nicht so laut!\n[[Schliesst]] bitte die Bücher!\n[[Hört]] doch bitte zu!\n[[Steht]] bitte nicht auf!\n[[Macht]] doch die Handys aus!\n[[Öffnet]] bitte die Bücher!\n[[Lest]] bitte den Text!',
+     e:'Me ihr: forma e ihr pa ihr: Seid, Schliesst, Hört, Steht, Macht, Öffnet, Lest.'}
   ]
 }
   ]
@@ -1341,7 +1341,7 @@ const HOMEWORK = [
   sq:'Salzburgu në 100 minuta', de:'S. 111: Informationsbroschüre',
   desc:'Lexo broshurën dhe përgjigju pyetjeve si në libër.',
   tip:'Wie lange …? → Von … bis … · Wann …? → um 14 Uhr · Wie oft …? → dreimal am Tag.',
-  read:'<b>Salzburg in 100 Minuten</b><br>Sie sind nur für wenige Stunden in Salzburg? Besichtigen Sie die „Mozartstadt“ in nur 100 Minuten. Auf dem Stadtrundgang lernen Sie die wichtigsten Sehenswürdigkeiten kennen.<br><br>Beginnen Sie den Rundgang an der Getreidegasse. Sie ist die Einkaufsstraße in Salzburg – hier gibt es einfach alles. In der Getreidegasse 9 ist der berühmte Komponist Wolfgang Amadeus Mozart geboren.<br><i>Mehr Zeit? Besuchen Sie das Museum in Mozarts Geburtshaus. Öffnungszeiten: täglich 9.00–17.30 Uhr. Preis: 10,00 Euro für Erwachsene, 3,50 Euro für Kinder, 50 % Ermäßigung für Gruppen, Studenten und Senioren.</i><br><br>Spazieren Sie weiter zur Hofstallgasse. Dort sehen Sie drei Spielorte für die Salzburger Festspiele: das Haus für Mozart, die Felsenreitschule und das Große Festspielhaus. Das ganze Jahr finden hier Konzerte und Opernaufführungen statt.<br><i>Mehr Zeit? Besichtigen Sie die Festspielhäuser bei einer Führung: täglich um 14.00 Uhr. Dauer: 50 Minuten. Sprachen: Deutsch und Englisch.</i><br><br>Nun kommen Sie zum Dom. Dort findet jedes Jahr die Aufführung „Jedermann“ statt. Vom Dom sind es nur ein paar Schritte zum Residenzplatz. Dort gibt es viele schöne Gebäude, zum Beispiel die Neue Residenz mit dem Glockenspiel.<br><i>Tipp: Täglich um 7.00, 11.00 und 18.00 Uhr spielt das Glockenspiel Melodien von Haydn und Mozart.</i><br><br><b>Mozartstadt Salzburg</b>: ca. 148.000 Einwohner · Festspielstadt · Informationen, Stadtpläne, Hotelauskunft, Tickets und vieles mehr gibt es bei der Tourist-Info Salzburg.',
+  read:'<b>Salzburg in 100 Minuten</b><br>Sie sind nur für wenige Stunden in Salzburg? Besichtigen Sie die „Mozartstadt“ in nur 100 Minuten. Auf dem Stadtrundgang lernen Sie die wichtigsten Sehenswürdigkeiten kennen.<br><br>Beginnen Sie den Rundgang an der Getreidegasse. Sie ist die Einkaufsstrasse in Salzburg – hier gibt es einfach alles. In der Getreidegasse 9 ist der berühmte Komponist Wolfgang Amadeus Mozart geboren.<br><i>Mehr Zeit? Besuchen Sie das Museum in Mozarts Geburtshaus. Öffnungszeiten: täglich 9.00–17.30 Uhr. Preis: 10,00 Euro für Erwachsene, 3,50 Euro für Kinder, 50 % Ermässigung für Gruppen, Studenten und Senioren.</i><br><br>Spazieren Sie weiter zur Hofstallgasse. Dort sehen Sie drei Spielorte für die Salzburger Festspiele: das Haus für Mozart, die Felsenreitschule und das Grosse Festspielhaus. Das ganze Jahr finden hier Konzerte und Opernaufführungen statt.<br><i>Mehr Zeit? Besichtigen Sie die Festspielhäuser bei einer Führung: täglich um 14.00 Uhr. Dauer: 50 Minuten. Sprachen: Deutsch und Englisch.</i><br><br>Nun kommen Sie zum Dom. Dort findet jedes Jahr die Aufführung „Jedermann“ statt. Vom Dom sind es nur ein paar Schritte zum Residenzplatz. Dort gibt es viele schöne Gebäude, zum Beispiel die Neue Residenz mit dem Glockenspiel.<br><i>Tipp: Täglich um 7.00, 11.00 und 18.00 Uhr spielt das Glockenspiel Melodien von Haydn und Mozart.</i><br><br><b>Mozartstadt Salzburg</b>: ca. 148.000 Einwohner · Festspielstadt · Informationen, Stadtpläne, Hotelauskunft, Tickets und vieles mehr gibt es bei der Tourist-Info Salzburg.',
   lesson:[
     {t:'Bravo, Mimoza! 🌟', d:'Gut gemacht!', p:'Te D2a i ke shkruar saktë: <b>1</b> einkaufen, Mozarts Geburtshaus besuchen · <b>3</b> 10 Euro · <b>5</b> 50 Minuten. 👏'},
     {t:'Kujdes nga kurthet! 👀', d:'Achtung, Fallen!', p:'Te pyetjet 2 dhe 4 shiko mirë orën në tekst. Pyetjet 6 dhe 7 mbetën bosh: tani i bën! 💪',
@@ -1438,9 +1438,9 @@ const HOMEWORK = [
     {type:'cloze', topic:'possessiv', psq:'A3 Çfarë u dhemb?', pde:'A3 Was tut den Personen weh?', h:'👨 = er, 👩 = sie. Shkruaj fjalën gjermanisht për pjesën e trupit.',
      text:'A  👨 (qafa) → [[sein]] [[Hals]]\nB  👩 (shpina) → [[ihr]] [[Rücken]]\nC  👩 (veshët) → [[ihre]] [[Ohren]]\nD  👨 (krahu) → [[sein]] [[Arm]]\nE  👩 (këmba) → [[ihr]] [[Bein]]',
      e:'sein Hals, ihr Rücken, ihre Ohren, sein Arm, ihr Bein.'},
-    {type:'gap', row:true, topic:'possessiv', psq:'A4 Loja e përbindëshit 👾', pde:'A4 Monsterspiel', s:'Mein Monster heißt Irene. ___ Kopf ist sehr schmal.', o:['Ihr','Ihre','Sein'], a:'Ihr', e:'Irene = sie, der Kopf → ihr.'},
-    {type:'gap', row:true, topic:'possessiv', psq:'A4 Loja e përbindëshit 👾', pde:'A4 Monsterspiel', s:'Mein Monster heißt Irene. ___ Haare sind kurz.', o:['Ihre','Ihr','Ihren'], a:'Ihre', e:'die Haare (shumës) → ihre.'},
-    {type:'gap', row:true, topic:'possessiv', psq:'A4 Loja e përbindëshit 👾', pde:'A4 Monsterspiel', s:'Mein Monster heißt Hans. ___ Zähne sind sehr groß.', o:['Seine','Sein','Seinen'], a:'Seine', e:'Hans = er, die Zähne (shumës) → seine.'}
+    {type:'gap', row:true, topic:'possessiv', psq:'A4 Loja e përbindëshit 👾', pde:'A4 Monsterspiel', s:'Mein Monster heisst Irene. ___ Kopf ist sehr schmal.', o:['Ihr','Ihre','Sein'], a:'Ihr', e:'Irene = sie, der Kopf → ihr.'},
+    {type:'gap', row:true, topic:'possessiv', psq:'A4 Loja e përbindëshit 👾', pde:'A4 Monsterspiel', s:'Mein Monster heisst Irene. ___ Haare sind kurz.', o:['Ihre','Ihr','Ihren'], a:'Ihre', e:'die Haare (shumës) → ihre.'},
+    {type:'gap', row:true, topic:'possessiv', psq:'A4 Loja e përbindëshit 👾', pde:'A4 Monsterspiel', s:'Mein Monster heisst Hans. ___ Zähne sind sehr gross.', o:['Seine','Sein','Seinen'], a:'Seine', e:'Hans = er, die Zähne (shumës) → seine.'}
   ]
 },
 
@@ -1450,7 +1450,7 @@ const HOMEWORK = [
   sq:'Unsere Augen sind so blau', de:'S. 121: unser, euer, ihr',
   desc:'E-maili i Ioannës dhe tri mesazhe: kush shkruan dhe tabelat e Possessivartikel.',
   tip:'wir → unser / unsere · ihr → euer / eure · sie → ihr / ihre (shumës pa -n).',
-  read:'<b>E-Mail von Ioanna</b><br>Liebe Lara,<br>das ist jetzt unser Lied: „Unsere Augen sind so blau“! Lara, Du bist toll! Vielen Dank für alles. Unser Abend war super.<br>Du, Carlos hat geschrieben: Frau Weber, unsere Lehrerin, ist krank. Das heißt, unser Unterricht fällt morgen aus.<br>Bis Donnerstag, Deine Ioanna<br><br><b>Nachricht 1</b><br>Oh, nein, nun sind Julia und Jan beide krank. Ihre Ohren tun sehr weh. Wir gehen jetzt zum Kinderarzt. Kannst Du einkaufen gehen, Schatz? Küsse von Marie<br><br><b>Nachricht 2</b><br>Und Eure Mutter? Ist sie wieder gesund? Hoffentlich! Könnt Ihr dann zu uns zum Essen kommen? Alle Freunde und Bekannten kommen! Ihr auch, ja? Anna<br><br><b>Nachricht 3</b><br>Wie war Euer Termin mit Frau Pfeiffer? Ich komme morgen wieder in die Arbeit. Bin wieder gesund. Heike',
+  read:'<b>E-Mail von Ioanna</b><br>Liebe Lara,<br>das ist jetzt unser Lied: „Unsere Augen sind so blau“! Lara, Du bist toll! Vielen Dank für alles. Unser Abend war super.<br>Du, Carlos hat geschrieben: Frau Weber, unsere Lehrerin, ist krank. Das heisst, unser Unterricht fällt morgen aus.<br>Bis Donnerstag, Deine Ioanna<br><br><b>Nachricht 1</b><br>Oh, nein, nun sind Julia und Jan beide krank. Ihre Ohren tun sehr weh. Wir gehen jetzt zum Kinderarzt. Kannst Du einkaufen gehen, Schatz? Küsse von Marie<br><br><b>Nachricht 2</b><br>Und Eure Mutter? Ist sie wieder gesund? Hoffentlich! Könnt Ihr dann zu uns zum Essen kommen? Alle Freunde und Bekannten kommen! Ihr auch, ja? Anna<br><br><b>Nachricht 3</b><br>Wie war Euer Termin mit Frau Pfeiffer? Ich komme morgen wieder in die Arbeit. Bin wieder gesund. Heike',
   lesson:[
     {t:'Kujdes! 👀', d:'Aus deinem Buch', p:'Te B1 dhe B2a i ke bërë <b>të gjitha mirë</b> ✓ (1 E, 2 F, 3 K). Vetëm te tabela B2b:',
      fix:[['ihren Ohren','ihre Ohren','die Ohren = shumës → ihre, pa -n.']]},
@@ -1532,7 +1532,7 @@ const HOMEWORK = [
     {type:'letters', psq:'33a Plotëso', pde:'33a Ergänzen Sie', s:'Ist die Stelle noch ___?', a:'frei', mix:'frie', h:'frie', e:'frei = e lirë.'},
     {type:'letters', psq:'33b Plotëso', pde:'33b Ergänzen Sie', s:'Wie lange ___ das Praktikum? – Sechs Monate.', a:'dauert', mix:'ertaud', h:'ertaud', e:'das Praktikum dauert.'},
     {type:'letters', psq:'33b Plotëso', pde:'33b Ergänzen Sie', s:'Und wie ist die ___?', a:'Arbeitszeit', mix:'zeitbeitsAr', h:'zeitbeitsAr', e:'die Arbeitszeit = orari i punës.'},
-    {type:'letters', psq:'33b Plotëso', pde:'33b Ergänzen Sie', s:'Das weiß ich ___ nicht genau.', a:'leider', mix:'derlei', h:'derlei', e:'leider = fatkeqësisht.'},
+    {type:'letters', psq:'33b Plotëso', pde:'33b Ergänzen Sie', s:'Das weiss ich ___ nicht genau.', a:'leider', mix:'derlei', h:'derlei', e:'leider = fatkeqësisht.'},
     {type:'letters', psq:'33b Plotëso', pde:'33b Ergänzen Sie', s:'Aber ___ sind wir montags bis freitags von 9–18 Uhr hier.', a:'normalerweise', mix:'norsemalerwei', h:'norsemalerwei', e:'normalerweise = zakonisht.'},
     {type:'letters', psq:'33c Plotëso', pde:'33c Ergänzen Sie', s:'___ ich für das Praktikum Geld?', a:'Bekomme', mix:'mekomBe', h:'mekomBe', e:'ich bekomme.'},
     {type:'letters', psq:'33c Plotëso', pde:'33c Ergänzen Sie', s:'Wir ___ 11,50 € pro Stunde.', a:'zahlen', mix:'hazlen', h:'hazlen', e:'wir zahlen.'},
@@ -1540,8 +1540,8 @@ const HOMEWORK = [
     {type:'letters', psq:'33c Plotëso', pde:'33c Ergänzen Sie', s:'Das ist gut. Möchten Sie die Bewerbung ___?', a:'schriftlich', mix:'lichtfirsch', h:'lichtfirsch', e:'schriftlich = me shkrim.'},
     {type:'gap', psq:'34 Rendit bisedën', pde:'34 Ordnen Sie das Gespräch', s:'🏢 Reisebüro „Globalreisen“. Münziger, guten Tag. → 👩 ___', o:['Guten Tag, mein Name ist Christine Meinert. Ich habe Ihre Anzeige gelesen. Sie suchen Reiseführer für Südengland.','Ja, genau. Ist die Stelle noch frei?','Das mache ich. Herzlichen Dank und auf Wiederhören.'], a:'Guten Tag, mein Name ist Christine Meinert. Ich habe Ihre Anzeige gelesen. Sie suchen Reiseführer für Südengland.', e:'Së pari prezantohet.'},
     {type:'gap', psq:'34 Rendit bisedën', pde:'34 Ordnen Sie das Gespräch', s:'👩 … Sie suchen Reiseführer für Südengland. → 🏢 ___', o:['Ja, das stimmt, Frau Meinert. Haben Sie denn schon Erfahrung als Reiseführerin?','Das freut mich. Und jetzt möchten Sie wieder in England arbeiten?','Auf Wiederhören, Frau Meinert.'], a:'Ja, das stimmt, Frau Meinert. Haben Sie denn schon Erfahrung als Reiseführerin?', e:'„Ja, das stimmt“ = po, ashtu është.'},
-    {type:'gap', psq:'34 Rendit bisedën', pde:'34 Ordnen Sie das Gespräch', s:'🏢 … Haben Sie denn schon Erfahrung als Reiseführerin? → 👩 ___', o:['Ja, ich studiere Tourismus an der Universität Frankfurt und habe schon sechs Monate ein Praktikum als Reiseführerin in London gemacht. Das hat viel Spaß gemacht!','Ja, genau. Ist die Stelle noch frei?','Das mache ich. Herzlichen Dank und auf Wiederhören.'], a:'Ja, ich studiere Tourismus an der Universität Frankfurt und habe schon sechs Monate ein Praktikum als Reiseführerin in London gemacht. Das hat viel Spaß gemacht!', e:'Përvoja: praktika në Londër.'},
-    {type:'gap', psq:'34 Rendit bisedën', pde:'34 Ordnen Sie das Gespräch', s:'👩 … Das hat viel Spaß gemacht! → 🏢 ___', o:['Das freut mich. Und jetzt möchten Sie wieder in England arbeiten?','Ja. Schicken Sie mir doch bitte bald Ihre schriftliche Bewerbung per E-Mail.','Auf Wiederhören, Frau Meinert.'], a:'Das freut mich. Und jetzt möchten Sie wieder in England arbeiten?', e:'Das freut mich = më vjen mirë.'},
+    {type:'gap', psq:'34 Rendit bisedën', pde:'34 Ordnen Sie das Gespräch', s:'🏢 … Haben Sie denn schon Erfahrung als Reiseführerin? → 👩 ___', o:['Ja, ich studiere Tourismus an der Universität Frankfurt und habe schon sechs Monate ein Praktikum als Reiseführerin in London gemacht. Das hat viel Spass gemacht!','Ja, genau. Ist die Stelle noch frei?','Das mache ich. Herzlichen Dank und auf Wiederhören.'], a:'Ja, ich studiere Tourismus an der Universität Frankfurt und habe schon sechs Monate ein Praktikum als Reiseführerin in London gemacht. Das hat viel Spass gemacht!', e:'Përvoja: praktika në Londër.'},
+    {type:'gap', psq:'34 Rendit bisedën', pde:'34 Ordnen Sie das Gespräch', s:'👩 … Das hat viel Spass gemacht! → 🏢 ___', o:['Das freut mich. Und jetzt möchten Sie wieder in England arbeiten?','Ja. Schicken Sie mir doch bitte bald Ihre schriftliche Bewerbung per E-Mail.','Auf Wiederhören, Frau Meinert.'], a:'Das freut mich. Und jetzt möchten Sie wieder in England arbeiten?', e:'Das freut mich = më vjen mirë.'},
     {type:'gap', psq:'34 Rendit bisedën', pde:'34 Ordnen Sie das Gespräch', s:'🏢 … Und jetzt möchten Sie wieder in England arbeiten? → 👩 ___', o:['Ja, genau. Ist die Stelle noch frei?','Das mache ich. Herzlichen Dank und auf Wiederhören.','Guten Tag, mein Name ist Christine Meinert.'], a:'Ja, genau. Ist die Stelle noch frei?', e:'Ja, genau = po, pikërisht.'},
     {type:'gap', psq:'34 Rendit bisedën', pde:'34 Ordnen Sie das Gespräch', s:'👩 Ja, genau. Ist die Stelle noch frei? → 🏢 ___', o:['Ja. Schicken Sie mir doch bitte bald Ihre schriftliche Bewerbung per E-Mail.','Auf Wiederhören, Frau Meinert.','Ja, das stimmt, Frau Meinert. Haben Sie denn schon Erfahrung als Reiseführerin?'], a:'Ja. Schicken Sie mir doch bitte bald Ihre schriftliche Bewerbung per E-Mail.', e:'Vendi është i lirë → dërgoni aplikimin.'},
     {type:'gap', psq:'34 Rendit bisedën', pde:'34 Ordnen Sie das Gespräch', s:'🏢 … Schicken Sie mir doch bitte bald Ihre schriftliche Bewerbung per E-Mail. → 👩 ___', o:['Das mache ich. Herzlichen Dank und auf Wiederhören.','Ja, genau. Ist die Stelle noch frei?','Auf Wiederhören, Frau Meinert.'], a:'Das mache ich. Herzlichen Dank und auf Wiederhören.', e:'Das mache ich = do ta bëj.'},
@@ -1680,7 +1680,7 @@ const HOMEWORK = [
   nouns:[], words:[],
   items:[
     {type:'cloze', topic:'modal', psq:'19 Plotëso', pde:'19 Ergänzen Sie in der richtigen Form', h:'müssen – dürfen – wollen – können',
-     text:'Hallo, Eva. Hier ist Miriam. Hör mal, Hanna und ich [[wollen]] am Wochenende ein Auto mieten und nach Heidelberg fahren. [[Kannst;Willst]] du mitkommen?\n– Gern. Aber am Freitag [[muss]] ich bis 20 Uhr arbeiten.\n– Kein Problem. Wir fahren erst am Samstagvormittag. [[Kannst]] du bitte ein Picknick für die Fahrt mitbringen?\n– Ja, klar. Und darf mein Hund auch mitkommen?\n– Hm, ich weiß nicht … Ich glaube, wir [[müssen;können]] die Autovermietung fragen. Ich [[kann]] dort ja mal anrufen.\n– Okay. Du rufst die Autovermietung an: Sind Hunde erlaubt? Dann kommen wir mit. [[Dürfen]] Hunde nicht mitkommen? Dann bleibe ich auch zu Hause.\n– Gut, Eva. Dann bis später! Tschüs.',
+     text:'Hallo, Eva. Hier ist Miriam. Hör mal, Hanna und ich [[wollen]] am Wochenende ein Auto mieten und nach Heidelberg fahren. [[Kannst;Willst]] du mitkommen?\n– Gern. Aber am Freitag [[muss]] ich bis 20 Uhr arbeiten.\n– Kein Problem. Wir fahren erst am Samstagvormittag. [[Kannst]] du bitte ein Picknick für die Fahrt mitbringen?\n– Ja, klar. Und darf mein Hund auch mitkommen?\n– Hm, ich weiss nicht … Ich glaube, wir [[müssen;können]] die Autovermietung fragen. Ich [[kann]] dort ja mal anrufen.\n– Okay. Du rufst die Autovermietung an: Sind Hunde erlaubt? Dann kommen wir mit. [[Dürfen]] Hunde nicht mitkommen? Dann bleibe ich auch zu Hause.\n– Gut, Eva. Dann bis später! Tschüs.',
      e:'wollen, Kannst, muss, Kannst, müssen, kann, Dürfen.'}
   ]
 },
@@ -1702,7 +1702,7 @@ const HOMEWORK = [
     {type:'letters', psq:'1 Fjalëkryqi', pde:'1 Lösen Sie das Rätsel', s:'F 🦵 das ___', a:'Bein', mix:'inBe', h:'inBe', e:'das Bein = këmba.'},
     {type:'letters', psq:'1 Fjalëkryqi', pde:'1 Lösen Sie das Rätsel', s:'G 👄 der ___', a:'Mund', mix:'ndMu', h:'ndMu', e:'der Mund = goja.'},
     {type:'letters', psq:'1 Fjalëkryqi', pde:'1 Lösen Sie das Rätsel', s:'H 👂 das ___', a:'Ohr', mix:'rhO', h:'rhO', e:'das Ohr = veshi.'},
-    {type:'letters', psq:'1 Fjalëkryqi', pde:'1 Lösen Sie das Rätsel', s:'J 🦶 der ___', a:'Fuß', mix:'ßuF', h:'ßuF', e:'der Fuß = shputa e këmbës.'},
+    {type:'letters', psq:'1 Fjalëkryqi', pde:'1 Lösen Sie das Rätsel', s:'J 🦶 der ___', a:'Fuss', mix:'ssuF', h:'ssuF', e:'der Fuss = shputa e këmbës.'},
     {type:'letters', psq:'1 Fjalëkryqi', pde:'1 Lösen Sie das Rätsel', s:'K 👃 die ___', a:'Nase', mix:'seNa', h:'seNa', e:'die Nase = hunda.'},
     {type:'gap', row:true, topic:'artikel', psq:'2 der, das apo die?', pde:'2 Ergänzen Sie der, das, die', s:'___ Finger', o:['der','das','die'], a:'der', e:'der Finger.'},
     {type:'gap', row:true, topic:'artikel', psq:'2 der, das apo die?', pde:'2 Ergänzen Sie der, das, die', s:'___ Ohr', o:['der','das','die'], a:'das', e:'das Ohr.'},
@@ -1712,7 +1712,7 @@ const HOMEWORK = [
      e:'meine Schwester, dein Freund, mein Freund, Ihr Mann, Mein Mann, Deine Augen, Ihre Kinder.'},
     {type:'gap', row:true, topic:'possessiv', psq:'4 sein apo ihr?', pde:'4 Was ist richtig?', s:'Alba hatte einen Unfall. ___ Bein tut weh.', h:'Alba 👩', o:['Ihr','Sein'], a:'Ihr', e:'Alba = sie → ihr Bein.'},
     {type:'gap', row:true, topic:'possessiv', psq:'4 sein apo ihr?', pde:'4 Was ist richtig?', s:'Tomoko hat Schmerzen. ___ Hals tut weh.', h:'Tomoko 👩', o:['Ihr','Sein'], a:'Ihr', e:'Tomoko = sie → ihr Hals.'},
-    {type:'gap', row:true, topic:'possessiv', psq:'4 sein apo ihr?', pde:'4 Was ist richtig?', s:'Kweku kann nicht Fußball spielen. ___ Arm tut weh.', h:'Kweku 👨', o:['Ihr','Sein'], a:'Sein', e:'Kweku = er → sein Arm.'},
+    {type:'gap', row:true, topic:'possessiv', psq:'4 sein apo ihr?', pde:'4 Was ist richtig?', s:'Kweku kann nicht Fussball spielen. ___ Arm tut weh.', h:'Kweku 👨', o:['Ihr','Sein'], a:'Sein', e:'Kweku = er → sein Arm.'},
     {type:'gap', row:true, topic:'possessiv', psq:'4 sein apo ihr?', pde:'4 Was ist richtig?', s:'Ben kann heute nicht Tennis spielen. ___ Hand tut weh.', h:'Ben 👨', o:['Ihre','Seine'], a:'Seine', e:'Ben = er, die Hand → seine.'}
   ]
 },
@@ -1740,8 +1740,8 @@ const HOMEWORK = [
     {type:'gap', row:true, topic:'possessiv', psq:'7 -e apo asgjë?', pde:'7 Ergänzen Sie: -e oder /', s:'Hakan: ___ Kollegen sind auch sehr nett.', o:['Seine','Sein'], a:'Seine', e:'die Kollegen (shumës) → seine.'},
     {type:'gap', row:true, topic:'possessiv', psq:'7 -e apo asgjë?', pde:'7 Ergänzen Sie: -e oder /', s:'Vor zwei Tagen haben wir Sam besucht. ___ Wohnung ist sehr schön.', o:['Seine','Sein'], a:'Seine', e:'die Wohnung → seine.'},
     {type:'gap', row:true, topic:'possessiv', psq:'7 -e apo asgjë?', pde:'7 Ergänzen Sie: -e oder /', s:'Ilena kann nicht zum Deutschkurs kommen. ___ Eltern besuchen sie.', o:['Ihre','Ihr'], a:'Ihre', e:'die Eltern (shumës) → ihre.'},
-    {type:'gap', row:true, topic:'possessiv', psq:'7 -e apo asgjë?', pde:'7 Ergänzen Sie: -e oder /', s:'Meine Freundin hat zwei Kinder: ___ Sohn heißt Leo.', o:['ihr','ihre'], a:'ihr', e:'der Sohn → ihr.'},
-    {type:'gap', row:true, topic:'possessiv', psq:'7 -e apo asgjë?', pde:'7 Ergänzen Sie: -e oder /', s:'Meine Freundin hat zwei Kinder: ___ Tochter heißt Lena.', o:['ihre','ihr'], a:'ihre', e:'die Tochter → ihre.'}
+    {type:'gap', row:true, topic:'possessiv', psq:'7 -e apo asgjë?', pde:'7 Ergänzen Sie: -e oder /', s:'Meine Freundin hat zwei Kinder: ___ Sohn heisst Leo.', o:['ihr','ihre'], a:'ihr', e:'der Sohn → ihr.'},
+    {type:'gap', row:true, topic:'possessiv', psq:'7 -e apo asgjë?', pde:'7 Ergänzen Sie: -e oder /', s:'Meine Freundin hat zwei Kinder: ___ Tochter heisst Lena.', o:['ihre','ihr'], a:'ihre', e:'die Tochter → ihre.'}
   ]
 },
 
@@ -1758,7 +1758,7 @@ const HOMEWORK = [
   nouns:[], words:[],
   items:[
     {type:'cloze', topic:'possessiv', psq:'9 Rendit', pde:'9 Ordnen Sie zu', bank:['Ihr','Unser','eure','euer','ihre','unsere'],
-     text:'A  Frau Schulte ist krank. Unser Deutschkurs fällt aus. Informierst du bitte Kiril? Danke! Asma\nB  Liebe Maria, ich bin wieder gesund, aber nun sind [[unsere]] Kinder krank. Ich kann also nicht kommen. [[Unser]] Treffen muss leider ausfallen. Nächste Woche bin ich hoffentlich wieder da. Grüße Rosina\nC  Hallo ihr zwei, was machen [[eure]] Töchter? Sind [[ihre;eure]] Freundinnen aus Spanien schon da? Gruß Ina\nD  Hallo Leo und Mona, wie war [[euer]] Ausflug? Seid ihr schon zu Hause? LG Mama\nE  Elke und Rainer können am Wochenende doch nicht kommen. [[Ihr]] Sohn ist seit zwei Tagen krank. Küsse von Peter',
+     text:'A  Frau Schulte ist krank. Unser Deutschkurs fällt aus. Informierst du bitte Kiril? Danke! Asma\nB  Liebe Maria, ich bin wieder gesund, aber nun sind [[unsere]] Kinder krank. Ich kann also nicht kommen. [[Unser]] Treffen muss leider ausfallen. Nächste Woche bin ich hoffentlich wieder da. Grüsse Rosina\nC  Hallo ihr zwei, was machen [[eure]] Töchter? Sind [[ihre;eure]] Freundinnen aus Spanien schon da? Gruss Ina\nD  Hallo Leo und Mona, wie war [[euer]] Ausflug? Seid ihr schon zu Hause? LG Mama\nE  Elke und Rainer können am Wochenende doch nicht kommen. [[Ihr]] Sohn ist seit zwei Tagen krank. Küsse von Peter',
      e:'unsere Kinder, Unser Treffen, eure Töchter, ihre Freundinnen, euer Ausflug, Ihr Sohn.'},
     {type:'gap', row:true, topic:'possessiv', psq:'10 Çfarë është e saktë?', pde:'10 Was ist richtig?', s:'A  ___ Lehrerin ist super, oder?', h:'Dy studentë flasin për mësuesen e tyre.', o:['Unsere','Eure'], a:'Unsere', e:'Mësuesja jonë → unsere.'},
     {type:'gap', row:true, topic:'possessiv', psq:'10 Çfarë është e saktë?', pde:'10 Was ist richtig?', s:'B  Seht mal, da kommt ___ Bus.', h:'Fëmijët presin autobusin e tyre.', o:['unser','euer'], a:'unser', e:'Autobusi ynë → unser.'},
@@ -1766,8 +1766,8 @@ const HOMEWORK = [
     {type:'gap', row:true, topic:'possessiv', psq:'10 Çfarë është e saktë?', pde:'10 Was ist richtig?', s:'C  … aber ___ Ohren hören alles, oder Theodor?', h:'Një grua e moshuar flet me burrin e saj Theodor për ata të dy.', o:['unsere','eure'], a:'unsere', e:'Veshët tanë → unsere.'},
     {type:'gap', row:true, topic:'possessiv', psq:'10 Çfarë është e saktë?', pde:'10 Was ist richtig?', s:'D  Sind das ___ Fahrräder?', h:'Një grua flet me dy fëmijë.', o:['eure','ihre'], a:'eure', e:'Ajo u flet fëmijëve (ihr) → eure.'},
     {type:'cloze', topic:'possessiv', psq:'11 unser, euer apo ihr?', pde:'11 Ergänzen Sie in der richtigen Form', h:'unser – euer – ihr në formën e duhur',
-     text:'– Sieh mal. Das sind meine beiden Brüder Anton und Max. Und das sind unsere Eltern.\n– Ist das [[eure;deine]] Oma?\n– Ja, und das ist [[unser]] Opa.\n– Was war [[euer;dein]] Opa denn von Beruf?\n– Er war Verkäufer. [[Unsere]] Großeltern hatten einen Gemüseladen. Hier, das ist [[ihr]] Gemüseladen.\n– Und gibt es den Laden heute noch?\n– Nein, [[unser]] Vater hat den Laden verkauft. Heute ist dort ein Reisebüro.',
-     e:'eure Oma, unser Opa, euer Opa, Unsere Großeltern, ihr Gemüseladen, unser Vater.'}
+     text:'– Sieh mal. Das sind meine beiden Brüder Anton und Max. Und das sind unsere Eltern.\n– Ist das [[eure;deine]] Oma?\n– Ja, und das ist [[unser]] Opa.\n– Was war [[euer;dein]] Opa denn von Beruf?\n– Er war Verkäufer. [[Unsere]] Grosseltern hatten einen Gemüseladen. Hier, das ist [[ihr]] Gemüseladen.\n– Und gibt es den Laden heute noch?\n– Nein, [[unser]] Vater hat den Laden verkauft. Heute ist dort ein Reisebüro.',
+     e:'eure Oma, unser Opa, euer Opa, Unsere Grosseltern, ihr Gemüseladen, unser Vater.'}
   ]
 }
   ]
@@ -1833,14 +1833,14 @@ const HOMEWORK = [
   sq:'E-maili i Arminit', de:'S. 124: Eine Anfrage schreiben',
   desc:'Pjesët e e-mailit dhe pyetje për një kërkesë.',
   tip:'Absender = kush shkruan · Empfänger = kush e merr · Betreff = tema.',
-  read:'Von: Armin Schremser [mailto:schremser@kabelmail.de] <b>(1)</b><br>Gesendet: Dienstag, 23. Juni 21:49 <b>(2)</b><br>An: Ferienpension_Doerrer@gmx.de <b>(3)</b><br>Betreff: Anfrage Zimmer 2.–5. Juli <b>(4)</b><br><br>Sehr geehrte Damen und Herren, <b>(5)</b><br>ich habe Ihre Anzeige gelesen und finde Ihr Angebot interessant. Ich möchte gern vom 2. bis 5. Juli mit vier Kollegen zu Ihnen kommen und habe folgende Fragen: Kann man mit dem Zug zu Ihnen kommen? Haben Sie fünf Einzelzimmer frei? Kann man bei Ihnen auch Halbpension oder Vollpension buchen?<br>Vielen Dank für Ihre Auskunft.<br>Mit freundlichen Grüßen <b>(6)</b><br>Armin Schremser<br><br>Armin Schremser, Firma Berger GmbH<br><b>(7)</b> Barbarossaplatz <b>(8)</b> 4<br><b>(9)</b> 50859 <b>(10)</b> Köln',
+  read:'Von: Armin Schremser [mailto:schremser@kabelmail.de] <b>(1)</b><br>Gesendet: Dienstag, 23. Juni 21:49 <b>(2)</b><br>An: Ferienpension_Doerrer@gmx.de <b>(3)</b><br>Betreff: Anfrage Zimmer 2.–5. Juli <b>(4)</b><br><br>Sehr geehrte Damen und Herren, <b>(5)</b><br>ich habe Ihre Anzeige gelesen und finde Ihr Angebot interessant. Ich möchte gern vom 2. bis 5. Juli mit vier Kollegen zu Ihnen kommen und habe folgende Fragen: Kann man mit dem Zug zu Ihnen kommen? Haben Sie fünf Einzelzimmer frei? Kann man bei Ihnen auch Halbpension oder Vollpension buchen?<br>Vielen Dank für Ihre Auskunft.<br>Mit freundlichen Grüssen <b>(6)</b><br>Armin Schremser<br><br>Armin Schremser, Firma Berger GmbH<br><b>(7)</b> Barbarossaplatz <b>(8)</b> 4<br><b>(9)</b> 50859 <b>(10)</b> Köln',
   lesson:[
-    {t:'Bravo, Mimoza! 🌟', d:'Alles richtig!', p:'Te D4 i ke gjetur <b>të 10 pjesët saktë</b>: Absender 1, Datum 2, Empfänger 3, Betreff 4, Anrede 5, Gruß 6, Straße 7, Hausnummer 8, Postleitzahl 9, Ort 10. 👏'}
+    {t:'Bravo, Mimoza! 🌟', d:'Alles richtig!', p:'Te D4 i ke gjetur <b>të 10 pjesët saktë</b>: Absender 1, Datum 2, Empfänger 3, Betreff 4, Anrede 5, Gruss 6, Strasse 7, Hausnummer 8, Postleitzahl 9, Ort 10. 👏'}
   ],
   nouns:[], words:[],
   items:[
     {type:'match', read:true, pairs:[['(1)','der Absender'],['(2)','das Datum'],['(3)','der Empfänger'],['(4)','der Betreff'],['(5)','die Anrede']]},
-    {type:'match', read:true, pairs:[['(6)','der Gruß'],['(7)','die Straße'],['(8)','die Hausnummer'],['(9)','die Postleitzahl'],['(10)','der Ort']]},
+    {type:'match', read:true, pairs:[['(6)','der Gruss'],['(7)','die Strasse'],['(8)','die Hausnummer'],['(9)','die Postleitzahl'],['(10)','der Ort']]},
     {type:'order', psq:'D5 Kërkesë për njoftimin 3', pde:'D5 Schreiben Sie eine Anfrage', cue:'Wie viele Kilometer?', de:'Wie viele Kilometer laufen Sie?', sq:'Sa kilometra vraponi?'},
     {type:'order', psq:'D5 Kërkesë për njoftimin 3', pde:'D5 Schreiben Sie eine Anfrage', cue:'Nur einmal pro Woche möglich?', de:'Kann ich auch nur einmal pro Woche kommen?', sq:'A mund të vij vetëm një herë në javë?'},
     {type:'order', psq:'D5 Kërkesë për njoftimin 1', pde:'D5 Schreiben Sie eine Anfrage', cue:'Kosten?', de:'Wie viel kostet der Kurs?', sq:'Sa kushton kursi?'},
@@ -1891,7 +1891,7 @@ const HOMEWORK = [
     {type:'gap', row:true, topic:'modal', psq:'Çfarë duhet të bëjnë?', pde:'Was sollen Peter und Jana tun?', s:'Jana ist auch müde. Sie ___ das Fenster öffnen.', o:['soll','sollen','sollt'], a:'soll', e:'Jana = sie (ajo) → soll.'},
     {type:'gap', row:true, topic:'modal', psq:'Çfarë duhet të bëjnë?', pde:'Was sollen Peter und Jana tun?', s:'Peter und Jana haben Hunger. Sie ___ etwas essen.', o:['sollen','soll','sollt'], a:'sollen', e:'Peter und Jana = sie (ata) → sollen.'},
     {type:'cloze', psq:'Çfarë thotë burri?', pde:'Was sagt der Mann?', h:'🦵 Burri mban këmbën dhe kërcen në një këmbë.',
-     text:'Mein [[Bein;Fuß;Knie]] tut weh. Ich habe [[Schmerzen]].', e:'Mein Bein tut weh. Ich habe Schmerzen.'}
+     text:'Mein [[Bein;Fuss;Knie]] tut weh. Ich habe [[Schmerzen]].', e:'Mein Bein tut weh. Ich habe Schmerzen.'}
   ]
 }
   ]
@@ -1928,7 +1928,7 @@ const HOMEWORK = [
     {type:'order', topic:'modal', psq:'16 Shkruaj përsëri', pde:'16 Schreiben Sie die Sätze neu', cue:'g  Wartet bitte hier! → sollen', parts:['Ihr','sollt','hier','warten.'], de:'Ihr sollt hier warten.', sq:'Duhet të prisni këtu.'},
     {type:'gap', row:true, topic:'imperativ', psq:'16 Shkruaj përsëri', pde:'16 Schreiben Sie die Sätze neu', s:'h  Du sollst nicht so viel Schokolade essen. → ___ nicht so viel Schokolade!', o:['Iss','Isst','Esst'], a:'Iss', e:'du isst → Iss!'},
     {type:'cloze', topic:'modal', psq:'17 Rendit', pde:'17 Ordnen Sie zu', bank:['darf','soll','soll','Willst','soll','Willst'],
-     text:'a  – Na, was hat die Ärztin gesagt? Sollst du im Bett bleiben?\n– Nein, aber ich [[soll]] meinen Hals warm halten.\nb  – Wie geht es Lukas?\n– Nicht so gut. Er [[soll]] Schmerztabletten nehmen und er [[darf]] leider nicht Fußball spielen.\nc  – Anja und ich gehen morgen in die Berge. [[Willst]] du auch mitkommen?\n– Nein, mein Fuß tut weh. Der Arzt sagt, ich [[soll]] zu Hause bleiben.\nd  Du siehst krank aus. Du hast bestimmt Fieber. [[Willst]] du nicht lieber zum Arzt gehen?',
+     text:'a  – Na, was hat die Ärztin gesagt? Sollst du im Bett bleiben?\n– Nein, aber ich [[soll]] meinen Hals warm halten.\nb  – Wie geht es Lukas?\n– Nicht so gut. Er [[soll]] Schmerztabletten nehmen und er [[darf]] leider nicht Fussball spielen.\nc  – Anja und ich gehen morgen in die Berge. [[Willst]] du auch mitkommen?\n– Nein, mein Fuss tut weh. Der Arzt sagt, ich [[soll]] zu Hause bleiben.\nd  Du siehst krank aus. Du hast bestimmt Fieber. [[Willst]] du nicht lieber zum Arzt gehen?',
      e:'soll, soll, darf, Willst, soll, Willst.'}
   ]
 },
@@ -1958,7 +1958,7 @@ const HOMEWORK = [
   id:'hw15-s114', lek:10, pg:114, emoji:'✉️', color:'#E3A008', seq:true, book:['faqe 114 · ushtrimi 21–23','S. 114 · Üb. 21–23'],
   sq:'Kurse dhe letra', de:'S. 114: Eine Anfrage schreiben',
   desc:'Dy njoftime kursesh, pjesët e letrës dhe du apo Sie?',
-  tip:'Absender = kush shkruan · Empfänger = kush e merr · Anrede në fillim · Gruß në fund.',
+  tip:'Absender = kush shkruan · Empfänger = kush e merr · Anrede në fillim · Gruss në fund.',
   lesson:[
     {t:'Faqe 114 📖', d:'D · Eine Anfrage schreiben', p:'Te <b>21</b> e ke shkruar <b>wenig</b> saktë ✓, pjesa tjetër është ende bosh. <b>22</b> Pjesët e letrës. <b>23</b> du apo Sie?',
      tip:'Lieb<b>e</b> Klara · Lieb<b>er</b> Jakob · Sehr geehrt<b>e</b> Damen und Herren'}
@@ -1966,18 +1966,18 @@ const HOMEWORK = [
   nouns:[], words:[],
   items:[
     {type:'cloze', psq:'21 Rendit', pde:'21 Ordnen Sie zu', bank:['Menschen','beobachten','Lebensmittel','Wald','Kursleiterin','dick','Müsli','Ruhige'],
-     text:'[[Ruhige]] Stunden im [[Wald]]: Tiere [[beobachten]], interessante [[Menschen]] kennenlernen, den Stress vergessen, … Kommen Sie mit! Immer freitags um 16 Uhr im Stadtwald. Am 16. 4. Extra-Angebot: Ausflug zum Demetra-Bauernhof in Brix! Kurs-Nr. 7765\n\nWelche [[Lebensmittel]] sind gesund, welche machen [[dick]]? Ist wenig Fleisch essen gesund oder nur Mode? Und wie kann ich auch jeden Tag im Büro gesund essen? Antworten auf diese Fragen gibt Ihnen [[Kursleiterin]] Eva Martens im Kurs-Nr. 4532 „Nur [[Müsli]] und Gemüse? Gesund essen – was heißt das?“',
+     text:'[[Ruhige]] Stunden im [[Wald]]: Tiere [[beobachten]], interessante [[Menschen]] kennenlernen, den Stress vergessen, … Kommen Sie mit! Immer freitags um 16 Uhr im Stadtwald. Am 16. 4. Extra-Angebot: Ausflug zum Demetra-Bauernhof in Brix! Kurs-Nr. 7765\n\nWelche [[Lebensmittel]] sind gesund, welche machen [[dick]]? Ist wenig Fleisch essen gesund oder nur Mode? Und wie kann ich auch jeden Tag im Büro gesund essen? Antworten auf diese Fragen gibt Ihnen [[Kursleiterin]] Eva Martens im Kurs-Nr. 4532 „Nur [[Müsli]] und Gemüse? Gesund essen – was heisst das?“',
      e:'Ruhige, Wald, beobachten, Menschen · Lebensmittel, dick, Kursleiterin, Müsli.'},
     {type:'mc', psq:'22b Pjesët e letrës', pde:'22b Ordnen Sie die Wörter zu', q:'1  Diese Person schreibt den Brief:', o:['der Absender','der Empfänger','der Betreff','die Anrede'], a:'der Absender', e:'Absender = dërguesi.'},
     {type:'mc', psq:'22b Pjesët e letrës', pde:'22b Ordnen Sie die Wörter zu', q:'2  Diese Person bekommt den Brief:', o:['der Empfänger','der Absender','das Datum','der Ort'], a:'der Empfänger', e:'Empfänger = marrësi.'},
     {type:'mc', psq:'22b Pjesët e letrës', pde:'22b Ordnen Sie die Wörter zu', q:'3  Ein anderes Wort für „die Stadt“:', o:['der Ort','das Datum','der Betreff','die Anrede'], a:'der Ort', e:'der Ort = vendi, qyteti.'},
-    {type:'mc', psq:'22b Pjesët e letrës', pde:'22b Ordnen Sie die Wörter zu', q:'4  Wann schreiben Sie den Brief?', o:['das Datum','der Ort','der Betreff','der Gruß'], a:'das Datum', e:'das Datum = data.'},
-    {type:'mc', psq:'22b Pjesët e letrës', pde:'22b Ordnen Sie die Wörter zu', q:'5  Warum schreiben Sie den Brief?', o:['der Betreff','das Datum','der Absender','der Gruß'], a:'der Betreff', e:'der Betreff = tema, pse shkruan.'},
-    {type:'mc', psq:'22b Pjesët e letrës', pde:'22b Ordnen Sie die Wörter zu', q:'6  Das schreiben Sie vor dem Brieftext:', o:['die Anrede','der Gruß','der Ort','der Empfänger'], a:'die Anrede', e:'die Anrede: Sehr geehrte …, Liebe …'},
+    {type:'mc', psq:'22b Pjesët e letrës', pde:'22b Ordnen Sie die Wörter zu', q:'4  Wann schreiben Sie den Brief?', o:['das Datum','der Ort','der Betreff','der Gruss'], a:'das Datum', e:'das Datum = data.'},
+    {type:'mc', psq:'22b Pjesët e letrës', pde:'22b Ordnen Sie die Wörter zu', q:'5  Warum schreiben Sie den Brief?', o:['der Betreff','das Datum','der Absender','der Gruss'], a:'der Betreff', e:'der Betreff = tema, pse shkruan.'},
+    {type:'mc', psq:'22b Pjesët e letrës', pde:'22b Ordnen Sie die Wörter zu', q:'6  Das schreiben Sie vor dem Brieftext:', o:['die Anrede','der Gruss','der Ort','der Empfänger'], a:'die Anrede', e:'die Anrede: Sehr geehrte …, Liebe …'},
     {type:'sort', psq:'23 du apo Sie?', pde:'23 Ordnen Sie zu', cats:['Sie sagen „du“','Sie sagen „Sie“'],
-     items:[['Sehr geehrte Frau Winter','Sie sagen „Sie“'],['Sehr geehrte Damen und Herren','Sie sagen „Sie“'],['Mit freundlichen Grüßen','Sie sagen „Sie“'],
-       ['Hallo Susan','Sie sagen „du“'],['Lieber Jakob','Sie sagen „du“'],['Liebe Klara','Sie sagen „du“'],['Viele Grüße','Sie sagen „du“']],
-     e:'du: Hallo, Liebe/Lieber, Viele Grüße · Sie: Sehr geehrte, Mit freundlichen Grüßen.'}
+     items:[['Sehr geehrte Frau Winter','Sie sagen „Sie“'],['Sehr geehrte Damen und Herren','Sie sagen „Sie“'],['Mit freundlichen Grüssen','Sie sagen „Sie“'],
+       ['Hallo Susan','Sie sagen „du“'],['Lieber Jakob','Sie sagen „du“'],['Liebe Klara','Sie sagen „du“'],['Viele Grüsse','Sie sagen „du“']],
+     e:'du: Hallo, Liebe/Lieber, Viele Grüsse · Sie: Sehr geehrte, Mit freundlichen Grüssen.'}
   ]
 },
 
@@ -2035,12 +2035,12 @@ const HOMEWORK = [
   nouns:[], words:[],
   items:[
     {type:'cloze', read:true, psq:'1 Pjesët e trupit', pde:'1 Ergänzen Sie die Körperteile', h:'B 👂 · C 👀 · D ✋ · E 👃 · F 🦵🦵',
-     text:'B  Am Montag sagt er: Mein rechtes [[Ohr]] ist so groß.\nC  Am Dienstag sagt er: Meine [[Augen;Zähne]] sind heute so gelb.\nD  Am Mittwoch sagt er: Meine linke [[Hand]] ist dick.\nE  Am Donnerstag sagt er: Meine [[Nase]] ist eiskalt.\nF  Am Freitag sagt er: Meine [[Beine;Füße]] sind kurz.',
+     text:'B  Am Montag sagt er: Mein rechtes [[Ohr]] ist so gross.\nC  Am Dienstag sagt er: Meine [[Augen;Zähne]] sind heute so gelb.\nD  Am Mittwoch sagt er: Meine linke [[Hand]] ist dick.\nE  Am Donnerstag sagt er: Meine [[Nase]] ist eiskalt.\nF  Am Freitag sagt er: Meine [[Beine;Füsse]] sind kurz.',
      e:'Ohr · Augen (shumës) · Hand (die) · Nase · Beine (shumës).'},
     {type:'gap', row:true, topic:'subjekt', psq:'ist apo sind?', pde:'ist oder sind?', s:'Meine Augen ___ heute so gelb.', o:['ist','sind'], a:'sind', e:'Augen = shumës → sind.'},
     {type:'gap', row:true, topic:'subjekt', psq:'ist apo sind?', pde:'ist oder sind?', s:'Meine linke Hand ___ dick.', o:['ist','sind'], a:'ist', e:'die Hand = një → ist.'},
     {type:'gap', row:true, topic:'subjekt', psq:'ist apo sind?', pde:'ist oder sind?', s:'Meine Beine ___ kurz.', o:['ist','sind'], a:'sind', e:'Beine = shumës → sind.'},
-    {type:'gap', row:true, topic:'possessiv', psq:'Mein apo Meine?', pde:'Mein oder Meine?', s:'___ rechtes Ohr ist so groß.', h:'das Ohr', o:['Mein','Meine'], a:'Mein', e:'das Ohr → mein.'},
+    {type:'gap', row:true, topic:'possessiv', psq:'Mein apo Meine?', pde:'Mein oder Meine?', s:'___ rechtes Ohr ist so gross.', h:'das Ohr', o:['Mein','Meine'], a:'Mein', e:'das Ohr → mein.'},
     {type:'gap', row:true, topic:'possessiv', psq:'Mein apo Meine?', pde:'Mein oder Meine?', s:'___ Nase ist eiskalt.', h:'die Nase', o:['Mein','Meine'], a:'Meine', e:'die Nase → meine.'},
     {type:'gap', row:true, topic:'possessiv', psq:'Mein apo Meine?', pde:'Mein oder Meine?', s:'___ Beine sind kurz.', h:'shumës', o:['Mein','Meine'], a:'Meine', e:'Shumës → meine.'},
     {type:'mc', read:true, topic:'lesen', psq:'Lexo dhe përgjigju', pde:'Lies und antworte', q:'Was ist das Problem von Alfons?', o:['Er ist Hypochonder.','Er hat keine Arbeit.','Er ist Arzt.','Er hat kein Geld.'], a:'Er ist Hypochonder.', e:'„Er hat ein Problem. Er ist Hypochonder.“'},
@@ -2082,11 +2082,11 @@ const HOMEWORK = [
 {
   id:'hw16-s132', emoji:'🧭', color:'#2E86DE', seq:true, book:['faqe 132 · A3–A4','S. 132 · A3–A4'],
   sq:'Rruga: Fahren Sie dann nach links', de:'S. 132: Wegbeschreibung',
-  desc:'Pyet për rrugën dhe tregoje: geradeaus, die zweite Straße rechts, an der Ampel links.',
-  tip:'⬆️ geradeaus · ⬅️ links · ➡️ rechts · 1. erste · 2. zweite · 3. dritte Straße · 🚦 an der Ampel.',
+  desc:'Pyet për rrugën dhe tregoje: geradeaus, die zweite Strasse rechts, an der Ampel links.',
+  tip:'⬆️ geradeaus · ⬅️ links · ➡️ rechts · 1. erste · 2. zweite · 3. dritte Strasse · 🚦 an der Ampel.',
   lesson:[
     {t:'Faqe 132 📖', d:'A · Fahren Sie dann nach links', p:'<b>A3</b> Pyet dhe përgjigju: ku është …? <b>A4</b> Shpjego një rrugë.', say:1, th:['','Deutsch','Shqip'],
-     table:[['⬆️','geradeaus','drejt'],['⬅️','links','majtas'],['➡️','rechts','djathtas'],['2.','die zweite Straße','rruga e dytë'],['🚦','an der Ampel','te semafori']],
+     table:[['⬆️','geradeaus','drejt'],['⬅️','links','majtas'],['➡️','rechts','djathtas'],['2.','die zweite Strasse','rruga e dytë'],['🚦','an der Ampel','te semafori']],
      tip:'Shigjetat te ushtrimet tregojnë rrugën, si harta në libër.'},
     {t:'Bravo, Mimoza! 🌟', d:'Gut gemacht!', p:'Të gjitha fjalitë e <b>A3</b> i ke përkthyer vetë në libër: „po kërkoj“, „afër“, „drejt“, „djathtas“, „majtas“, „i huaj“. 👏'}
   ],
@@ -2095,17 +2095,17 @@ const HOMEWORK = [
     {type:'match', psq:'A3 Pyet dhe përgjigju', pde:'A3 Fragen Sie und antworten Sie', pairs:[['Entschuldigung, ich suche den Bahnhof.','Më falni, po kërkoj stacionin e trenit.'],['Ist hier ein Hotel in der Nähe?','A ka këtu afër një hotel?'],
       ['Gehen Sie immer geradeaus.','Ecni gjithmonë drejt.'],['Ich bin nicht von hier.','Nuk jam prej këtu.']]},
     {type:'cloze', psq:'A3 Trego rrugën', pde:'A3 Wo ist hier die Post?', bank:['geradeaus','zweite','rechts','Ampel','links','Metern'],
-     text:'Wo ist hier die Post?\n⬆️  Gehen Sie immer [[geradeaus]].\n⬆️ 2. ➡️  Sie gehen zuerst geradeaus und dann die [[zweite]] Straße [[rechts]].\n🚦 ⬅️  Gehen Sie an der [[Ampel]] [[links]].\n⬆️ 300 m ⬅️  Gehen Sie geradeaus und nach 300 [[Metern;Meter]] links.',
-     e:'geradeaus · die zweite Straße rechts · an der Ampel links · nach 300 Metern.'},
-    {type:'gap', row:true, psq:'A3 Cila rrugë?', pde:'A3 Welche Straße?', s:'Gehen Sie die ___ Straße links.', h:'1.', o:['erste','zweite','dritte'], a:'erste', e:'1. = die erste Straße.'},
-    {type:'gap', row:true, psq:'A3 Cila rrugë?', pde:'A3 Welche Straße?', s:'Gehen Sie die ___ Straße rechts.', h:'3.', o:['erste','zweite','dritte'], a:'dritte', e:'3. = die dritte Straße.'},
+     text:'Wo ist hier die Post?\n⬆️  Gehen Sie immer [[geradeaus]].\n⬆️ 2. ➡️  Sie gehen zuerst geradeaus und dann die [[zweite]] Strasse [[rechts]].\n🚦 ⬅️  Gehen Sie an der [[Ampel]] [[links]].\n⬆️ 300 m ⬅️  Gehen Sie geradeaus und nach 300 [[Metern;Meter]] links.',
+     e:'geradeaus · die zweite Strasse rechts · an der Ampel links · nach 300 Metern.'},
+    {type:'gap', row:true, psq:'A3 Cila rrugë?', pde:'A3 Welche Strasse?', s:'Gehen Sie die ___ Strasse links.', h:'1.', o:['erste','zweite','dritte'], a:'erste', e:'1. = die erste Strasse.'},
+    {type:'gap', row:true, psq:'A3 Cila rrugë?', pde:'A3 Welche Strasse?', s:'Gehen Sie die ___ Strasse rechts.', h:'3.', o:['erste','zweite','dritte'], a:'dritte', e:'3. = die dritte Strasse.'},
     {type:'mc', topic:'dialog', psq:'A3 Çfarë përgjigjesh?', pde:'A3 Was antworten Sie?', q:'Entschuldigung, wo ist hier ein Hotel?', speakQ:true, h:'Ti nuk je prej këtu. 🤷‍♀️',
-     o:['Tut mir leid, ich bin auch fremd hier.','Gehen Sie immer geradeaus.','Die zweite Straße rechts.','Ja, richtig.'], a:'Tut mir leid, ich bin auch fremd hier.', say:'Tut mir leid, ich bin auch fremd hier.', e:'fremd hier = e huaj këtu.'},
-    {type:'order', topic:'satz', psq:'A3 Trego rrugën', pde:'A3 Erklären Sie den Weg', cue:'zuerst ⬆️ – dann 2. ➡️', parts:['Sie gehen','zuerst','geradeaus','und dann','die zweite Straße','rechts.'], de:'Sie gehen zuerst geradeaus und dann die zweite Straße rechts.', sq:'Së pari ecni drejt dhe pastaj rruga e dytë djathtas.'},
+     o:['Tut mir leid, ich bin auch fremd hier.','Gehen Sie immer geradeaus.','Die zweite Strasse rechts.','Ja, richtig.'], a:'Tut mir leid, ich bin auch fremd hier.', say:'Tut mir leid, ich bin auch fremd hier.', e:'fremd hier = e huaj këtu.'},
+    {type:'order', topic:'satz', psq:'A3 Trego rrugën', pde:'A3 Erklären Sie den Weg', cue:'zuerst ⬆️ – dann 2. ➡️', parts:['Sie gehen','zuerst','geradeaus','und dann','die zweite Strasse','rechts.'], de:'Sie gehen zuerst geradeaus und dann die zweite Strasse rechts.', sq:'Së pari ecni drejt dhe pastaj rruga e dytë djathtas.'},
     {type:'order', topic:'satz', psq:'A3 Trego rrugën', pde:'A3 Erklären Sie den Weg', cue:'⬆️ – 300 m – ⬅️', parts:['Gehen Sie','geradeaus','und','nach 300 Metern','links.'], de:'Gehen Sie geradeaus und nach 300 Metern links.', sq:'Ecni drejt dhe pas 300 metrash majtas.'},
     {type:'cloze', psq:'A4 Shpjego rrugën', pde:'A4 Erklären Sie einen Weg', h:'➡️ · ⬆️ · 2. ⬅️ · 100 m', bank:['geradeaus','links','rechts','zweite','100 Metern'],
-     text:'Du gehst [[rechts]], dann [[geradeaus]], dann die [[zweite]] Straße [[links]]. Dann bist du nach [[100 Metern;100 Meter;100 m]] da.\n– Das ist die Post!\n– Ja, richtig.',
-     e:'rechts, geradeaus, die zweite Straße links, nach 100 Metern.'}
+     text:'Du gehst [[rechts]], dann [[geradeaus]], dann die [[zweite]] Strasse [[links]]. Dann bist du nach [[100 Metern;100 Meter;100 m]] da.\n– Das ist die Post!\n– Ja, richtig.',
+     e:'rechts, geradeaus, die zweite Strasse links, nach 100 Metern.'}
   ]
 },
 
@@ -2114,35 +2114,35 @@ const HOMEWORK = [
   id:'hw16-s133', emoji:'🚋', color:'#EE7A0C', seq:true, book:['faqe 133 · B1–B3','S. 133 · B1–B3'],
   sq:'Wir fahren mit dem Auto', de:'S. 133: mit dem · zum · zur',
   desc:'Me çfarë shkojnë? Ku duan të shkojnë? Dhe biseda te stacioni qendror.',
-  tip:'mit dem (der, das) · mit der (die) · zu Fuß. Wohin? zum (der, das) · zur (die).',
+  tip:'mit dem (der, das) · mit der (die) · zu Fuss. Wohin? zum (der, das) · zur (die).',
   lesson:[
     {t:'Faqe 133 📖', d:'B · Wir fahren mit dem Auto', p:'<b>B1</b> Me çfarë? Për ku? <b>B2</b> Biseda te stacioni. <b>B3</b> Rrugët e tua.', say:2, th:['','','Shembull'],
      tr:[['','','me autobus'],['','','me metro'],['','','te fusha e futbollit'],['','','te servisi']],
-     table:[['Wie?','mit <b>dem</b>','mit dem Bus'],['Wie?','mit <b>der</b>','mit der U-Bahn'],['Wohin?','<b>zum</b>','zum Fußballplatz'],['Wohin?','<b>zur</b>','zur Werkstatt']],
-     tip:'⚠ <b>zu Fuß</b> <i class="tr">(në këmbë)</i> · zu + dem = <b>zum</b> · zu + der = <b>zur</b>'},
+     table:[['Wie?','mit <b>dem</b>','mit dem Bus'],['Wie?','mit <b>der</b>','mit der U-Bahn'],['Wohin?','<b>zum</b>','zum Fussballplatz'],['Wohin?','<b>zur</b>','zur Werkstatt']],
+     tip:'⚠ <b>zu Fuss</b> <i class="tr">(në këmbë)</i> · zu + dem = <b>zum</b> · zu + der = <b>zur</b>'},
     {t:'Kujdes! 👀', d:'Aus deinem Buch', p:'Te <b>B1b</b> i ke plotësuar të pesë fjalitë. Kujdes vetëm te shkrimi:',
-     fix:[['Karolen platz','Karolinenplatz','Një fjalë e vetme: Karolinen + platz.'],['zum fussballplatz','zum Fußballplatz','Emrat shkruhen me shkronjë të madhe.'],['Die Frau sucht die schule.','Die Frau sucht die Schule.','Schule është emër → shkronjë e madhe.']]}
+     fix:[['Karolen platz','Karolinenplatz','Një fjalë e vetme: Karolinen + platz.'],['zum fussballplatz','zum Fussballplatz','Emrat shkruhen me shkronjë të madhe.'],['Die Frau sucht die schule.','Die Frau sucht die Schule.','Schule është emër → shkronjë e madhe.']]}
   ],
   nouns:[], words:[],
   items:[
     {type:'sort', topic:'lokal', psq:'B1a Me çfarë?', pde:'B1a Womit fahren / fliegen die Personen?', cats:['mit dem','mit der'],
-     items:[['das Flugzeug','mit dem'],['der Zug','mit dem'],['das Auto','mit dem'],['das Taxi','mit dem'],['der Bus','mit dem'],['das Fahrrad','mit dem'],['die Straßenbahn','mit der'],['die U-Bahn','mit der'],['die S-Bahn','mit der']],
+     items:[['das Flugzeug','mit dem'],['der Zug','mit dem'],['das Auto','mit dem'],['das Taxi','mit dem'],['der Bus','mit dem'],['das Fahrrad','mit dem'],['die Strassenbahn','mit der'],['die U-Bahn','mit der'],['die S-Bahn','mit der']],
      e:'der, das → mit dem. die → mit der.'},
     {type:'cloze', topic:'lokal', psq:'B1 Wie?', pde:'B1 Wie? (modale Präposition)',
-     text:'der Bus → mit [[dem]] Bus\ndas Auto → mit [[dem]] Auto\ndie U-Bahn → mit [[der]] U-Bahn\n⚠ në këmbë → [[zu]] Fuß',
-     e:'mit dem Bus, mit dem Auto, mit der U-Bahn, zu Fuß.'},
-    {type:'cloze', psq:'B1b Ku duan të shkojnë?', pde:'B1b Wohin möchten die Personen?', h:'2 🏙️ Platz · 3 🎬 · 4 ⚽ · 5 🏫', bank:['Filmmuseum','Fußballplatz','Schule','Karolinenplatz'],
-     text:'1  Lara und Lili sollen zur Werkstatt fahren. ✓\n2  Die Frau möchte zum [[Karolinenplatz]].\n3  Das Paar will zum [[Filmmuseum]], aber zu Fuß ist das zu weit.\n4  Der junge Mann muss zum [[Fußballplatz]].\n5  Die Frau sucht die [[Schule]].',
-     e:'Karolinenplatz · Filmmuseum · Fußballplatz · Schule (emrat me shkronjë të madhe).'},
+     text:'der Bus → mit [[dem]] Bus\ndas Auto → mit [[dem]] Auto\ndie U-Bahn → mit [[der]] U-Bahn\n⚠ në këmbë → [[zu]] Fuss',
+     e:'mit dem Bus, mit dem Auto, mit der U-Bahn, zu Fuss.'},
+    {type:'cloze', psq:'B1b Ku duan të shkojnë?', pde:'B1b Wohin möchten die Personen?', h:'2 🏙️ Platz · 3 🎬 · 4 ⚽ · 5 🏫', bank:['Filmmuseum','Fussballplatz','Schule','Karolinenplatz'],
+     text:'1  Lara und Lili sollen zur Werkstatt fahren. ✓\n2  Die Frau möchte zum [[Karolinenplatz]].\n3  Das Paar will zum [[Filmmuseum]], aber zu Fuss ist das zu weit.\n4  Der junge Mann muss zum [[Fussballplatz]].\n5  Die Frau sucht die [[Schule]].',
+     e:'Karolinenplatz · Filmmuseum · Fussballplatz · Schule (emrat me shkronjë të madhe).'},
     {type:'cloze', topic:'lokal', psq:'B1 Wohin?', pde:'B1 Wohin? (lokale Präposition)',
-     text:'der Fußballplatz → [[zum]] Fußballplatz\ndas Museum → [[zum]] Museum\ndie Werkstatt → [[zur]] Werkstatt\nzu + dem = [[zum]] · zu + der = [[zur]]',
+     text:'der Fussballplatz → [[zum]] Fussballplatz\ndas Museum → [[zum]] Museum\ndie Werkstatt → [[zur]] Werkstatt\nzu + dem = [[zum]] · zu + der = [[zur]]',
      e:'der, das → zum. die → zur.'},
     {type:'cloze', topic:'lokal', psq:'B2 Te stacioni qendror', pde:'B2 Sie sind am Hauptbahnhof', h:'das Schwimmbad · der Bus 31 · die Station', bank:['zum','zu','zur','mit dem','weit'],
-     text:'Entschuldigung. Wie komme ich [[zum]] Schwimmbad? Kann ich [[zu]] Fuß gehen?\n– Zu Fuß? Nein, das ist viel zu [[weit]]. Fahren Sie [[mit dem]] Bus 31 bis [[zur]] Station „Schwimmbad“.',
-     e:'zum Schwimmbad · zu Fuß · zu weit · mit dem Bus · zur Station.'},
+     text:'Entschuldigung. Wie komme ich [[zum]] Schwimmbad? Kann ich [[zu]] Fuss gehen?\n– Zu Fuss? Nein, das ist viel zu [[weit]]. Fahren Sie [[mit dem]] Bus 31 bis [[zur]] Station „Schwimmbad“.',
+     e:'zum Schwimmbad · zu Fuss · zu weit · mit dem Bus · zur Station.'},
     {type:'gap', row:true, topic:'lokal', psq:'B2 Pyet për rrugën', pde:'B2 Fragen Sie', s:'Wie komme ich ___ Krankenhaus?', h:'das Krankenhaus', o:['zum','zur'], a:'zum', e:'das → zum.'},
     {type:'gap', row:true, topic:'lokal', psq:'B2 Pyet për rrugën', pde:'B2 Fragen Sie', s:'Wie komme ich ___ Stadtbücherei?', h:'die Stadtbücherei', o:['zum','zur'], a:'zur', e:'die → zur.'},
-    {type:'gap', row:true, topic:'lokal', psq:'B2 Përgjigju', pde:'B2 Antworten Sie', s:'Fahren Sie mit ___ Straßenbahn 1.', h:'die Straßenbahn', o:['dem','der'], a:'der', e:'die → mit der.'},
+    {type:'gap', row:true, topic:'lokal', psq:'B2 Përgjigju', pde:'B2 Antworten Sie', s:'Fahren Sie mit ___ Strassenbahn 1.', h:'die Strassenbahn', o:['dem','der'], a:'der', e:'die → mit der.'},
     {type:'gap', row:true, topic:'lokal', psq:'B2 Përgjigju', pde:'B2 Antworten Sie', s:'Fahren Sie mit ___ S-Bahn S1.', h:'die S-Bahn', o:['dem','der'], a:'der', e:'die → mit der.'},
     {type:'order', topic:'satz', psq:'B3 Rrugët e mia', pde:'B3 Meine Wege und Verkehrsmittel', cue:'Auto → Uni', parts:['Ich fahre','mit dem Auto','zur Uni.'], de:'Ich fahre mit dem Auto zur Uni.', sq:'Shkoj me makinë në universitet.'},
     {type:'order', topic:'satz', psq:'B3 Rrugët e mia', pde:'B3 Meine Wege und Verkehrsmittel', cue:'Fitnessstudio ← Bus', parts:['Zum Fitnessstudio','fahre','ich','mit dem Bus.'], de:'Zum Fitnessstudio fahre ich mit dem Bus.', sq:'Në palestër shkoj me autobus.'}
@@ -2176,7 +2176,7 @@ const HOMEWORK = [
      e:'dem, dem, der, den · am, im.'},
     {type:'match', psq:'C2 Parafjalët', pde:'C2 Lokale Präpositionen', pairs:[['vor','para'],['hinter','pas, prapa'],['neben','pranë'],['zwischen','midis'],['unter','nën, poshtë']]},
     {type:'match', psq:'C2 Parafjalët', pde:'C2 Lokale Präpositionen', pairs:[['an','te, buzë'],['auf','mbi, në'],['in','në, brenda'],['über','sipër']]},
-    {type:'gap', row:true, topic:'lokal', psq:'C3 Ku është?', pde:'C3 Fragen Sie und antworten Sie', s:'Wo ist der Parkplatz? – Neben ___ Fußgängerzone.', h:'die Fußgängerzone', o:['dem','der','den'], a:'der', e:'die → neben der Fußgängerzone.'},
+    {type:'gap', row:true, topic:'lokal', psq:'C3 Ku është?', pde:'C3 Fragen Sie und antworten Sie', s:'Wo ist der Parkplatz? – Neben ___ Fussgängerzone.', h:'die Fussgängerzone', o:['dem','der','den'], a:'der', e:'die → neben der Fussgängerzone.'},
     {type:'gap', row:true, topic:'lokal', psq:'C3 Ku është?', pde:'C3 Fragen Sie und antworten Sie', s:'Wo ist die Bank? – Zwischen ___ Post und dem Café.', h:'die Post', o:['dem','der','den'], a:'der', e:'die → zwischen der Post.'}
   ]
 },
@@ -2211,9 +2211,9 @@ const HOMEWORK = [
      items:[['bei Walter','Wo? 📍'],['im Bett','Wo? 📍'],['in Österreich','Wo? 📍'],['im Kindergarten','Wo? 📍'],['zu Hause','Wo? 📍'],
        ['zu Walter','Wohin? ➡️'],['zum Supermarkt','Wohin? ➡️'],['nach Österreich','Wohin? ➡️'],['in den Kindergarten','Wohin? ➡️'],['nach Hause','Wohin? ➡️']],
      e:'Wo? bei, im, in, zu Hause. Wohin? zu, zum, nach, in den, nach Hause.'},
-    {type:'cloze', topic:'lokal', psq:'Shkruaj fjali', pde:'Schreiben Sie Sätze: Meine Verkehrsmittel', h:'der Bus · die Straßenbahn · das Fahrrad',
-     text:'Ich fahre oft mit [[dem]] Bus.\nIch fahre manchmal mit [[der]] Straßenbahn.\nIch fahre nie mit [[dem]] Fahrrad.',
-     e:'mit dem Bus, mit der Straßenbahn, mit dem Fahrrad.'},
+    {type:'cloze', topic:'lokal', psq:'Shkruaj fjali', pde:'Schreiben Sie Sätze: Meine Verkehrsmittel', h:'der Bus · die Strassenbahn · das Fahrrad',
+     text:'Ich fahre oft mit [[dem]] Bus.\nIch fahre manchmal mit [[der]] Strassenbahn.\nIch fahre nie mit [[dem]] Fahrrad.',
+     e:'mit dem Bus, mit der Strassenbahn, mit dem Fahrrad.'},
     {type:'order', topic:'satz', psq:'Orientimi', pde:'Orientierung: Wo ist hier die Post?', de:'Entschuldigung, ich suche das Museum.', sq:'Më falni, po kërkoj muzeun.'},
     {type:'order', topic:'satz', psq:'Orientimi', pde:'Orientierung: Wo ist hier die Post?', cue:'🚦 ⬅️', parts:['Gehen Sie','an der Ampel','links.'], de:'Gehen Sie an der Ampel links.', sq:'Te semafori kthehuni majtas.'}
   ]
@@ -2337,7 +2337,7 @@ const HOMEWORK = [
   sq:'Historia: Ist das kalt heute!', de:'S. 154: Folge 13 · Ist das kalt heute!',
   desc:'Shiko fotot: kujt i bën ftohtë? Ku janë dhe çfarë blejnë?',
   tip:'Wem ist kalt? = Kujt i bën ftohtë? das Kaufhaus = dyqani i madh.',
-  read:'<b>Çfarë shihet në foto</b> 📷<br>Foto 1: Lara 🥶 · Tim 🙂<br>Foto 2: Lara 🙂 · Tim 🥶 · Ioanna 🙂<br>Foto 3–6: Lara, Tim und Ioanna sind in einem großen Geschäft mit vielen Kleidern, Jacken und Mänteln. Sie suchen eine Jacke 🧥 für Lara.',
+  read:'<b>Çfarë shihet në foto</b> 📷<br>Foto 1: Lara 🥶 · Tim 🙂<br>Foto 2: Lara 🙂 · Tim 🥶 · Ioanna 🙂<br>Foto 3–6: Lara, Tim und Ioanna sind in einem grossen Geschäft mit vielen Kleidern, Jacken und Mänteln. Sie suchen eine Jacke 🧥 für Lara.',
   lesson:[
     {t:'Faqe 154 🥶', d:'Folge 13: Ist das kalt heute!', say:0, th:['Deutsch','Shqip'],
      table:[['Ist das kalt heute Morgen!','Sa ftohtë që është sot në mëngjes!'],['Nimm doch so eine Regenjacke.','Merr një xhaketë shiu të tillë.'],['Ist die nicht zu dünn?','A nuk është shumë e hollë?'],
@@ -2362,12 +2362,12 @@ const HOMEWORK = [
   tip:'zu weit = shumë e gjerë. der Mantel = palltoja. die Lieblingsjacke = xhaketa e preferuar.',
   lesson:[
     {t:'Bravo, Mimoza! 🌟', d:'Gut gemacht!', p:'Te ushtrimi <b>3</b> të pesta saktë: <b>Samstag</b>, <b>Jacke</b>, <b>kaufen</b>, <b>weit</b>, <b>Mantel</b> ✓. Dhe te ushtrimi 4 i ke shkruar vetë: Lieblingsjacke = xhaketa ime e preferuar, Farbe = ngjyra. 👏',
-     tip:'zu <b>weit</b> ≈ zu <b>groß</b>: të dyja janë të sakta këtu.'}
+     tip:'zu <b>weit</b> ≈ zu <b>gross</b>: të dyja janë të sakta këtu.'}
   ],
   nouns:[], words:[],
   items:[
     {type:'cloze', psq:'3 Lexo dhe plotëso', pde:'3 Lesen Sie und ergänzen Sie', h:'📅 e shtunë · 🧥 · blej · shumë e gjerë · palltoja',
-     text:'Lara, Tim und Ioanna fahren am [[Samstag]] in die Stadt. Sie wollen eine [[Jacke]] für Lara [[kaufen]]. Ioanna findet eine Jacke für Lara. Lara sagt: Die Jacke ist zu [[weit;groß]]! Auch Tim findet eine Jacke für Lara. Aber Lara findet die Jacke nicht schön. Zum Schluss kauft Lara allein einen blauen [[Mantel]].',
+     text:'Lara, Tim und Ioanna fahren am [[Samstag]] in die Stadt. Sie wollen eine [[Jacke]] für Lara [[kaufen]]. Ioanna findet eine Jacke für Lara. Lara sagt: Die Jacke ist zu [[weit;gross]]! Auch Tim findet eine Jacke für Lara. Aber Lara findet die Jacke nicht schön. Zum Schluss kauft Lara allein einen blauen [[Mantel]].',
      e:'Samstag · Jacke · kaufen · weit · Mantel.'},
     {type:'cloze', psq:'4 Rroba jote e preferuar', pde:'4 Ihr Lieblingskleidungsstück', h:'xhaketa e preferuar · ngjyra',
      text:'– Das ist meine [[Lieblingsjacke]].\n– Sie sieht toll aus. Die [[Farbe]] ist schön!',
@@ -2406,7 +2406,7 @@ const HOMEWORK = [
   sq:'Si të duket? mir, dir, ihm, ihr', de:'S. 157: Die Jacke passt dir perfekt',
   desc:'Kujt i pëlqen, kujt i shkon? Plotëso mir, dir, ihm, ihr dhe bëj komplimente.',
   tip:'mir = mua · dir = ty · ihm = atij · ihr = asaj. gefallen, passen, stehen + Dativ.',
-  read:'<b>B2</b><br>1<br>– Hast du Susannes Haare gesehen? Also, mir gefallen die nicht so gut, und dir?<br>– Mir gefallen die auch nicht. Aber die Brille sieht toll aus. Die steht ihr richtig gut!<br>– Ich weiß nicht. Die ist doch viel zu groß!<br><br>2<br>– Wie gefällt dir denn Jans Mantel?<br>– Super! Der steht ihm richtig gut! Und wie findest du die Hose?<br>– Hm, die passt ihm nicht richtig, finde ich.',
+  read:'<b>B2</b><br>1<br>– Hast du Susannes Haare gesehen? Also, mir gefallen die nicht so gut, und dir?<br>– Mir gefallen die auch nicht. Aber die Brille sieht toll aus. Die steht ihr richtig gut!<br>– Ich weiss nicht. Die ist doch viel zu gross!<br><br>2<br>– Wie gefällt dir denn Jans Mantel?<br>– Super! Der steht ihm richtig gut! Und wie findest du die Hose?<br>– Hm, die passt ihm nicht richtig, finde ich.',
   lesson:[
     {t:'Faqe 157 💬', d:'Verben mit Dativ', say:1, th:['','Dativ'],
      tr:[['unë','mua'],['ti','ty'],['ai','atij'],['ajo','asaj'],['ne','neve'],['ju','juve'],['ata · Ju','atyre · Juve']],
@@ -2419,7 +2419,7 @@ const HOMEWORK = [
     {type:'mc', read:true, row:true, topic:'lesen', psq:'B2a Për çfarë flasin?', pde:'B2a Worüber sprechen sie?', q:'1 Susannes …', o:['Haare und Brille','T-Shirt und Stiefel'], a:'Haare und Brille', e:'„Susannes Haare … die Brille …“'},
     {type:'mc', read:true, row:true, topic:'lesen', psq:'B2a Për çfarë flasin?', pde:'B2a Worüber sprechen sie?', q:'2 Jans …', o:['Mantel und Hose','Hemd und Schuhe'], a:'Mantel und Hose', e:'„Jans Mantel … die Hose …“'},
     {type:'cloze', topic:'dativ', psq:'B2b Plotëso', pde:'B2b Ergänzen Sie', bank:['ihr','dir','Mir','ihm','dir','ihm'],
-     text:'1\n– Hast du Susannes Haare gesehen? Also, mir gefallen die nicht so gut, und [[dir]]?\n– [[Mir]] gefallen die auch nicht. Aber die Brille sieht toll aus. Die steht [[ihr]] richtig gut!\n– Ich weiß nicht. Die ist doch viel zu groß!\n2\n– Wie gefällt [[dir]] denn Jans Mantel?\n– Super! Der steht [[ihm]] richtig gut! Und wie findest du die Hose?\n– Hm, die passt [[ihm]] nicht richtig, finde ich.',
+     text:'1\n– Hast du Susannes Haare gesehen? Also, mir gefallen die nicht so gut, und [[dir]]?\n– [[Mir]] gefallen die auch nicht. Aber die Brille sieht toll aus. Die steht [[ihr]] richtig gut!\n– Ich weiss nicht. Die ist doch viel zu gross!\n2\n– Wie gefällt [[dir]] denn Jans Mantel?\n– Super! Der steht [[ihm]] richtig gut! Und wie findest du die Hose?\n– Hm, die passt [[ihm]] nicht richtig, finde ich.',
      e:'dir · Mir · ihr (Susanne) · dir · ihm (Jan) · ihm.'},
     {type:'cloze', topic:'dativ', psq:'B3 Bëj komplimente', pde:'B3 Machen Sie Komplimente', h:'gefallen · stehen · Ihnen',
      text:'– Mir [[gefällt]] Ihr Pullover. Der [[steht]] [[Ihnen]] sehr gut!\n– Oh, danke!\n– Deine Schuhe [[gefallen]] mir sehr gut. Die Farbe ist auch sehr schön!',
@@ -2463,7 +2463,7 @@ const HOMEWORK = [
   sq:'Die ist noch besser: gut, besser, am besten', de:'S. 159: Und hier: Die ist noch besser.',
   desc:'Plotëso gut, besser, am besten dhe lexo për rrobat e Carolës dhe José-s.',
   tip:'gut → besser → am besten · gern → lieber → am liebsten · viel → mehr → am meisten.',
-  read:'<b>Carola Peters</b> ✈️<br>Ich heiße Carola Peters und bin Stewardess von Beruf. Zu meiner Uniform gehören zwei Röcke und eine Hose und es gibt auch noch ein Kleid. Das Kleid ziehe ich nicht so gern an. Ich mag die Röcke lieber. Am liebsten trage ich aber die Hose. In meiner Freizeit ist mir Mode sehr wichtig. Meine Kleidung kaufe ich gern im Ausland. In New York sind die Kleidergeschäfte am besten.<br><br><b>José Faria Duarte</b> 📸<br>Mein Name ist José Faria Duarte. Ich bin Model von Beruf. Bei der Arbeit trage ich immer Designerkleidung. Die ist wirklich wunderschön und ich trage sie gern. Aber in meiner Freizeit trage ich lieber Jeans. Zu Hause trage ich am liebsten meine Jogginghose. Ich bin in meiner Freizeit gern zu Hause. Dann lese ich viel und telefoniere noch mehr. Am meisten sehe ich aber fern: Ich liebe Filmabende, am liebsten zusammen mit Freunden.',
+  read:'<b>Carola Peters</b> ✈️<br>Ich heisse Carola Peters und bin Stewardess von Beruf. Zu meiner Uniform gehören zwei Röcke und eine Hose und es gibt auch noch ein Kleid. Das Kleid ziehe ich nicht so gern an. Ich mag die Röcke lieber. Am liebsten trage ich aber die Hose. In meiner Freizeit ist mir Mode sehr wichtig. Meine Kleidung kaufe ich gern im Ausland. In New York sind die Kleidergeschäfte am besten.<br><br><b>José Faria Duarte</b> 📸<br>Mein Name ist José Faria Duarte. Ich bin Model von Beruf. Bei der Arbeit trage ich immer Designerkleidung. Die ist wirklich wunderschön und ich trage sie gern. Aber in meiner Freizeit trage ich lieber Jeans. Zu Hause trage ich am liebsten meine Jogginghose. Ich bin in meiner Freizeit gern zu Hause. Dann lese ich viel und telefoniere noch mehr. Am meisten sehe ich aber fern: Ich liebe Filmabende, am liebsten zusammen mit Freunden.',
   lesson:[
     {t:'Faqe 159 🏆', d:'Komparation', say:'join', th:['😊','😊😊','😊😊😊'],
      tr:[['mirë','më mirë','më së miri'],['me qejf','më me qejf','më së shumti me qejf'],['shumë','më shumë','më së shumti']],
@@ -2530,13 +2530,13 @@ const HOMEWORK = [
     {type:'mc', read:true, row:true, topic:'lesen', psq:'E1a Çfarë thotë gruaja?', pde:'E1a Was antwortet die Frau?', q:'1  Entschuldigen Sie bitte, ich suche Stiefel. Wo gibt es die?', o:['im Untergeschoss','im Erdgeschoss','im Obergeschoss'], a:'im Obergeschoss', e:'Schuhe → Obergeschoss.'},
     {type:'mc', read:true, row:true, topic:'lesen', psq:'E1a Çfarë thotë gruaja?', pde:'E1a Was antwortet die Frau?', q:'2  Ich brauche Papier für meinen Drucker.', o:['im Untergeschoss','im Erdgeschoss','im Obergeschoss'], a:'im Erdgeschoss', e:'Papier → Schreibwaren → Erdgeschoss.'},
     {type:'mc', read:true, row:true, topic:'lesen', psq:'E1a Çfarë thotë gruaja?', pde:'E1a Was antwortet die Frau?', q:'3  Ich möchte ein Spiel für meine Tochter kaufen.', o:['im Untergeschoss','im Erdgeschoss','im Obergeschoss'], a:'im Obergeschoss', e:'Spiel → Spielwaren → Obergeschoss.'},
-    {type:'mc', read:true, row:true, topic:'lesen', psq:'E1a Çfarë thotë gruaja?', pde:'E1a Was antwortet die Frau?', q:'4  Wo gibt es Fußbälle?', o:['im Untergeschoss','im Erdgeschoss','im Obergeschoss'], a:'im Untergeschoss', e:'Fußball → Sport → Untergeschoss.'},
+    {type:'mc', read:true, row:true, topic:'lesen', psq:'E1a Çfarë thotë gruaja?', pde:'E1a Was antwortet die Frau?', q:'4  Wo gibt es Fussbälle?', o:['im Untergeschoss','im Erdgeschoss','im Obergeschoss'], a:'im Untergeschoss', e:'Fussball → Sport → Untergeschoss.'},
     {type:'mc', read:true, row:true, topic:'lesen', psq:'E1a Çfarë thotë gruaja?', pde:'E1a Was antwortet die Frau?', q:'5  Ich finde die Kinderkleidung nicht.', o:['im Untergeschoss','im Erdgeschoss','im Obergeschoss'], a:'im Obergeschoss', e:'Kinderkleidung → Kindermode → Obergeschoss.'},
     {type:'mc', read:true, row:true, topic:'lesen', psq:'E1b Ku i gjen?', pde:'E1b Wo finden Sie das?', q:'Seife, eine Zahnbürste und Zahnpasta', o:['im Untergeschoss','im Erdgeschoss','im Obergeschoss'], a:'im Erdgeschoss', e:'→ Drogerie → Erdgeschoss.'},
     {type:'mc', topic:'dialog', psq:'E3 Çfarë thua?', pde:'E3 Was sagen Sie?', q:'Ke provuar një xhaketë. Është blu, por ty të pëlqen më shumë jeshilja.',
-     o:['Haben Sie die Jacke auch in Grün?','Haben Sie die Jacke auch in Größe 40?','Was kostet denn diese Jacke?','Wo ist denn die Kasse, bitte?'], a:'Haben Sie die Jacke auch in Grün?', say:'Haben Sie die Jacke auch in Grün?', e:'ngjyrë tjetër → Haben Sie … auch in Grün?'},
+     o:['Haben Sie die Jacke auch in Grün?','Haben Sie die Jacke auch in Grösse 40?','Was kostet denn diese Jacke?','Wo ist denn die Kasse, bitte?'], a:'Haben Sie die Jacke auch in Grün?', say:'Haben Sie die Jacke auch in Grün?', e:'ngjyrë tjetër → Haben Sie … auch in Grün?'},
     {type:'mc', topic:'dialog', psq:'E3 Çfarë thua?', pde:'E3 Was sagen Sie?', q:'Ke provuar një pallto në masën M. Është shumë e vogël.',
-     o:['Haben Sie den Mantel auch in Größe L?','Haben Sie den Mantel auch in Rot?','Der Mantel ist zu groß.','Wo gibt es Mäntel?'], a:'Haben Sie den Mantel auch in Größe L?', say:'Haben Sie den Mantel auch in Größe L?', e:'masë tjetër → Haben Sie … auch in Größe L?'},
+     o:['Haben Sie den Mantel auch in Grösse L?','Haben Sie den Mantel auch in Rot?','Der Mantel ist zu gross.','Wo gibt es Mäntel?'], a:'Haben Sie den Mantel auch in Grösse L?', say:'Haben Sie den Mantel auch in Grösse L?', e:'masë tjetër → Haben Sie … auch in Grösse L?'},
     {type:'mc', topic:'dialog', psq:'E3 Çfarë thua?', pde:'E3 Was sagen Sie?', q:'Ke provuar dy palë xhinse, por do të blesh vetëm njërën. Nuk e di cilën.',
      o:['Welche Jeans soll ich nehmen?','Haben Sie die Jeans auch in Blau?','Wo ist die Kasse?','Die Jeans ist zu klein.'], a:'Welche Jeans soll ich nehmen?', say:'Welche Jeans soll ich nehmen?', e:'nuk di cilën → Welche …?'}
   ]

@@ -53,6 +53,11 @@ ctx.W.forEach(w => {
   w.nouns.forEach(n => { if (!dated(n, 3) || !['der', 'die', 'das'].includes(n[0])) err(w.id, `Nomen falsch: ${n.join(',')}`); });
   w.words.forEach(x => { if (!dated(x, 2)) err(w.id, `Wort falsch: ${x.join(',')}`); });
 });
+/* Schweizer Schreibweise: ss statt ß (Mimi lebt in der Schweiz) */
+['data.js', 'homework.js', 'words.js', 'spick.js'].forEach(f => {
+  const n = (fs.readFileSync(path.join(root, f), 'utf8').match(/ß/g) || []).length;
+  if (n) err(f, `${n}× „ß“: in der Schweiz schreibt man „ss“ (Strasse, heissen, gross)`);
+});
 /* Sprüche oben in app.js (PRAISE, LOVE, LOVE_RARE, CHEER, LEVELS): jeder Eintrag ein Text bzw. [Text] / [sq, de].
    Ein vergessenes Komma zwischen zwei […] ist gültiges JavaScript, macht aber einen leeren Eintrag (undefined). */
 const appSrc = fs.readFileSync(path.join(root, 'app.js'), 'utf8');
