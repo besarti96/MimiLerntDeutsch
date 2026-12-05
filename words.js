@@ -80,7 +80,8 @@ const WORDS = [
     ['vor dem Kurs','para kursit','2026-11-11T21:52'],['nach dem Kurs','pas kursit','2026-11-11T21:52'],['beim Training','gjatë stërvitjes','2026-11-11T21:52'],['gleich','menjëherë','2026-11-11T21:52'],
     ['ab','që nga','2026-11-11T21:52'],['bis','deri','2026-11-11T21:52'],['in einer Woche','pas një jave','2026-11-11T21:52'],['Wie lange?','Sa kohë?','2026-11-11T21:52'],['Ab wann?','Që kur?','2026-11-11T21:52'],['Bis wann?','Deri kur?','2026-11-11T21:52'],
     ['halb sieben','6:30','2026-12-05T01:16'],['später','më vonë','2026-12-05T01:16'],
-    ['dann','pastaj','2026-12-06T00:13']]
+    ['dann','pastaj','2026-12-06T00:13'],
+    ['morgen früh','nesër në mëngjes','2026-12-06T00:28'],['heute Morgen','sot në mëngjes','2026-12-06T00:28']]
 },
 {
   id:'w-tage', emoji:'📅', color:'#0E9F8E', sq:'Ditët e javës', de:'Die Wochentage',
@@ -154,7 +155,8 @@ const WORDS = [
     ['frieren','kam ftohtë','2026-11-19T21:55'],
     ['gehören','i përket','2026-11-22T20:56'],['glauben','besoj','2026-11-22T20:56'],
     ['sich treffen','takohem','2026-12-05T01:16'],['umsteigen','ndërroj (tren, autobus)','2026-12-05T01:16'],['buchstabieren','gërmëzoj','2026-12-05T01:16'],['zurückrufen','marr përsëri në telefon','2026-12-05T01:16'],
-    ['gegangen','shkuar (gehen)','2026-12-06T00:13'],['gefahren','shkuar me mjet (fahren)','2026-12-06T00:13'],['gekommen','ardhur (kommen)','2026-12-06T00:13'],['geflogen','fluturuar (fliegen)','2026-12-06T00:13'],['geblieben','ndenjur (bleiben)','2026-12-06T00:13'],['aufgestanden','ngritur (aufstehen)','2026-12-06T00:13'],['geschlafen','fjetur (schlafen)','2026-12-06T00:13'],['getroffen','takuar (treffen)','2026-12-06T00:13'],['gesehen','parë (sehen)','2026-12-06T00:13']]
+    ['gegangen','shkuar (gehen)','2026-12-06T00:13'],['gefahren','shkuar me mjet (fahren)','2026-12-06T00:13'],['gekommen','ardhur (kommen)','2026-12-06T00:13'],['geflogen','fluturuar (fliegen)','2026-12-06T00:13'],['geblieben','ndenjur (bleiben)','2026-12-06T00:13'],['aufgestanden','ngritur (aufstehen)','2026-12-06T00:13'],['geschlafen','fjetur (schlafen)','2026-12-06T00:13'],['getroffen','takuar (treffen)','2026-12-06T00:13'],['gesehen','parë (sehen)','2026-12-06T00:13'],
+    ['wissen','di (një fakt)','2026-12-06T00:28']]
 },
 {
   id:'w-trennbar', emoji:'⏰', color:'#7650F0', added:'2026-10-26T08:00', sq:'Foljet e ndashme', de:'Trennbare Verben',
@@ -331,7 +333,8 @@ const WORDS = [
   id:'w-klein', emoji:'🧩', color:'#0E9F8E', added:'2026-12-05T01:16', sq:'Fjalë të vogla, të rëndësishme', de:'Kleine wichtige Wörter',
   nouns:[],
   words:[['nicht','nuk, jo','2026-12-05T01:16'],['kein','asnjë, nuk (me emër)','2026-12-05T01:16'],['doch','po (pas mohimit)','2026-12-05T01:16'],['ein bisschen','pak','2026-12-05T01:16'],
-    ['schon','tashmë','2026-12-05T01:16'],['noch nicht','ende jo','2026-12-05T01:16'],['nicht mehr','jo më','2026-12-05T01:16'],['gegen','kundër','2026-12-05T01:16']]
+    ['schon','tashmë','2026-12-05T01:16'],['noch nicht','ende jo','2026-12-05T01:16'],['nicht mehr','jo më','2026-12-05T01:16'],['gegen','kundër','2026-12-05T01:16'],
+    ['nichts','asgjë','2026-12-06T00:28']]
 },
 {
   id:'w-feste', emoji:'🎉', color:'#D6409F', added:'2026-12-06T00:13', sq:'Urime & feste', de:'Glückwünsche & Feste',

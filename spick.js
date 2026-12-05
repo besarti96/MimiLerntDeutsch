@@ -23,7 +23,7 @@ const SPICK = [
   tr:[['','','të hënën'],['','','në mëngjes, në mbrëmje'],['','','në orën tetë'],['','','në korrik'],['','','në verë'],['','','natën']],
      table:[['<b>am</b>','+ ditë','am Montag'],['<b>am</b>','+ pjesë e ditës','am Morgen, am Abend'],['<b>um</b>','+ orë','um acht Uhr'],
     ['<b>im</b>','+ muaj','im Juli'],['<b>im</b>','+ stinë','im Sommer'],['<b>in der</b>','natën','in der Nacht']],
-  tip:'<b>um</b> = ora e saktë ⏰. <b>am</b> = dita 📅. <b>im</b> = muaji ose stina ☀️.'
+  tip:'<b>um</b> = ora e saktë ⏰. <b>am</b> = dita 📅. <b>im</b> = muaji ose stina ☀️.<br>⚠ <b>Montag</b> = e hëna · <b>morgen</b> = nesër · <b>der Morgen</b> = mëngjesi'
 },
 {
   id:'sz-art', chip:'📌 der · ein · kein', t:'📌 Nyjat', d:'Artikel: der, ein, kein',

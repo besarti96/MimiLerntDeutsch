@@ -1396,7 +1396,8 @@ const TOPICS = {
   dativ:    ['Më pëlqen: mir, dir, ihm, ihr', 'gefallen, passen, stehen + Dativ', 'ich → mir, du → dir, er → ihm, sie → ihr, wir → uns, ihr → euch, Sie → Ihnen · Die Jacke gefällt mir, die Schuhe gefallen mir.'],
   komparativ: ['Mirë, më mirë, më së miri', 'gut, besser, am besten', 'gut → besser → am besten · gern → lieber → am liebsten · viel → mehr → am meisten.'],
   nicht:    ['nicht apo kein?', 'nicht oder kein?', 'Emër pa nyjë ose me ein → kein (keine Zeit, kein Auto). Folje, mbiemër, der/die/das, mein, emra njerëzish → nicht.'],
-  noch:     ['noch, schon, nicht mehr', 'noch / schon', 'schon ↔ noch nicht · noch ↔ nicht mehr · noch ein … = edhe një.']
+  noch:     ['noch, schon, nicht mehr', 'noch / schon', 'schon ↔ noch nicht · noch ↔ nicht mehr · noch ein … = edhe një.'],
+  verwechslung: ['Fjalë që ngatërrohen', 'Verwechslungsgefahr', 'Montag = e hëna · morgen = nesër · der Morgen = mëngjesi · schon = tashmë · schön = i bukur · kennen (njeri) · können (+ folje) · wissen (fakt) · Uhr (7 Uhr) · Stunde (60 min).']
 };
 const HABEN = /^(habe|hast|hat|haben|habt)$/, MODAL = /^(kann|könn|will|woll|möcht|mag|mög|muss|müss|darf|dürf|soll)/;
 /* finds the grammar topic of a question from what it asks; q.topic in the data wins */
