@@ -94,6 +94,9 @@ const bandInfo = b => (typeof BOOKS !== 'undefined' && BOOKS[b]) || ['Libri ' + 
 const unlocked = i => i === 0 || isDone(i - 1);
 const seen = i => unlocked(i) || !!S.ch[CHAPTERS[i].id]?.lesson;
 const curIdx = () => { const i = CHAPTERS.findIndex((c, k) => !isDone(k)); return i < 0 ? CHAPTERS.length : i; };
+/* 🔖 bookmark for playing the journey again (2nd, 3rd time): S.mark = the chapter after the one she last repeated.
+   Shown (map + home) only while it lies before the front of the journey (curIdx); it goes away once the repeat reaches the front */
+const markIdx = () => { const i = S.mark ? chIdx(S.mark) : -1; return i >= 0 && i < curIdx() ? i : -1; };
 /* big divider where a new book starts (map and chapter list) */
 const bookDiv = (c, prev) => BAND_NOW > 1 && (!prev || bandOf(prev) !== bandOf(c))
   ? (([sq, de, e]) => `<div class="bookdiv"><span class="bk-e">${e}</span><span><b>${esc(sq)}</b><small>${esc(de)}</small></span></div>`)(bandInfo(bandOf(c))) : '';
@@ -545,7 +548,11 @@ function home(){
   G = null; L = null; closeSheet(); rollDay();
   const lv = level(), into = S.xp % XP_LVL, st = streakNow(), mc = Object.keys(S.mistakes).length;
   const [lsq, lde] = lvlName(lv), goal = Math.min(S.dayXp / GOAL, 1), C = 2 * Math.PI * 27;
-  const cur = curIdx(), done = doneCount();
+  const cur = curIdx(), done = doneCount(), mk = markIdx();
+  const goBtn = (c, i, sm, cls = '') => `<button class="go ${cls}" data-act="go" data-id="${c.id}">
+        <span class="go-e">${c.emoji}</span>
+        <span><small>${sm}</small><b>${i + 1}. ${esc(c.sq)} ${newTag(c)}</b></span><span class="go-arr">▶</span>
+      </button>`;
   const next = CHAPTERS[cur], band = next ? bandOf(next) : BAND_NOW;   /* progress of the book she is in now */
   const bk = CHAPTERS.filter(c => bandOf(c) === band), total = bk.length, bdone = bk.filter(c => isDone(chIdx(c.id))).length, jp = Math.round(bdone / total * 100);
   app.style.setProperty('--tc', 'var(--brand)');
@@ -567,10 +574,8 @@ function home(){
       <div class="jbar"><i style="width:${jp}%"></i></div>
       <small>Deine Reise: ${jp}% geschafft</small>
     </div>
-    ${next ? `<button class="go" data-act="go" data-id="${next.id}">
-        <span class="go-e">${next.emoji}</span>
-        <span><small>${done ? 'Vazhdo / Weiter' : 'Fillo udhëtimin / Los geht’s'}</small><b>${cur + 1}. ${esc(next.sq)} ${newTag(next)}</b></span><span class="go-arr">▶</span>
-      </button>`
+    ${mk >= 0 ? goBtn(CHAPTERS[mk], mk, '🔖 Vazhdo ku e le / Weiter, wo du warst') : ''}
+    ${next ? goBtn(next, cur, mk >= 0 ? '🏁 Deri këtu / So weit bist du' : done ? 'Vazhdo / Weiter' : 'Fillo udhëtimin / Los geht’s', mk >= 0 ? 'go2' : '')
       : `<div class="go done-all">🏆 <span><b>Udhëtimi u krye!</b><small>Reise geschafft! Je e mrekullueshme.</small></span></div>`}
   </section>
   <section class="status">
@@ -619,19 +624,30 @@ function lekChips(gs, cur){
       <b>${c0.final ? '🏆' : typeof c0.lek === 'number' ? 'L' + c0.lek : c0.lek || k + 1}</b><small>${d === n ? '✓' : `${d}/${n}`}</small></button>`; }).join('')}</div>`;
 }
 function mapHTML(cur){
-  const gs = mapGroups(), N = CHAPTERS.length, c = Math.min(cur, N - 1);
-  const from = Math.max(0, c - MAP_BEFORE), to = Math.min(N - 1, c + MAP_AFTER);
+  const gs = mapGroups(), N = CHAPTERS.length, c = Math.min(cur, N - 1), mk = markIdx();
+  /* visible: around the 🔖 bookmark (if she is repeating) and around the front of the journey; a fold in between */
+  const W = [];
+  (mk >= 0 ? [mk, c] : [c]).forEach(f => {
+    const a = Math.max(0, f - MAP_BEFORE), b = Math.min(N - 1, f + MAP_AFTER), l = W[W.length - 1];
+    if (l && a <= l[1] + 3) l[1] = b; else W.push([a, b]);
+  });
+  const from = W[0][0], to = W[W.length - 1][1];
   const nodes = (a, b) => CHAPTERS.slice(a, b + 1).map((ch, k) => nodeHTML(ch, a + k)).join('');
-  /* while the earlier steps are folded, still show which book and lesson the visible part belongs to */
-  const g0 = gs.find(g => g.idx.includes(from)), c0 = CHAPTERS[from];
-  const ctx = from && !c0.unit ? `<div class="mapctx">${bookDiv(c0)}<div class="unit"><b>${esc(g0.unit[0])}</b><span>${esc(g0.unit[1])}</span></div></div>` : '';
+  /* while steps before are folded, still show which book and lesson the visible part belongs to */
+  const grp = i => gs.find(g => g.idx.includes(i));
+  const ctx = (i, dir, prev) => {
+    const c0 = CHAPTERS[i], g0 = grp(i);
+    return i && !c0.unit && (prev < 0 || grp(prev) !== g0) ? `<div class="mapctx ${dir}">${prev < 0 ? bookDiv(c0) : bookDiv(c0, CHAPTERS[prev])}<div class="unit"><b>${esc(g0.unit[0])}</b><span>${esc(g0.unit[1])}</span></div></div>` : '';
+  };
   const btn = (dir, n) => `<button class="mapmore ${dir}" data-act="mapfold" data-id="${dir}" aria-expanded="false">
     <span class="l-open">${dir === 'up' ? '▲' : '▼'} ${n} ${n > 1 ? 'hapa' : 'hap'} ${dir === 'up' ? 'më parë' : 'më tej'}<small>${dir === 'up' ? 'Frühere' : 'Weitere'} Schritte anzeigen</small></span>
     <span class="l-close">${dir === 'up' ? '▼' : '▲'} Mbyll<small>Zuklappen</small></span></button>`;
-  return `${lekChips(gs, cur)}
+  const mid = W[1] ? `<div class="mapfold" id="fold-mid">${nodes(W[0][1] + 1, W[1][0] - 1)}</div>${btn('mid', W[1][0] - 1 - W[0][1])}${ctx(W[1][0], 'mid', W[0][1])}${nodes(W[1][0], W[1][1])}` : '';
+  return `${lekChips(gs, mk >= 0 ? mk : cur)}
   <div class="map" id="map">
-    ${from ? `${btn('up', from)}<div class="mapfold" id="fold-up">${nodes(0, from - 1)}</div>${ctx}` : ''}
-    ${nodes(from, to)}
+    ${from ? `${btn('up', from)}<div class="mapfold" id="fold-up">${nodes(0, from - 1)}</div>${ctx(from, 'up', -1)}` : ''}
+    ${nodes(from, W[0][1])}
+    ${mid}
     ${to < N - 1 ? `<div class="mapfold" id="fold-down">${nodes(to + 1, N - 1)}</div>${btn('down', N - 1 - to)}` : ''}
   </div>`;
 }
@@ -655,20 +671,21 @@ function mapFold(dir, open, quiet){
 function mapJump(id){
   const t = $('#map')?.querySelector(`[data-u="${id}"]`); if (!t) return;
   SND.tap();
-  ['up', 'down'].forEach(d => { if ($('#fold-' + d)?.contains(t)) mapFold(d, true, true); });
+  ['up', 'mid', 'down'].forEach(d => { if ($('#fold-' + d)?.contains(t)) mapFold(d, true, true); });
   const y = t.getBoundingClientRect().top + window.scrollY - 70;
   window.scrollTo({top: y, behavior: reduced() ? 'auto' : 'smooth'});
 }
 function nodeHTML(c, i){
-  const d = isDone(i), u = unlocked(i), cur = i === curIdx(), s = starsOf(best(i), passOf(c));
+  /* here = where she works now (the 🔖 bookmark while repeating, else the front); end = the front, when a bookmark is shown */
+  const d = isDone(i), u = unlocked(i), front = i === curIdx(), mk = markIdx(), cur = mk >= 0 ? i === mk : front, end = front && mk >= 0, s = starsOf(best(i), passOf(c));
   return `${bookDiv(c, CHAPTERS[i - 1])}${c.unit ? `<div class="unit" data-u="${c.id}"><b>${esc(c.unit[0])}</b><span>${esc(c.unit[1])}</span></div>` : ''}
-  <div class="nrow ${cur ? 'here' : ''}" style="--off:${OFF[i % OFF.length]}px"><div class="nwrap">
-    ${cur ? '<span class="bubble">📍 Je këtu · Du bist hier</span>' : ''}
+  <div class="nrow ${cur ? 'here' : ''} ${end ? 'end' : ''}" style="--off:${OFF[i % OFF.length]}px"><div class="nwrap">
+    ${cur ? `<span class="bubble">${mk >= 0 ? '🔖' : '📍'} Je këtu · Du bist hier</span>` : end ? '<span class="bubble">🏁 Deri këtu · So weit bist du</span>' : ''}
     <button class="node ${d ? 'done' : u ? 'open' : 'lock'} ${cur ? 'cur' : ''} ${c.final ? 'final' : ''}" style="--tc:${c.color}" data-act="chap" data-id="${c.id}" aria-label="${esc(c.sq)}">
       <span>${c.emoji}</span></button>
     <div class="nlbl"><b>${i + 1}. ${esc(c.sq)}${newTag(c)}</b><small>${esc(c.de)}</small>
       ${d ? `<span class="nst">${[1,2,3].map(k => `<i class="${k <= s ? 'on' : ''}">★</i>`).join('')}</span>` : ''}
-      ${cur ? `<button class="herego" data-act="go" data-id="${c.id}">▶ Fillo / Start</button>` : ''}</div>
+      ${cur || end ? `<button class="herego" data-act="go" data-id="${c.id}">▶ Fillo / Start</button>` : ''}</div>
   </div></div>`;
 }
 
@@ -1308,7 +1325,7 @@ function finish(){
   const total = G.qs.length, pct = Math.round(G.pts / total * 100);
   S.rounds++; if (G.first === total) S.perfect++;
   const streakUp = bumpStreak();
-  let c = null, newlyDone = false, nextC = null;
+  let c = null, newlyDone = false, nextC = null, markDone = false;
   if (G.mode === 'chapter') {
     c = chById(G.id);
     const st = rec(c, true);
@@ -1316,6 +1333,14 @@ function finish(){
     st.best = pct >= passOf(c) ? Math.max(st.best || 0, pct) : pct;   /* failed again → not passed any more */
     st.plays = (st.plays || 0) + 1; st.lesson = true;
     newlyDone = !was && pct >= passOf(c);
+    /* 🔖 repeating the journey: finishing the bookmarked chapter moves the bookmark on (failed → it stays); at the front it goes away.
+       Without a bookmark, repeating a passed chapter starts one. Practising other chapters leaves it where it is */
+    if (!c.hw && (S.mark === c.id || (was && !(S.mark && chIdx(S.mark) >= 0)))) {
+      const nx = CHAPTERS[chIdx(c.id) + 1];
+      if (pct < passOf(c)) S.mark = c.id;
+      else if (nx && chIdx(nx.id) < curIdx()) S.mark = nx.id;
+      else { markDone = S.mark === c.id; S.mark = null; }
+    }
     if (c.hw) { const ps = hwById(c.hw).parts; nextC = ps[ps.indexOf(c) + 1]; }
     else nextC = CHAPTERS[chIdx(c.id) + 1] || CHAPTERS[curIdx()];   /* after the last chapter: the first one not passed yet */
     if (nextC === c) nextC = null;
@@ -1356,6 +1381,7 @@ function finish(){
     ${hwSet && newlyDone ? (hwCur(hwSet)
       ? `<div class="unlock">📝 Detyra u krye! ${nextC ? `Tjetra: <b>${esc(nextC.sq)}</b>` : 'Të gjitha detyrat janë gati! 🎉'}<small>Hausaufgabe erledigt!</small></div>`
       : `<div class="unlock">📘 Ushtrimi u krye! ${nextC ? `Tjetri: <b>${esc(nextC.sq)}</b>` : 'Të gjitha ushtrimet janë gati! 🎉'}<small>Übung erledigt!</small></div>`) : ''}
+    ${markDone ? '<div class="unlock">🔖 E përsërite gjithë udhëtimin! 🎉<small>Ganze Reise wiederholt!</small></div>' : ''}
     ${!hwSet && newlyDone && nextC ? `<div class="unlock">🔓 U hap kapitulli ${chIdx(nextC.id) + 1}: <b>${esc(nextC.sq)}</b><small>Nächstes Kapitel freigeschaltet!</small></div>` : ''}
     ${streakUp && S.streak >= 2 ? `<div class="streakcard">🔥 ${S.streak} ditë rresht! <small>${S.streak} Tage am Stück!</small></div>` : ''}
     ${up ? `<div class="lvup">🎊 Niveli ${lvNow}: ${lvlName(lvNow)[0]}!<small>Level ${lvNow}: ${lvlName(lvNow)[1]}</small></div>` : ''}

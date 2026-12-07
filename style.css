@@ -218,6 +218,12 @@ body.sheet-open main{padding-bottom:calc(env(safe-area-inset-bottom) + 300px)}
 .go b{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:19px;line-height:1.15}
 .go-arr{margin-left:auto;font-size:18px}
 .go.done-all{font-size:30px}
+/* second, quieter button under the 🔖 bookmark: the front of the journey */
+.go.go2{margin-top:10px;padding:10px 14px;background:rgba(255,255,255,.14);color:#fff;box-shadow:0 4px 0 rgba(0,0,0,.18)}
+.go.go2:active{box-shadow:0 1px 0 rgba(0,0,0,.18)}
+.go.go2 .go-e{font-size:24px}
+.go.go2 b{font-size:16px}
+.go.go2 small{color:#D9D2FF;opacity:1}
 
 /* Map */
 .map{display:flex;flex-direction:column;align-items:center;gap:4px}
@@ -514,17 +520,19 @@ input.cz::placeholder{color:var(--muted);font-weight:400}
 .lc-book{flex:none;font-size:22px;padding:0 2px}
 
 .mapfold{display:none;width:100%;flex-direction:column;align-items:center;gap:4px}
-.map.upopen #fold-up,.map.downopen #fold-down{display:flex;animation:foldin .35s ease-out}
-.map.upopen .mapctx{display:none}
+.map.upopen #fold-up,.map.midopen #fold-mid,.map.downopen #fold-down{display:flex;animation:foldin .35s ease-out}
+.map.upopen .mapctx.up,.map.midopen .mapctx.mid{display:none}
 .mapctx{width:100%}
 @keyframes foldin{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
 .mapmore{display:flex;justify-content:center;width:100%;margin:6px 0;padding:10px 14px;border-radius:16px;border:2px dashed var(--line);color:var(--brand);font-weight:800;text-align:center}
 .mapmore small{display:block;font-weight:400;font-style:italic;color:var(--muted);font-size:13px}
 .mapmore:active{background:var(--card)}
 .mapmore .l-close{display:none}
-.map.upopen .mapmore.up .l-open,.map.downopen .mapmore.down .l-open{display:none}
-.map.upopen .mapmore.up .l-close,.map.downopen .mapmore.down .l-close{display:block}
-.map.upopen .mapmore.up,.map.downopen .mapmore.down{border-style:solid;background:var(--card);padding:6px 14px}
+.map.upopen .mapmore.up .l-open,.map.midopen .mapmore.mid .l-open,.map.downopen .mapmore.down .l-open{display:none}
+.map.upopen .mapmore.up .l-close,.map.midopen .mapmore.mid .l-close,.map.downopen .mapmore.down .l-close{display:block}
+.map.upopen .mapmore.up,.map.midopen .mapmore.mid,.map.downopen .mapmore.down{border-style:solid;background:var(--card);padding:6px 14px}
+/* 🏁 front of the journey while she repeats earlier chapters (🔖 bookmark = .here) */
+.nrow.end{padding-top:40px}
 /* the current step: soft spotlight, bigger node, label */
 .nrow.here{padding-top:44px}
 .nrow.here .nwrap::before{content:'';position:absolute;z-index:-1;left:50%;top:-30px;width:230px;height:230px;transform:translateX(-50%);border-radius:50%;
