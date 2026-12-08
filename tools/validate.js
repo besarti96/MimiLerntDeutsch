@@ -39,6 +39,14 @@ all.forEach(c => {
     const nPar = (c.read || '').split(/<br\s*\/?>\s*<br\s*\/?>/).length;
     if (Array.isArray(q.read) && (!c.read || !q.read.length || q.read.some(i => !Number.isInteger(i) || i < 0 || i >= nPar))) err(at, `read:[${q.read}] passt nicht, der Text hat ${c.read ? nPar : 0} Abschnitte (0–${nPar - 1})`);
   });
+  /* without the book: a match/sort/reading question about a person of the text (<b>Mika:</b> …) must show the text (read) */
+  const who = new Set([...(c.read || '').matchAll(/<b>([A-ZÄÖÜ][a-zäöüé]+)[^<]*?:\s*<\/b>/g)].map(m => m[1]));
+  if (who.size) (c.items || []).forEach((q, k) => {
+    if (q.read || !(q.type === 'match' || q.type === 'sort' || q.topic === 'lesen')) return;
+    const words = new Set(JSON.stringify([q.q, q.s, q.o, q.pairs, q.items]).split(/[^A-Za-zÄÖÜäöüé]+/));
+    const hit = [...who].filter(n => words.has(n));
+    if (hit.length) err(`${c.id} #${k} ${q.type}`, `fragt nach ${hit.join(', ')} aus dem Lesetext, zeigt ihn aber nicht → read:[n] oder read:'kurzer Text'`);
+  });
 });
 /* 🎧 hear: [gehörter Satz, richtige Bedeutung, falsch, falsch, …] — alle Antworten verschieden */
 all.forEach(c => (c.hear || []).forEach((h, i) => {

@@ -917,17 +917,10 @@ function renderQ(){
     cloze:rCloze, table:rTable, sort:rSort};
   G.chip = null;
   app.innerHTML = `<div class="game">${topbar()}${c && c.hw ? `<p class="hwtag">${hwTag(c)[0]} · ${esc(c.book[0])}</p>` : ''}${(R[q.type] || rChoice)(q)}</div>`;
-  /* reading text (read): right under the task title, for every task type */
+  /* reading text (read): right under the task title, for every task type. Always the whole text, the box never scrolls
+     by itself (a scrollbar inside a box is invisible on iPhone/Mac, text would hide); only the page scrolls */
   const rd = readOf(q);
-  if (rd) {
-    app.querySelector('.qhead')?.insertAdjacentHTML('afterend', `<div class="readbox">${rd}</div>`);
-    /* the box scrolls: if the text is longer than the box, say so until she has scrolled to the end */
-    const rb = app.querySelector('.readbox');
-    if (rb && rb.scrollHeight > rb.clientHeight + 4) {
-      rb.insertAdjacentHTML('afterend', '<p class="readmore">⬇ Teksti vazhdon poshtë · Der Text geht weiter</p>');
-      rb.addEventListener('scroll', () => { if (rb.scrollTop + rb.clientHeight >= rb.scrollHeight - 4) app.querySelector('.readmore')?.remove(); }, {passive:true});
-    }
-  }
+  if (rd) app.querySelector('.qhead')?.insertAdjacentHTML('afterend', `<div class="readbox">${rd}</div>`);
   if (q.type === 'listen') setTimeout(() => autoSay(q.say), 350);
   window.scrollTo(0, 0);
 }

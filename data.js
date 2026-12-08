@@ -1207,7 +1207,7 @@ const CHAPTERS = [
     ['Morgens arbeite ich, abends lerne ich Deutsch.', 'Deutsch lernt sie am Abend.', 'Sie lernt am Morgen Deutsch.', 'Sie arbeitet am Abend.', 'Sie lernt kein Deutsch.']
   ],
   items:[
-    {type:'match', pairs:[['Lara','aus Polen'],['Tim','aus Kanada'],['Sofia','Physiotherapeutin'],['Lili','neun Jahre alt'],['Walter','Sofias Vater']]},
+    {type:'match', read:'<b>Lara:</b> Ich bin zwanzig Jahre alt und komme aus Polen.<br><b>Tim:</b> Ich komme aus Ottawa. Ottawa ist die Hauptstadt von Kanada.<br><b>Sofia:</b> Ich habe eine Tochter. Sie heisst Lili. Ich bin Physiotherapeutin.<br><b>Lili:</b> Ich bin neun und gehe schon ganz lange zur Schule.<br><b>Walter:</b> Ich bin der Vater von Sofia, und Lili ist meine Enkelin.', pairs:[['Lara','aus Polen'],['Tim','aus Kanada'],['Sofia','Physiotherapeutin'],['Lili','neun Jahre alt'],['Walter','Sofias Vater']]},
     {type:'mc', read:[0], row:true, topic:'lesen', psq:'Lexo dhe përgjigju', pde:'Lies und antworte', q:'Wie alt ist Lara?', o:['20','9','27','12'], a:'20', e:'„Ich bin zwanzig Jahre alt …“'},
     {type:'mc', read:[1], topic:'lesen', psq:'Lexo dhe përgjigju', pde:'Lies und antworte', q:'Woher kommt Tim?', o:['aus Kanada','aus Polen','aus München','aus Österreich'], a:'aus Kanada', e:'„Ottawa ist die Hauptstadt von Kanada.“'},
     {type:'mc', read:[2], topic:'lesen', psq:'Lexo dhe përgjigju', pde:'Lies und antworte', q:'Was ist Sofia von Beruf?', o:['Physiotherapeutin','Lehrerin','Ärztin','Studentin'], a:'Physiotherapeutin', e:'„Ich bin nämlich Physiotherapeutin.“'},
@@ -1496,7 +1496,7 @@ const CHAPTERS = [
     ['Für wie lange suchen Sie eine Stelle?', 'Pyet sa kohë do të punojë.', 'Pyet ku do të punojë.', 'Pyet që kur punon.', 'Pyet sa paguhet.']
   ],
   items:[
-    {type:'match', pairs:[['Mika','Hotel Kaiserhof Wien'],['Radha','Phill GmbH Berlin'],['Brenda','Originell Catering Zürich']]},
+    {type:'match', read:'<b>Mika:</b> Koch, sucht für ein Jahr einen Job in der Gastronomie.<br><b>Radha:</b> studiert Informatik, sucht für einen Monat einen Job.<br><b>Brenda:</b> studiert Eventmanagement, sucht für zwei Monate ein Praktikum in Österreich oder in der Schweiz.<br><br><b>Originell Catering Zürich:</b> Eventmanagement, Jobs für zwei Monate oder mehr.<br><b>Hotel Kaiserhof Wien:</b> sucht einen Koch / eine Köchin.<br><b>Phill GmbH Berlin:</b> für Studenten (Wirtschaft, Mathematik, Informatik), mindestens einen Monat.', pairs:[['Mika','Hotel Kaiserhof Wien'],['Radha','Phill GmbH Berlin'],['Brenda','Originell Catering Zürich']]},
     {type:'mc', read:[0], topic:'lesen', psq:'Lexo dhe përgjigju', pde:'Lies und antworte', q:'Was ist Mika von Beruf?', o:['Koch','Student','Kellner','Lehrer'], a:'Koch', e:'„… arbeite seit drei Jahren als Koch in einem Restaurant.“'},
     {type:'mc', read:[0], topic:'lesen', psq:'Lexo dhe përgjigju', pde:'Lies und antworte', q:'Für wie lange sucht Mika einen Job?', o:['für ein Jahr','für einen Monat','für zwei Monate','für neun Monate'], a:'für ein Jahr', e:'„… suche für ein Jahr einen Job in der Gastronomie.“'},
     {type:'mc', read:[0], topic:'lesen', psq:'Lexo dhe përgjigju', pde:'Lies und antworte', q:'Wo hat Mika Deutsch gelernt?', o:['in Bregenz','in Turku','in Würzburg','in Berlin'], a:'in Bregenz', e:'„… für neun Monate in Österreich, in Bregenz. Dort habe ich ziemlich gut Deutsch gelernt.“'},
