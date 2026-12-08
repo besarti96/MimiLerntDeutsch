@@ -945,10 +945,19 @@ function rChoice(q){
     ${q.speakQ ? spk(q.q) : ''}
   </div>${opts(q)}`;
 }
+/* each kind of listening task has its own look, so she sees at once what is asked (same German / translate / meaning / answer) */
+const L_LOOK = {
+  same:['#1C7ED6', '👂 Çfarë dëgjove?', 'Was hörst du?', 'DE', 'DE'],
+  tr:  ['#E03131', '🔁 Përkthe', 'Übersetze', 'DE', 'SQ'],
+  sinn:['#0CA678', '💡 Kuptimi', 'Was ist gemeint?', 'DE', '💡'],
+  ans: ['#E8590C', '💬 Përgjigju', 'Antworte', '❓', '💬']
+};
+const lLook = lk => L_LOOK[{wde:'same', sde:'same', wsq:'tr', ssq:'tr', sinn:'sinn', ans:'ans'}[lk] || 'same'];
 function rListen(q){
+  const [col, lsq, lde, from, to] = lLook(q.lk);
   return `${head(q.psq, q.pde)}
-  <div class="lcard">
-    <span class="ltag">🎧 Dëgjim · Höraufgabe</span>
+  <div class="lcard" style="--tc:${col}">
+    <div class="ltop"><span class="ltag lkind"><b>${lsq}</b><small>🎧 ${lde}</small></span><span class="lroute"><b>${from}</b>→<b>${to}</b></span></div>
     <button class="bigplay" data-act="say" data-t="${esc(q.say)}" aria-label="Dëgjo">
       <span class="lwave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="lplay">▶</span>
       <span class="lwave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></button>

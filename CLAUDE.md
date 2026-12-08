@@ -134,7 +134,7 @@ Gemeinsam: `psq`/`pde` (Überschrift), `topic` (für „Pikat e dobëta“: z. B
 
 Mimi soll Deutsch nicht nur lesen, sondern **verstehen, was sie hört, und darauf antworten**. Darum hat **jede Runde Höraufgaben**: Sie hört nur Deutsch (der Text ist nicht sichtbar) und tippt an, was gesagt wurde, **mal auf Deutsch, mal auf Albanisch**.
 
-- **So sieht es aus:** farbige Karte „🎧 Dëgjim · Höraufgabe“ mit großem ▶-Knopf, Schallwellen, solange gesprochen wird, und den Knöpfen „🔁 Nochmal“ und „🐢 Langsam“. Die Aufgabe spielt beim Öffnen automatisch ab. Nach der Antwort zeigt die App immer, was gesagt wurde und was es heißt. 💡 rät: noch einmal langsam hören.
+- **So sieht es aus:** farbige Karte mit großem ▶-Knopf; **jede Art hat ihre eigene Farbe und ein Zeichen oben rechts** (`L_LOOK` in `app.js`), damit Mimi sofort sieht, was verlangt ist: blau „👂 Çfarë dëgjove?“ DE→DE (`wde`/`sde`), rot „🔁 Përkthe“ DE→SQ (`wsq`/`ssq`), grün „💡 Kuptimi“ DE→💡 (`sinn`), orange „💬 Përgjigju“ ❓→💬 (`ans`). Dazu Schallwellen, solange gesprochen wird, und die Knöpfe „🔁 Nochmal“ und „🐢 Langsam“. Die Aufgabe spielt beim Öffnen automatisch ab. Nach der Antwort zeigt die App immer, was gesagt wurde und was es heißt. 💡 rät: noch einmal langsam hören.
 - **Die Arten** (`lk` an der `listen`-Aufgabe):
 
 | `lk` | Mimi hört | sie tippt an | entsteht automatisch aus |

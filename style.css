@@ -551,6 +551,14 @@ input.cz::placeholder{color:var(--muted);font-weight:400}
 .lcard{position:relative;display:flex;flex-direction:column;align-items:center;gap:14px;margin:0 0 18px;padding:18px 16px 16px;border-radius:24px;
   background:linear-gradient(160deg,var(--tc),color-mix(in srgb,var(--tc) 62%,#1E1B3A));box-shadow:0 6px 0 color-mix(in srgb,var(--tc) 55%,#1E1B3A)}
 .ltag{align-self:flex-start;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:rgba(255,255,255,.2);padding:4px 11px;border-radius:99px}
+/* kind of listening task: own colour (set on .lcard), tag and a big "from → to" sign */
+.ltop{align-self:stretch;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.ltop .ltag{align-self:center}
+.ltag.lkind{display:flex;flex-direction:column;letter-spacing:0;text-transform:none;padding:5px 12px;border-radius:14px;line-height:1.15}
+.ltag.lkind b{font-size:16px}
+.ltag.lkind small{font-size:12px;font-weight:700;font-style:italic;opacity:.9}
+.lroute{flex:none;display:flex;align-items:center;gap:5px;padding:5px 10px;border-radius:14px;background:#fff;color:var(--tc);font-weight:800;font-size:15px;box-shadow:0 3px 0 rgba(0,0,0,.18)}
+.lroute b{font-family:'Bricolage Grotesque',sans-serif;font-size:19px;line-height:1}
 .lcard .bigplay{display:flex;align-items:center;justify-content:center;gap:12px;width:auto;height:auto;padding:0;background:none;box-shadow:none;border-radius:0}
 .lcard .bigplay:active{transform:none;box-shadow:none}
 .lplay{display:grid;place-items:center;width:104px;height:104px;border-radius:50%;background:#fff;color:var(--tc);font-size:44px;padding-left:8px;
